@@ -81,7 +81,7 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
 
   // ---------------- state (mirrored to the URL hash so reps can share a view) ----------------
-  var DEFAULT = { r: 'namer', c: 'US', sr: 'all', m: 'intel', t: 'month', d: LATEST, seg: 'all', f: 'all', fl: 0, q: '', saved: 0, v: 'auto' };
+  var DEFAULT = { r: 'namer', c: 'US', sr: 'all', m: 'intel', t: 'week', d: LATEST, seg: 'all', f: 'all', fl: 0, q: '', saved: 0, v: 'auto' };
   var PREF_KEYS = ['r', 'c', 'sr'];
   var S = readHash();
   var EXPANDED = {}; var OPEN = {}; var SHOWALL = {};
