@@ -147,7 +147,7 @@ for path in sorted(glob.glob(os.path.join(EXT, 'notes_*.jsonl'))):
             'competitor': clean(n.get('competitor')) if n.get('kind') == 'comp' else None,
             'company': clean(n.get('company')), 'headline': clean(n.get('headline')), 'summary': clean(n.get('summary')),
             'soWhat': clean(n.get('soWhat')), 'talkTrack': clean(n.get('talkTrack')),
-            'segment': n.get('segment') if n.get('segment') in ('health-clubs', 'hospitality', 'multi-unit', 'performance', 'campus-rec', 'military', 'industry') else 'industry',
+            'segment': n.get('segment') if n.get('segment') in ('health-clubs', 'hospitality', 'multi-unit', 'performance', 'campus-rec', 'military', 'industry', 'private-clubs') else 'industry',
             'signal': n.get('signal') or 'trend', 'priority': n.get('priority') if n.get('priority') in ('flag', 'watch', 'info') else 'info',
             'country': cc, 'state': st if (cc in ('US', 'CA')) else None, 'city': clean(n.get('city')),
             'sourceName': clean(n.get('sourceName')), 'sourceUrl': good_url(n.get('sourceUrl')),
@@ -265,6 +265,14 @@ for it in pool:
     by_head[h] = it
     out.append(it)
 
+# ---------- private clubs lane (hand-curated from the Drive private clubs research, see tools/private_clubs.json) ----------
+PC = json.load(open(os.path.join(ROOT, 'tools', 'private_clubs.json'), encoding='utf-8'))
+for it in PC['items']:
+    it = dict(it, kind='intel', origin='curated', segment='private-clubs')
+    it.setdefault('state', None); it.setdefault('city', None)
+    out.append(it)
+lanes = [PC['lane']]
+
 # ---------- competitor names: one canonical label per company ----------
 def canon_comp(name):
     if not name:
@@ -326,7 +334,7 @@ meta = {
     'method': '%d items after merging %d duplicates. %d internal-only %s held out of this beta. Locations come only from the source text; US stories with no stated state sit under National.' % (len(out), merged, held_internal, 'item is' if held_internal == 1 else 'items are'),
     'counts': {'items': len(out), 'daily': len(daily), 'curated': len(out) - len(daily), 'merged': merged, 'internalHeld': held_internal, 'badLines': skipped},
 }
-data = {'meta': meta, 'items': out, 'issues': sorted(issues, key=lambda x: x['endDate'], reverse=True)}
+data = {'meta': meta, 'items': out, 'issues': sorted(issues, key=lambda x: x['endDate'], reverse=True), 'lanes': lanes}
 os.makedirs(OUT, exist_ok=True)
 raw = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
 open(os.path.join(OUT, 'data.json'), 'w', encoding='utf-8').write(raw)
