@@ -17,6 +17,10 @@
   var region = (host.getAttribute('data-region') || 'us').toLowerCase();
   if (!BASE[region]) region = 'us';
   var base = host.getAttribute('data-base') || BASE[region];
+  // Beta: any /doi/market-intel-2-* page loads the v2 brief, so a duplicated Webflow page works with no embed edits.
+  if (!host.getAttribute('data-base') && /\/doi\/market-intel-2-/.test(location.pathname)) {
+    base = 'https://trentraleigh89.github.io/Market-Intel-Brief-US/doi/v2/';
+  }
   try { window.localStorage.setItem('doi_region', region); } catch (e) { /* storage blocked */ }
 
   // ---- analytics: the brief calls window.plausible(name, {props}); send those to GA4 ----
