@@ -22,6 +22,7 @@
 
   var SEGMENTS = [
     { id: 'health-clubs', name: 'Health Clubs', abbr: 'HC' },
+    { id: 'private-clubs', name: 'Private Clubs', abbr: 'PC' },
     { id: 'hospitality', name: 'Hospitality', abbr: 'HO' },
     { id: 'multi-unit', name: 'Multi-Unit Housing', abbr: 'MU' },
     { id: 'performance', name: 'Performance', abbr: 'PA' },
@@ -66,6 +67,7 @@
   // ---------------- data prep ----------------
   var ITEMS = (DATA.items || []).slice();
   var ISSUES = DATA.issues || [];
+  var LANES = {}; (DATA.lanes || []).forEach(function (l) { LANES[l.segment] = l; });
   ITEMS.forEach(function (it) {
     it._ws = weekStart(it.date); it._mk = monthKey(it.date);
     it._text = [it.headline, it.summary, it.company, it.competitor, it.city, it.state, (it.tags || []).join(' '), it.sourceName].join(' ').toLowerCase();
@@ -453,7 +455,8 @@
   // ---------------- render ----------------
   function render(keepFocus) {
     var list = base();
-    var top = (S.t !== 'today' && unfiltered()) ? issuePanel(issueFor()) : '';
+    var lane = S.m === 'intel' && S.t !== 'today' && S.r === 'namer' && LANES[S.seg] && S.f === 'all' && !S.fl && !S.q && !S.saved ? LANES[S.seg] : null;
+    var top = lane ? issuePanel(lane) : (S.t !== 'today' && unfiltered()) ? issuePanel(issueFor()) : '';
     var stats = (S.t !== 'today' && unfiltered() && list.length >= 6) ? monthStats(list) : '';
     if (stats) stats = '<div class="gh"><h3>Breakdown</h3><span class="gh-n">tap a bar to filter</span><span class="rule"></span></div>' + stats;
     var keep = {};
