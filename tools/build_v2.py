@@ -248,8 +248,13 @@ def days(a, b):
 
 for it in pool:
     u = it['sourceUrl']
-    if u:
-        key = re.sub(r'[?#].*$', '', u).rstrip('/').lower()
+    key = re.sub(r'[?#].*$', '', u).rstrip('/').lower() if u else ''
+    path = re.sub(r'^https?://[^/]+', '', key).strip('/')
+    if key and '?' in u and re.search(r'\.(cfm|php|aspx?)$', path):
+        key = u.split('#')[0].lower()  # story id lives in the query, e.g. news.cfm?codeid=
+    elif key and (not path or re.search(r'(^|[-/])(news|blog|press)$', path)):
+        key = ''  # home or news index pages are shared by many stories, so never merge on them
+    if key:
         if key in by_url and days(by_url[key]['date'], it['date']) <= 45:
             keep = by_url[key]
             for f in ('state', 'city', 'company', 'competitor'):

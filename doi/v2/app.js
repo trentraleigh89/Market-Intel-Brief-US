@@ -81,7 +81,7 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
 
   // ---------------- state (mirrored to the URL hash so reps can share a view) ----------------
-  var DEFAULT = { r: 'namer', c: 'US', sr: 'all', m: 'intel', t: 'today', d: LATEST, seg: 'all', f: 'all', fl: 0, q: '', saved: 0, v: 'auto' };
+  var DEFAULT = { r: 'namer', c: 'US', sr: 'all', m: 'intel', t: 'week', d: LATEST, seg: 'all', f: 'all', fl: 0, q: '', saved: 0, v: 'auto' };
   var PREF_KEYS = ['r', 'c', 'sr'];
   var S = readHash();
   var EXPANDED = {}; var OPEN = {}; var SHOWALL = {};
@@ -246,7 +246,7 @@
     var forSeg = base({ anySeg: true }), bySeg = count(forSeg, 'segment'), fc = filterCount();
     var selSeg = '<label class="selw' + (S.seg !== 'all' ? ' on' : '') + '"><span class="sl">Segment</span><select data-act="segsel" aria-label="Segment">' +
       '<option value="all"' + (S.seg === 'all' ? ' selected' : '') + '>All (' + forSeg.length + ')</option>' +
-      SEGMENTS.filter(function (sg) { return bySeg[sg.id] || S.seg === sg.id; }).map(function (sg) {
+      SEGMENTS.map(function (sg) {
         return '<option value="' + sg.id + '"' + (S.seg === sg.id ? ' selected' : '') + '>' + esc(sg.name) + ' (' + (bySeg[sg.id] || 0) + ')</option>';
       }).join('') + '</select>' + ICON.down + '</label>';
     var h = '<div class="sticky"><div class="sb1">' +
@@ -441,8 +441,9 @@
   function empty() {
     var other = base({ anyTime: true }).filter(function (i) { return i.date <= LATEST; });
     var hint = S.t === 'today' ? 'Nothing logged for this view on this day.' : 'Nothing matches this view.';
+    var last = other.reduce(function (m, i) { return i.date > m ? i.date : m; }, '');
     return '<section class="empty"><h3>No items</h3><p>' + hint + (other.length ? ' ' + other.length + ' match across all dates.' : '') + '</p>' +
-      '<div class="erow">' + (S.t === 'today' ? '<button class="btn-d" data-act="time" data-v="week">Switch to week</button>' : S.t === 'week' ? '<button class="btn-d" data-act="time" data-v="month">Switch to month</button>' : '') +
+      '<div class="erow">' + (last ? '<button class="btn-d" data-act="jump" data-v="' + last + '">Jump to latest: ' + esc(apDate(last)) + '</button>' : '') + (S.t === 'today' ? '<button class="btn-d" data-act="time" data-v="week">Switch to week</button>' : S.t === 'week' ? '<button class="btn-d" data-act="time" data-v="month">Switch to month</button>' : '') +
       (isFiltered() ? '<button class="btn-o" data-act="clear">Clear filters</button>' : '') + '</div></section>';
   }
 
@@ -490,6 +491,7 @@
       case 'country': S.c = v; S.sr = 'all'; break;
       case 'sub': S.r = 'namer'; S.c = 'US'; S.sr = S.sr === v ? 'all' : v; break;
       case 'mode': if (S.m !== v) { S.m = v; S.f = 'all'; FACET_ALL = false; } break;
+      case 'jump': S.d = v; if (S.t === 'today' && DAILY_DATES.indexOf(v) < 0) S.t = 'week'; break;
       case 'time': S.t = v; if (v === 'today' && DAILY_DATES.indexOf(S.d) < 0) S.d = LATEST; break;
       case 'prev': stepPeriod(-1); jump = false; break;
       case 'next': stepPeriod(1); jump = false; break;
