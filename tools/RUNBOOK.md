@@ -29,7 +29,7 @@ Measured from Drive file timestamps, Nov. 15 to Dec. 19, 2026.
 3. For weekly runs, convert the issue to the shape used in `tools/inputs/us_new_briefs.json` and `emea_briefs.json`, and prepend it.
 4. Summaries (`tools/summaries.json`): facts only from items already reported, AP style, no em dashes, nothing marked [Internal only]. A curated issue replaces the week summary for its week automatically. Month summaries cover the curated issues in that month plus daily intel to date.
 5. `python3 tools/build_v2.py` then `python3 tools/check_v2.py`. If the check fails, stop and report. Never publish a failed build.
-6. Commit, push and open a draft PR with item counts by date and segment. Until Jan. 2, 2027, the owner approves every merge. After that, a run whose check passes may merge itself.
+6. Commit, push and open a PR with item counts by date and segment. If `check_v2.py` passed, merge it right away (owner approval for automatic publishing, Dec. 19, 2026). If it failed, leave the PR as a draft and report the failure.
 
 ## Regions
 
