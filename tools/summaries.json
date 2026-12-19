@@ -1,0 +1,41 @@
+{
+  "_note": "Weekly and monthly One Big Idea summaries written from what has already been reported (curated issues, the Friday CMO brief and daily intel). Never add facts that are not in a reported item. [Internal only] material stays out. scope: week (key = Monday date) or month (key = YYYY-MM). A curated weekly issue always wins over a week summary.",
+  "summaries": [
+    {
+      "id": "m2026-12-us",
+      "region": "us",
+      "scope": "month",
+      "key": "2026-12",
+      "issue": "December 2026 · month to date",
+      "basis": "Weeks 49 and 50 curated issues, the Dec. 18 CMO brief and daily intel through Dec. 19",
+      "oneBigIdea": {
+        "headline": "December's reporting points to equipped floors changing owners or being rebuilt, with multi-site programs dated into 2027.",
+        "body": "Week 49 logged buyers taking over or converting existing buildings: Genesis Health Clubs bought five Michigan clubs, Equinox bought and rebranded a Hollywood club, and Chuze Fitness will open two former big-box gyms in Colorado Springs in 2027. Week 50 added three multi-site programs running into 2027: 24 Hour Fitness's remodel program across 350 clubs under incoming CEO Brian Bouma, Erickson Senior Living's $4 billion, 10-year development pipeline, and a $14.7 million Army fitness testing facility at Fort McCoy with proposals due Jan. 14. Daily intel adds franchise growth. Planet Fitness opened its 3,000th club, Crunch says its 3.0 redesign is driving record openings, EoS Fitness started a $3.49 million renovation in Garland, Texas, and Apollo-backed GoodLife Group sees room for more than 500 Canadian gyms. F45 drops standalone cardio classes in January as strength formats grow. Clubs that change hands or remodel already have equipment on the floor, so these are replacement sales. No source gives an equipment order date, so each call confirms timing first."
+      }
+    },
+    {
+      "id": "m2026-12-emea",
+      "region": "emea",
+      "scope": "month",
+      "key": "2026-12",
+      "issue": "December 2026 · month to date",
+      "basis": "EMEA Weeks 49 and 50 curated issues and daily intel through Dec. 19",
+      "oneBigIdea": {
+        "headline": "December's EMEA reporting follows new money into named club estates, led by NRG Gyms in the U.K. and LifeFit Group in Germany.",
+        "body": "NRG Gyms has £28.7 million of new debt and equity and a plan to grow its U.K. low-cost estate from 14 sites to more than 30. LifeFit Group is negotiating to buy seven premium Elements clubs in Munich, Frankfurt, Stuttgart and Eschborn and rebrand them Fitness First Black, funded in part by a €68.9 million bond tap; the deal is not signed. Daily intel adds U.K. estate growth: PureGym became the first operator with 100 London gyms and opened a beginner Shape strength zone in Paddington, and Bury Council opened The Hub Radcliffe, a £42.5 million leisure and wellbeing center. In Spain, VivaGym completed its takeover of 24 Sparta clubs. NRG's open gyms and the seven Elements clubs are already equipped, so the sales question is replacement timing at expansion or rebrand."
+      }
+    },
+    {
+      "id": "wk2026-12-14-us",
+      "region": "us",
+      "scope": "week",
+      "key": "2026-12-14",
+      "issue": "Week of Dec. 14 · from daily intel",
+      "basis": "Dec. 18 CMO brief and daily intel; the curated Week 51 issue replaces this when it publishes",
+      "oneBigIdea": {
+        "headline": "Strength demand is reshaping boutique and HVLP floors while multi-unit franchise groups carry 2027 growth.",
+        "body": "F45 Training will drop standalone cardio classes across about 1,400 studios in January and has installed REP Fitness Functional Racks in more than 600 studios over the past year. Absolute Recomp opens a 35,000-sq.-ft. club in Gilbert, Ariz., on Dec. 19 with about 400 strength pieces from more than 30 manufacturers. Franchise groups are carrying the growth: Planet Fitness opened its 3,000th club, Crunch says its 3.0 redesign is driving record openings and tier trade-ups, EoS Fitness started a $3.49 million renovation in Garland, Texas, and Apollo-backed GoodLife Group sees room for more than 500 Canadian gyms. On the competitive side, the LeClaire YMCA in Iowa opens Dec. 21 with EGYM Smart Strength and the Precor Glute Builder line. The FDA approved Novo Nordisk's Glemway for an early January launch, and Apple Fitness+ starts GLP-1 strength workouts Jan. 4. Field action: put the multi-unit expansion pipelines in front of sales now, including GoodLife, Crunch 3.0 franchisees, EoS Garland and the new Greenville, Mich., and Minot, N.D., YMCA projects."
+      }
+    }
+  ]
+}

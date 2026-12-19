@@ -67,6 +67,7 @@
   // ---------------- data prep ----------------
   var ITEMS = (DATA.items || []).slice();
   var ISSUES = DATA.issues || [];
+  var SUMMARIES = DATA.summaries || [];
   var LANES = {}; (DATA.lanes || []).forEach(function (l) { LANES[l.segment] = l; });
   ITEMS.forEach(function (it) {
     it._ws = weekStart(it.date); it._mk = monthKey(it.date);
@@ -326,12 +327,17 @@
     var reg = S.r === 'dach' ? 'emea' : S.r === 'namer' ? 'us' : S.r === 'emea' ? 'emea' : null;
     if (!reg || S.m !== 'intel') return null;
     var cands = ISSUES.filter(function (x) { return x.region === reg && (S.t === 'week' ? weekStart(x.endDate) === weekStart(S.d) : S.t === 'month' ? monthKey(x.endDate) === monthKey(S.d) : false); });
-    return cands.sort(function (a, b) { return a.endDate < b.endDate ? 1 : -1; })[0] || null;
+    var latest = cands.sort(function (a, b) { return a.endDate < b.endDate ? 1 : -1; })[0] || null;
+    // Month view: the monthly summary leads, with the latest weekly issue's trends. Week view: a curated issue wins; a week summary fills in until it publishes.
+    var key = S.t === 'month' ? monthKey(S.d) : weekStart(S.d);
+    var sm = SUMMARIES.filter(function (x) { return x.region === reg && x.scope === S.t && x.key === key; })[0];
+    if (sm && (S.t === 'month' || !latest)) return { issue: sm.issue, oneBigIdea: sm.oneBigIdea, trending: latest ? latest.trending : [], summary: true };
+    return latest;
   }
 
   function issuePanel(iss) {
     if (!iss || !iss.oneBigIdea || !iss.oneBigIdea.headline) return '';
-    var h = '<section class="obi"><div class="k">' + ICON.target + ' One big idea <span class="src">' + esc(iss.issue) + ' · curated</span></div>' +
+    var h = '<section class="obi"><div class="k">' + ICON.target + ' One big idea <span class="src">' + esc(iss.issue) + (iss.summary ? '' : ' · curated') + '</span></div>' +
       '<h2>' + esc(iss.oneBigIdea.headline) + '</h2><p class="clamp' + (EXPANDED['obi'] ? ' full' : '') + '" data-act="expand" data-v="obi">' + esc(iss.oneBigIdea.body) + '</p>' +
       '<button class="linkbtn" data-act="expand" data-v="obi">' + (EXPANDED['obi'] ? 'Show less' : 'Read more') + '</button></section>';
     if (iss.trending && iss.trending.length) {
