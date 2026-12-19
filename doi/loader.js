@@ -8,7 +8,8 @@
 (function () {
   'use strict';
   var BASE = {
-    us: 'https://trentraleigh89.github.io/Market-Intel-Brief-US/doi/us/',
+    // Dec. 2026: the US page runs the v2 brief. Roll back by pointing this at .../doi/us/ (v1 files are kept).
+    us: 'https://trentraleigh89.github.io/Market-Intel-Brief-US/doi/v2/',
     emea: 'https://trentraleigh89.github.io/Market-Intel-Brief-EMEA/doi/emea/'
   };
   var PAGES = { us: '/doi/market-intel-us', emea: '/doi/market-intel-emea' };

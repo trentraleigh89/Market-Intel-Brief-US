@@ -18,7 +18,7 @@ Usage: python3 tools/build_v2.py <extract_dir>
 import glob, json, os, re, sys, hashlib, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EXT = sys.argv[1] if len(sys.argv) > 1 else '.'
+EXT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), 'inputs')
 OUT = os.path.join(ROOT, 'doi', 'v2')
 
 # ---------- geography ----------
@@ -339,7 +339,11 @@ meta = {
     'method': '%d items after merging %d duplicates. %d internal-only %s held out of this beta. Locations come only from the source text; US stories with no stated state sit under National.' % (len(out), merged, held_internal, 'item is' if held_internal == 1 else 'items are'),
     'counts': {'items': len(out), 'daily': len(daily), 'curated': len(out) - len(daily), 'merged': merged, 'internalHeld': held_internal, 'badLines': skipped},
 }
-data = {'meta': meta, 'items': out, 'issues': sorted(issues, key=lambda x: x['endDate'], reverse=True), 'lanes': lanes}
+SUM = json.load(open(os.path.join(ROOT, 'tools', 'summaries.json'), encoding='utf-8'))['summaries']
+for sm in SUM:
+    assert sm['scope'] in ('week', 'month') and sm['region'] in ('us', 'emea') and sm['oneBigIdea']['headline'], sm['id']
+    assert '\u2014' not in json.dumps(sm, ensure_ascii=False) and 'nternal only' not in json.dumps(sm), sm['id']
+data = {'meta': meta, 'items': out, 'issues': sorted(issues, key=lambda x: x['endDate'], reverse=True), 'lanes': lanes, 'summaries': SUM}
 os.makedirs(OUT, exist_ok=True)
 raw = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
 open(os.path.join(OUT, 'data.json'), 'w', encoding='utf-8').write(raw)

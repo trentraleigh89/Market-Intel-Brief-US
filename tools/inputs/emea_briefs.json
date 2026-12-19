@@ -1,0 +1,1174 @@
+{
+ "emea": [
+  {
+   "id": "emea-w2026-50",
+   "issue": "Issue №50 / 2026",
+   "weekRange": "December 7 – December 13, 2026",
+   "weekShort": "Dec 7–Dec 13",
+   "oneBigIdea": {
+    "headline": "LifeFit Group's planned purchase of seven premium Elements clubs is a displacement sale, because the clubs are already equipped and a connected-strength vendor is already inside the group.",
+    "body": "LifeFit Group is negotiating to buy seven Elements clubs in Munich, Frankfurt, Stuttgart and Eschborn and rebrand them Fitness First Black. The deal is not signed. It is funded in part by a €68.9 million bond tap that settles around Dec. 23. The seven clubs are operating premium clubs with equipment on the floor, and no source says whether that equipment changes at rebrand. In the same report, LifeFit says it will introduce a connected-strength provider at its newly acquired My Sportlady club in Munich, a plan first flagged in Week 48. The Week 48 brief also records that provider's member app across more than 220 of the group's Fitness First clubs. A Saliba note shows the same provider extending a corporate-fitness network tie on Dec. 8 with a 10-centre Munich-area operator that already runs its connected equipment. One UK project is a second lead: Related Argent and Penta's £180 million, 279-home Brent Cross Town build-to-rent block lists a resident gym, starts construction before the end of 2026 and completes in 2029. Napoli's planned training centre at Qualiano is a watch item only, because the report lists pitches and a small stadium and mentions no gym. Field action: by Jan. 15, 2027, ask the team of LifeFit CEO Martin Seibold whether the Elements deal has signed and whether strength floors change at the Fitness First Black rebrand, and bring a strength and cardio proposal built to run alongside the connected equipment already in the group. By the same date, ask Related Argent when the Brent Cross Town amenity package goes to tender. No source gives a rebrand or tender date, so each call confirms timing first."
+   },
+   "trending": [
+    {
+     "threadId": "new-capital-funding-named-sites",
+     "topic": "New capital is funding named sites and facilities",
+     "weeks": 3,
+     "verticals": [
+      "health-clubs",
+      "multi-unit"
+     ],
+     "sourceCount": 1,
+     "summary": "LifeFit Group tapped its Nordic bonds for €68.9 million to help fund a planned purchase of seven Elements clubs that would take pro forma adjusted EBITDA past €100 million. Related Argent and Penta formed a joint venture to build a £180 million Brent Cross Town BTR block with a gym, and Alvesta and Carlyle Europe Realty took their BTR joint venture past 1,000 homes. Counter-evidence: no source names an equipment budget, the Alvesta schemes list no communal amenity, and Saliba notes say the LifeFit purchase is not signed."
+    },
+    {
+     "threadId": "hotel-gyms-within-or-beside-spa",
+     "topic": "Hotel gyms are listed within or beside spa and wellbeing spaces",
+     "weeks": 3,
+     "verticals": [
+      "hospitality"
+     ],
+     "sourceCount": 1,
+     "summary": "Cori Hornbæk Hotel opened a 500 sq m spa with a Longevity Lounge and a gym in Denmark. Wildhive's 2027 Coach House at Eshott Hall puts a gym in a wellbeing space with treatment rooms and outdoor treatment pods. Park Hyatt Lisbon lists a hydrothermal spa and a fitness centre for 2030. A Saliba note adds Hilton Geneva's completed two-year renovation with a 1,500 sq m wellness centre; the note does not mention a gym. Counter-evidence: the evidence sits in one vertical, only the Danish property has opened, and the Park Hyatt source lists the spa and the fitness centre as separate amenities."
+    },
+    {
+     "threadId": "uk-reports-tie-value-to-wellbeing",
+     "topic": "Single-week signal: two UK reports tie value to documented wellbeing",
+     "weeks": 1,
+     "verticals": [
+      "health-clubs",
+      "multi-unit"
+     ],
+     "sourceCount": 1,
+     "summary": "The Keep Britain Working programme is designing a Workplace Health System in which employers fund prevention and rehabilitation, with more than 200 Vanguard organisations, including Nuffield Health and Places Leisure, testing it ahead of the 2027 Spending Review. Allsop advises senior rental operators to document amenity and resident wellbeing to defend rents under the Renters' Rights Act. Counter-evidence: the Workplace Health System report does not yet name physical activity as a core component, Allsop does not name fitness, and neither source says operators must prove health outcomes."
+    }
+   ],
+   "verticals": {
+    "health-clubs": [
+     {
+      "headline": "LifeFit Group moves to buy seven premium Elements clubs in Germany and targets more than €100 million in adjusted EBITDA.",
+      "tags": [
+       "PREMIUM",
+       "CAPITAL"
+      ],
+      "context": "LifeFit Group, the Waterland-backed operator led by CEO Martin Seibold, is negotiating with Lafayette Mittelstand Capital to buy seven Elements clubs: three in Munich, two in Frankfurt, and one each in Stuttgart and Eschborn. The deal would lift FY revenue from about €407 million to about €435 million and adjusted EBITDA to just over €100 million. It is funded in part by a €68.9 million bond tap that takes LifeFit's Nordic bonds to €298.9 million, settling around Dec. 23. Elements will be rebranded Fitness First Black; LifeFit's premium division earns a 28.1% adjusted EBITDA margin against 19.9% in budget, and the group targets more than 250 clubs by 2028, up from 235 in July. Saliba notes on the same deal say it is not signed.",
+      "implication": "Opportunity, with a displacement caveat. LifeFit plans to rebrand seven operating premium clubs once the deal signs, and the report does not say whether equipment changes at rebrand. The same report places a connected-strength provider at another newly acquired LifeFit club in Munich, and the Week 48 brief records that provider's member app across the group's Fitness First clubs.",
+      "conversation": "With seven Elements clubs moving to Fitness First Black, are you refitting the strength floors to one group spec at rebrand, or running the existing kit until the next capex cycle?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/LifeFit-Group-targets-100m-EBITDA-with-acquisition-of-seven-Elements-clubs/364054",
+      "country": "DE",
+      "state": null
+     },
+     {
+      "headline": "Third Space opens Battersea Studios with a dedicated strength and conditioning studio and a Hyrox training room.",
+      "tags": [
+       "LUXURY",
+       "GROWTH"
+      ],
+      "context": "Third Space opened a satellite studio building two minutes from its Battersea club. It holds a strength and conditioning studio with squat racks, integrated cable stacks and free weights, a Hyrox Training Studio, a 19-person reformer Pilates studio, a second cycling studio and a recovery spa with the group's first hyperbaric chamber. The move frees space for a larger gym floor at the main club. The operator runs 17 London clubs at £245 to £325 a month and has Oxford Street and the O2 Centre on Finchley Road scheduled for 2027.",
+      "implication": "Signal. A 17-club London luxury operator has put squat racks and cable stacks in a separate strength studio as well as on the open gym floor. Two more clubs are scheduled for 2027.",
+      "conversation": "Battersea now has a separate strength studio. Are Oxford Street and Finchley Road being designed with the same studio model, and who is speccing the racks?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/Third-Space-expands-Battersea-club-with-dedicated-training-and-recovery-studios/364108",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "Britain's planned Workplace Health System would make employers paying buyers of prevention and rehabilitation ahead of the 2027 Spending Review.",
+      "tags": [
+       "MID-PREMIUM",
+       "GROWTH"
+      ],
+      "context": "The Keep Britain Working programme, led by Sir Charlie Mayfield, is designing the UK's first national Workplace Health System to fund prevention, occupational health and rehabilitation through employers. Ill health keeps about 2.8 million working-age people out of work at an estimated £212 billion a year, and reform is projected to deliver £9 billion to £18 billion in annual benefit. More than 200 Vanguard organisations are testing the model, including Nuffield Health, Places Leisure and Sandwell Leisure Trust; phased national rollout is planned ahead of the 2027 Spending Review, and a British Standards Institution employer standard is in development. A Saliba note on the same report counts seven fitness organisations among the Vanguard group.",
+      "implication": "Signal. Fitness and leisure operators, three of them named here, are testing a system in which employers pay for rehabilitation. The report does not yet name physical activity as a core component.",
+      "conversation": "You are a Workplace Health System Vanguard. If employers start paying for rehab and return-to-work sessions in 2027, does your floor have the accessible strength kit and outcome reporting to bid for that work?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/Britains-proposed-Workplace-Health-System-opens-up-opportunities-for-fitness-operators/364062",
+      "country": "GB",
+      "state": null
+     }
+    ],
+    "hospitality": [
+     {
+      "headline": "Cori Hornbæk Hotel opens a 500 sq m spa with a Longevity Lounge and a single-brand gym on Denmark's north coast.",
+      "tags": [
+       "WELLNESS"
+      ],
+      "context": "The 82-room Cori Hornbæk Hotel, owned since 2022 by Copenhagen property company Copi and a member of The Leading Hotels of the World, opened a 500 sq m spa with three treatment rooms, hot and cold plunge pools, a steam room, a sauna, a Longevity Lounge and a gym. The report names the gym supplier, along with the treatment-bed and linen suppliers. Investment was not disclosed.",
+      "implication": "Threat. A tracked Italian manufacturer holds the gym specification at a newly opened Nordic luxury independent owned by a property company. The source does not say whether Copi plans further hotels.",
+      "conversation": "Hornbæk opened with a single-brand gym next to a longevity lounge. If Copi adds another hotel, do you want the gym tied into the longevity offer with assessment-led strength, and is that spec open?",
+      "source": "Spa Business",
+      "sourceUrl": "https://www.spabusiness.com/wellness-news/CORI-Hornbak-Hotel-opens-spa-on-Denmarks-north-coast/364116",
+      "country": "DK",
+      "state": null
+     },
+     {
+      "headline": "Park Hyatt will debut in Portugal with a 121-key Lisbon hotel and 51 branded residences, including a fitness centre, in 2030.",
+      "tags": [
+       "BRAND",
+       "URBAN",
+       "EXTENDED WINDOW"
+      ],
+      "context": "The project, sponsored by Arab Bank (Switzerland), restores two 18th-century palaces between Chiado and Bairro Alto into a 121-room Park Hyatt with 51 branded residences, a hydrothermal spa with hammam, saunas and baths, a swimming pool and a fitness centre. Opening is expected in 2030, and Hyatt has also signed Park Hyatt Comporta on the Alentejo coast for 2029. Investment was not disclosed.",
+      "implication": "Opportunity. Hyatt has two Park Hyatt projects in Portugal opening in 2029 and 2030, and the Lisbon plan lists a fitness centre. The source does not describe the Comporta amenities.",
+      "conversation": "With Comporta in 2029 and Lisbon in 2030, is the fitness centre spec being set once at brand level for both Portuguese Park Hyatts, or by each owner?",
+      "source": "Boutique Hotel News",
+      "sourceUrl": "https://boutiquehotelnews.com/news/branded-residences/park-hyatt-debut-portugal/",
+      "country": "PT",
+      "state": null
+     },
+     {
+      "headline": "The Wildhive Collection opens Eshott Hall in Northumberland and will add a gym in 2027.",
+      "tags": [
+       "WELLNESS",
+       "EXTENDED WINDOW"
+      ],
+      "context": "The Wildhive Collection opened its second property, the Grade II-listed Eshott Hall between Alnwick and Morpeth, with 14 bedrooms, nine Woodman Cabins and a two-bedroom bothy on 37 acres. The Coach House wellbeing space, due in 2027, will include a gym, treatment rooms and four outdoor treatment pods, with two pickleball courts to follow; six more rooms open in the former stables in spring 2027.",
+      "implication": "Opportunity. A two-property UK country-house group has a 2027 gym in its plan. The order is small, and the source as summarized gives no equipment detail.",
+      "conversation": "The Coach House gym opens in 2027. Is it designed as a template you would repeat at the next Wildhive property, and has the equipment brief been written?",
+      "source": "Boutique Hotel News",
+      "sourceUrl": "https://boutiquehotelnews.com/news/hotel/wildhive-eshott-hall/",
+      "country": "GB",
+      "state": null
+     }
+    ],
+    "multi-unit": [
+     {
+      "headline": "Related Argent and Penta Real Estate form a joint venture to fund a £180 million, 279-home build-to-rent block with a resident gym at Brent Cross Town.",
+      "tags": [
+       "BTR"
+      ],
+      "context": "Slovakian developer Penta Real Estate chose Related Argent as its first UK build-to-rent partner for a consented 12-storey, 279-apartment scheme at Brent Cross Town in north-west London. Amenities include a gym, coworking space, a rooftop terrace, a TV lounge and BBQ areas, and Related Argent will manage the amenity. Construction starts before the end of 2026, and completion is scheduled for 2029.",
+      "implication": "Opportunity. A funded London BTR block lists a resident gym and gives a 2029 completion. Related Argent will manage the amenity, and the source gives no equipment detail.",
+      "conversation": "Brent Cross Town starts construction before year-end with a gym in the amenity plan. Since Related Argent runs the amenities, are you setting one gym standard across your BTR blocks, and when does that package go to tender?",
+      "source": "Urban Living News",
+      "sourceUrl": "https://urbanliving.news/build-to-rent/related-argent-penta-london-btr/",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "Alvesta and Carlyle Europe Realty buy four low-rise build-to-rent schemes, taking their joint venture past 1,000 homes.",
+      "tags": [
+       "BTR",
+       "PORTFOLIO"
+      ],
+      "context": "The Alvesta Investment Management and Carlyle Europe Realty joint venture bought The Quarry in Erith, Park View in Gedling, Stonehaven Park in Ebbsfleet and Brooklands Park in Bristol from four housebuilders. The homes, mostly two-bedroom, will be run under the Ascend Living brand. Price and unit count were not disclosed, and no amenities were listed.",
+      "implication": "Signal. One joint venture now runs more than 1,000 low-rise homes under one brand. No amenities were listed, so a fitness offer is a question to ask, not a known plan.",
+      "conversation": "Ascend Living now runs more than 1,000 low-rise homes. Have you tested whether a shared fitness room or outdoor gym improves renewals on your larger sites?",
+      "source": "Urban Living News",
+      "sourceUrl": "https://urbanliving.news/build-to-rent/partners-low-rise-uk-btr-assets/",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "Allsop warns that the Renters' Rights Act risks undervaluing senior rental homes unless operators document amenity and wellbeing.",
+      "tags": [
+       "SENIOR LIVING"
+      ],
+      "context": "Property consultancy Allsop found that in about one in five early Tribunal cases the market rent assessed was above the landlord's figure, but the lower proposal had to be awarded, with shortfalls of £60 to £1,200 per unit a year. Challenges to rent increases rose 58% in the first 45 days of the regime. Allsop advises operators to gather evidence on specification, amenities and resident wellbeing, and projects that privately renting senior households will nearly triple to almost 2 million by 2044.",
+      "implication": "Signal. Allsop advises senior rental operators to document amenity and resident wellbeing to defend rents. The report does not name fitness.",
+      "conversation": "Allsop says senior rental rents now need evidence for amenities and wellbeing. Can you show the Tribunal what your fitness space delivers for residents, and would usage data from the equipment help?",
+      "source": "Urban Living News",
+      "sourceUrl": "https://urbanliving.news/later-living/renters-rights-act-risks-undervaluing-senior-rental-living-says-report/",
+      "country": "GB",
+      "state": null
+     }
+    ],
+    "campus-rec": [
+     {
+      "headline": "On and ETH Zurich sign a multi-year, multimillion-franc research alliance led by the university's Exercise Physiology Lab.",
+      "tags": [
+       "SPORTS SCIENCE",
+       "EXTENDED WINDOW"
+      ],
+      "context": "Swiss sportswear brand On and ETH Zurich signed a multi-year framework agreement worth several million Swiss francs. The first project, under way at ETH's Exercise Physiology Lab led by Prof. Christina Spengler and Dr. Fernando Beltrami, pairs university researchers with an eight-person On sports science team to study running biomechanics. Later work is planned in materials science and robotics.",
+      "implication": "Signal. A DACH exercise physiology lab now has multi-year commercial co-funding from a performance brand. The source does not mention strength equipment or facility spending.",
+      "conversation": "With On funding work in the Exercise Physiology Lab for several years, is the lab adding strength and power testing capacity, and who signs off equipment under that agreement?",
+      "source": "SGI Europe (paywalled; publish date confirmed from the distributed On press release text)",
+      "sourceUrl": "https://www.sgieurope.com/corporate/on-signs-multi-year-randd-partnership-with-eth-zurich/124400.article",
+      "country": "CH",
+      "state": null
+     }
+    ],
+    "performance": [
+     {
+      "headline": "Napoli signs for a 13-hectare training centre site in Qualiano, planning up to 10 pitches to replace Castel Volturno.",
+      "tags": [
+       "PRO SPORTS",
+       "EXTENDED WINDOW"
+      ],
+      "context": "Original headline (Sky Sport, Italian): \"Napoli, De Laurentiis firma per il nuovo centro sportivo a Qualiano: come sarà\" (English: \"Napoli: De Laurentiis signs for the new training centre in Qualiano, what it will look like\"). President Aurelio De Laurentiis signed a preliminary agreement on Nov. 18 for 13 hectares, with an option on 5 more, at a land cost of €2 million. Plans include eight to 10 pitches, a goalkeeper facility and a small stadium, and work is due to start in early 2027 after the land is reclassified.",
+      "implication": "Signal. A Serie A club signed a preliminary agreement for a new training centre site, with work due to start in early 2027 after the land is reclassified. The plans in the source list pitches, a goalkeeper facility and a small stadium and mention no gym.",
+      "conversation": "Work at Qualiano is due to start in early 2027. Is a strength room in the plan, and who on the performance staff is writing the spec?",
+      "source": "Sky Sport Italia",
+      "sourceUrl": "https://sport.sky.it/calcio/serie-a/2026/11/18/napoli-nuovo-centro-sportivo-qualiano-come-sara",
+      "country": "IT",
+      "state": null
+     }
+    ]
+   },
+   "flags": [
+    {
+     "competitor": "Technogym",
+     "priority": "",
+     "note": "Denmark, Nordics. Technogym is the named gym supplier at the newly opened 82-room Cori Hornbæk Hotel, a Leading Hotels of the World member owned by Copenhagen property company Copi. (Spa Business, 2026-12-10, https://www.spabusiness.com/wellness-news/CORI-Hornbak-Hotel-opens-spa-on-Denmarks-north-coast/364116) [Sources: Claude]"
+    },
+    {
+     "competitor": "EGYM",
+     "priority": "",
+     "note": "Germany, DACH. LifeFit Group plans to introduce EGYM at its newly acquired My Sportlady club in Munich while it negotiates for seven Elements premium clubs for its Fitness First Black brand. The My Sportlady plan was first flagged in Week 48, which also recorded an EGYM-based member app across more than 220 Fitness First clubs. EGYM is inside the group before any Elements rebrand decision. Follows EGYM's Week 49 Data Hub announcement for large chains. (Health Club Management, 2026-12-09, https://www.healthclubmanagement.co.uk/health-club-management-news/LifeFit-Group-targets-100m-EBITDA-with-acquisition-of-seven-Elements-clubs/364054) [Sources: Claude, Saliba]"
+    },
+    {
+     "competitor": "EGYM and iFIT",
+     "priority": "",
+     "note": "Sweden, Nordics; global partnership. EGYM and iFIT extended their partnership on Dec. 9. Freemotion 24 Series cardio and NordicTrack Ultra 1 now connect to the EGYM ecosystem, and the first new feature is an unattended VO2-max test of about seven minutes. Swedish chain Itrim installed Freemotion cardio in Täby and Farsta, with more clubs to follow. (BODYMEDIA, 2026-12-09, https://www.bodymedia.de/news/egym-und-ifit-erweitern-zusammenarbeit-um-vo2-max-test/) [Sources: Saliba]"
+    },
+    {
+     "competitor": "EGYM",
+     "priority": "",
+     "note": "Germany, Munich area. Operator body + soul, with 10 centres and 12 planned by 2028, extended its partnership with EGYM Wellpass on Dec. 8 and added ClassPass for consumers. The relationship already covers the operator's app and connected EGYM equipment. This is a network extension, not a new equipment award. (BODYMEDIA, 2026-12-08, https://www.bodymedia.de/news/body-soul-baut-zusammenarbeit-mit-egym-wellpass-und-classpass-aus/) [Sources: Saliba]"
+    },
+    {
+     "competitor": "Matrix",
+     "priority": "",
+     "note": "Global; hospitality. Matrix marked 25 years in commercial fitness on Dec. 10 with a hotel wellness focus and a new Onyx Collection cardio line paired with its Ultra Onyx strength line. The note names no EMEA hotel customer. (Hospitality Net, 2026-12-10, https://www.hospitalitynet.org/news/4135866/matrix-fitness-marks-25-years-in-commercial-fitness-with-a-growing-focus-on-hotel-wellness) [Sources: Saliba]"
+    }
+   ],
+   "metadata": {
+    "processed": "11 vertical insights and 5 competitive flags from EMEA_CURATED_Week-50_2026-12-13_QA.md (EMEA weekly competitive intelligence, week of 2026-12-07 to 2026-12-13, Saliba + Trend QA 2026-12-14). Source brief is single-source (Claude only); OpenAI and Gemini EMEA files were missing for a fifth straight week.",
+    "delivered": 11,
+    "dedup": "Built from EMEA_CURATED_Week-50_2026-12-13_QA.md. 0 excluded at curation against Week 49; 0 marked UPDATED. Verticals mapped: Health Clubs to health-clubs, Hospitality Fitness to hospitality, Multi-Unit Housing to multi-unit, Sport Science / Performance Education to campus-rec (On and ETH Zurich), Performance / Athletics to performance (Napoli). No EMEA section maps to military. Items marked EXTENDED WINDOW in the source carry an EXTENDED WINDOW tag. Source brief flags: THIN VERTICAL for Sport Science and Performance / Athletics; TAG PROVISIONAL for Sport Science; paywall count 1 of 2 (SGI Europe). Page-ready verdict in the source: READY WITH EDITS. Weakest claim: that the Elements clubs' strength floors will be in play at the rebrand; the deal is not signed and no source says equipment changes. Trending threads carry source count 1 because no second brief existed."
+   }
+  },
+  {
+   "id": "emea-w2026-49",
+   "issue": "Issue №49 / 2026",
+   "weekRange": "November 30 – December 6, 2026",
+   "weekShort": "Nov 30–Dec 6",
+   "oneBigIdea": {
+    "headline": "NRG Gyms has £28.7 million of new debt and equity and a plan to grow its UK low-cost estate from 14 sites to more than 30.",
+    "body": "NRG Gyms took a further £10 million from Puma Growth Partners on top of an £18.7 million HSBC UK facility agreed in October, with Warrington, Leicester and Bilston in the pipeline. A Saliba note citing TheBusinessDesk lists gym equipment among the stated uses of the Puma money. NRG's 14 open gyms are already equipped, and the reports do not say by whom. Two smaller UK leads sit beside it. Gloucester Rugby's chairman named the High Performance Centre as a use of new minority investment announced Dec. 3, and spa-hotel group Hiddenwell opens the £25 million Ardencote Manor in early 2027 with Orsett Hall following in late 2027. Neither report mentions gym equipment, and the Hiddenwell report mentions no gym. Field action: by Dec. 18, 2026, ask NRG founder and CEO Shafiq Ahmed who supplies the current estate and whether equipment for Warrington, Leicester and Bilston is bought site by site or as a package. By the same date, ask Gloucester Rugby's performance staff what the High Performance Centre money covers, and ask the team of Hiddenwell chair Robert B. Cook whether a gym is in the Orsett Hall plan. No source gives an order date for any of the three, so each call confirms timing first."
+   },
+   "trending": [
+    {
+     "threadId": "new-capital-funding-site-facility-plans",
+     "topic": "New capital is funding named site and facility plans",
+     "weeks": 3,
+     "verticals": [
+      "health-clubs",
+      "performance",
+      "multi-unit"
+     ],
+     "sourceCount": 1,
+     "summary": "NRG Gyms added £10 million of equity to an £18.7 million debt facility to take a 14-site estate past 30, and a Saliba note lists gym equipment among the uses of the money. Gloucester Rugby took minority investment and named its High Performance Centre as a use of funds, and Landsec secured £45.4 million of public funding for its Mayfield build-to-rent scheme. Saliba notes add two club ownership events outside the UK: a UK-based low-cost chain completed its £227 million purchase of a 48-site Swiss chain, and LifeFit Group is in talks, not signed, to buy seven premium clubs in Germany. Counter-evidence: no source names an equipment budget or supplier, Gloucester's investment amount is undisclosed, and the Landsec money is a public grant, not an ownership change like the Week 47 and Week 48 examples."
+    },
+    {
+     "threadId": "hotel-fitness-paired-spa-medical-longevity",
+     "topic": "Hotel fitness is being paired with spa, medical and longevity offers",
+     "weeks": 3,
+     "verticals": [
+      "hospitality"
+     ],
+     "sourceCount": 1,
+     "summary": "Six Senses The Palm, Dubai, opened with a longevity and diagnostics facility run by The Nova Clinic inside the spa that holds the gym. Ensana opened a medically supervised health spa hotel with a fitness area in Georgia and has reopened a property in Bavaria, and London's Acolyte brand plans custom fitness spaces, a gym and reformer Pilates studios across three hotels. Counter-evidence: Hiddenwell's two 2027 spa hotels mention no gym, the Acolyte note names fitness spaces but no spa or clinic, and this week's evidence sits in one vertical, where Week 48 also drew on Health Clubs."
+    },
+    {
+     "threadId": "training-data-where-it-goes",
+     "topic": "Single-week signal: two announcements dealt with where training data goes",
+     "weeks": 1,
+     "verticals": [
+      "health-clubs",
+      "campus-rec"
+     ],
+     "sourceCount": 1,
+     "summary": "A connected-fitness provider announced a standalone product that sends member-level workout data from its equipment into large chains' own systems. A Saliba note citing the provider's Nov. 27 blog says the product arrives at year-end. The University of Nottingham became the first university to integrate an athlete-monitoring provider's full performance platform, with indoor tracking at the David Ross Sports Village. In that case the data sits in the provider's platform, not in one the university owns. Counter-evidence: neither source mentions strength equipment from other suppliers, the club-side evidence is a vendor press release, and Saliba notes show two other tracked vendors promoting their own apps and platforms in the past two weeks."
+    }
+   ],
+   "verticals": {
+    "health-clubs": [
+     {
+      "headline": "NRG Gyms secures a further £10 million from Puma Growth Partners to take its UK low-cost estate past 30 sites.",
+      "tags": [
+       "HVLP",
+       "CAPITAL"
+      ],
+      "context": "NRG Gyms runs 14 sites with 70,000 members and an annualised revenue run rate above £16 million, in boxes of 20,000 to 45,000 sq ft. The new money takes Puma's total backing to about £20 million and follows an £18.7 million HSBC UK facility in October to grow from 13 to 20 sites in two years. Warrington, Leicester and Bilston are in the pipeline, and founder and CEO Shafiq Ahmed is targeting more than 30 gyms; no equipment supplier was named.",
+      "implication": "Opportunity. A funded independent low-cost operator plans to more than double a 14-site estate of large-format gyms, and the report names no equipment supplier. The source does not say whether equipment is bought site by site or as a group package. A Saliba note citing TheBusinessDesk lists gym equipment among the uses of the new money.",
+      "conversation": "You have £28.7 million of new funding and Warrington, Leicester and Bilston in the pipeline. Are you buying equipment site by site, or would a fixed package price across the next six openings help your build schedule?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/NRG-Gyms-secures-10m-further-investment-from-Puma-to-power-UK-expansion/364047",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "One in three secondary-age children in England now does gym or fitness activity each week, Sport England data shows.",
+      "tags": [
+       "GROWTH"
+      ],
+      "context": "Sport England's 2025-26 Active Lives Children and Young People Survey, published Dec. 3, found one in three 11- to 16-year-olds takes part in gym or fitness activity in a typical week. Among all 5- to 16-year-olds the rate has risen from 11% in 2017-18 to 23%, about 900,000 more children, while overall activity fell: 47.6% met the 60-minute daily guideline, down from 49.1%, a loss of 161,000 active children. The government's PE and School Sport Partnerships Network starts in January 2027 with £580 million from the Department for Education.",
+      "implication": "Signal. Weekly gym or fitness participation among 5- to 16-year-olds has doubled since 2017-18 while overall activity fell, and £580 million of school sport funding starts in January 2027. The source does not say that any of that funding goes to gym equipment.",
+      "conversation": "Sport England says a third of 11- to 16-year-olds now use a gym each week. Do you have a junior strength area and supervised sessions in your plan for 2027?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/One-in-three-secondary-age-children-now-takes-part-in-fitness-activities-Sport-England-reveals/364064",
+      "country": "GB",
+      "state": null
+     }
+    ],
+    "hospitality": [
+     {
+      "headline": "Six Senses The Palm, Dubai, opens with a gym, squash court and an in-spa longevity clinic run by The Nova Clinic.",
+      "tags": [
+       "BRAND",
+       "WELLNESS",
+       "UPDATED"
+      ],
+      "context": "Six Senses confirmed the opening of its first UAE property on Palm Jumeirah, with 61 suites and 172 private residences. New details since the Week 48 pre-opening report: the 5,500 sq m spa includes a longevity and preventive diagnostics facility operated by Dubai-based The Nova Clinic, and the fitness offer covers a gym, yoga studio, squash court and outdoor padel and tennis courts. No strength or cardio supplier was named.",
+      "implication": "Opportunity. A third-party diagnostics clinic now operates inside the spa that holds the gym, and the source names no strength or cardio supplier. Who writes the fitness spec when a clinic operator shares the floor is the question to ask on Six Senses Residences Dubai Marina, which the Week 48 brief lists for 2028.",
+      "conversation": "At the Palm you have a diagnostics clinic next to the gym. For your next UAE residences project, do you want the fitness equipment to feed that clinic's assessments, and who is writing that spec?",
+      "source": "Spa Business",
+      "sourceUrl": "https://www.spabusiness.com/wellness-news/Six-Senses-opens-first-UAE-property-on-Palm-Jumeirah-in-Dubai-with-Nova-Clinic/364042",
+      "country": "AE",
+      "state": null
+     },
+     {
+      "headline": "Hiddenwell will open the £25 million Ardencote Manor spa hotel in early 2027 and Orsett Hall in late 2027 under new chair Robert Cook.",
+      "tags": [
+       "BRAND",
+       "WELLNESS"
+      ],
+      "context": "Destination spa operator Hiddenwell, which runs Hoar Cross Hall in Staffordshire and Eden Hall in Nottinghamshire, named former Malmaison chief Robert B. Cook chair to oversee its development pipeline. Ardencote Manor in Warwickshire, its largest investment to date, opens in early 2027 with 68 bedrooms, 31 treatment rooms, four vitality pools and day, evening and overnight access on an 83-acre site. Orsett Hall in Essex follows in late 2027; no gym or fitness supplier was mentioned for either property.",
+      "implication": "Signal. A UK spa-hotel group opens two properties in 2027, and the report mentions no gym at either. Whether Orsett Hall includes a gym or movement studio is the first question to ask.",
+      "conversation": "Ardencote opens early next year and Orsett Hall follows in late 2027. Is a gym or movement studio part of the Orsett Hall plan, and is the spec still open?",
+      "source": "Spa Business",
+      "sourceUrl": "https://www.spabusiness.com/wellness-news/Robert-Cook-joins-Hiddenwell-as-chair-ahead-of-25m-Ardencote-Manor-spa-opening/364033",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "Ensana opens the five-star Sairme North health spa hotel in Georgia and plans to double its portfolio by 2030.",
+      "tags": [
+       "BRAND",
+       "WELLNESS"
+      ],
+      "context": "European health spa operator Ensana opened the renovated Sairme North, with indoor and outdoor pools, a salt cave, medically supervised programmes and a fitness area, about 4 km from Sairme South, which opened in Q3 2026. The group, which operates in the Czech Republic, Germany, Hungary, Slovakia, Romania, Georgia and Bulgaria, plans to double its international portfolio by 2030 and has reopened the Fürstenhof Hotel in Bad Griesbach, Bavaria, as its first German property. Room count, investment and equipment suppliers were not disclosed.",
+      "implication": "Opportunity. A medical spa operator with hotels in seven countries plans to double its portfolio by 2030 and has entered Germany. Sairme North includes a fitness area, and the report names no equipment supplier.",
+      "conversation": "You have opened two hotels in Georgia this year and reopened the Fürstenhof in Bavaria. Are the fitness areas in your renovations specified by the group or by each hotel?",
+      "source": "Spa Business",
+      "sourceUrl": "https://www.spabusiness.com/wellness-news/Ensana-opens-five-star-Sairme-North-health-spa-hotel-in-Georgia/364002",
+      "country": "GLOBAL",
+      "state": null
+     },
+     {
+      "headline": "Wellness hotel brand Acolyte plans three London hotels with 647 keys, the first two opening in autumn 2027.",
+      "tags": [
+       "URBAN",
+       "WELLNESS",
+       "EXTENDED WINDOW"
+      ],
+      "context": "Acolyte is a three-hotel London wellness brand from AENDRE Group, Lifestyle Hospitality Capital and One Investment Management. Covent Garden and South Kensington open in autumn 2027 and Belgravia follows in 2029, for 647 keys in total. The plans include custom fitness spaces, a gym and reformer Pilates studios.",
+      "implication": "Opportunity. Three London hotels from one ownership group carry fitness spaces, a gym and reformer Pilates studios in the plans, with two openings in autumn 2027. The pull note names no equipment supplier and gives no specification date.",
+      "conversation": "Covent Garden and South Kensington open in autumn 2027. Is the gym and Pilates studio equipment being specified once for all three Acolyte hotels, and who owns that decision?",
+      "source": "Boutique Hotel News",
+      "sourceUrl": "https://boutiquehotelnews.com/news/industry/wellness-hotel-brand-acolyte/",
+      "country": "GB",
+      "state": null
+     }
+    ],
+    "multi-unit": [
+     {
+      "headline": "Landsec secures £45.4 million of public funding to restart its Mayfield build-to-rent scheme.",
+      "tags": [
+       "BTR"
+      ],
+      "context": "Landsec has secured £45.4 million in public funding for the build-to-rent element of its Mayfield regeneration site, money the report says will address the viability gap that had prevented work from progressing. Home numbers, amenity plans and the start date sit behind the publication's registration wall and were not confirmed.",
+      "implication": "Signal. £45.4 million of public funding addresses the viability gap that had stalled the scheme. Amenity plans were not confirmed, so the resident gym is a question to ask, not a known spec.",
+      "conversation": "With the £45.4 million funding in place at Mayfield, has the resident amenity brief been reset, and is the gym still in the first phase?",
+      "source": "BTR News (registration wall)",
+      "sourceUrl": "https://btrnews.co.uk/article/landsec-secures-45-4m-public-funding-for-mayfield-btr",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "Watkin Jones wins a resolution to grant planning for a 336-studio coliving scheme in Brighton.",
+      "tags": [
+       "BTR"
+      ],
+      "context": "Brighton and Hove City Council's planning committee resolved to grant permission for Greenline Studios on New England Street, a five-minute walk from Brighton station. The scheme has 336 coliving studios, 2,404 sq m of commercial space, buildings of up to 12 storeys and shared resident amenity space; no gym was specified and no start or completion date was given.",
+      "implication": "Signal. The consent includes shared resident amenity space and specifies no gym. The developer builds in multiple UK cities; the source does not say whether it sets amenity standards centrally.",
+      "conversation": "Greenline Studios has shared amenity space but no gym named in the consent. Is a resident fitness space in the brief, and do you set that standard centrally for your coliving schemes?",
+      "source": "Urban Living News",
+      "sourceUrl": "https://urbanliving.news/coliving/watkin-jones-brighton-coliving/",
+      "country": "GB",
+      "state": null
+     }
+    ],
+    "campus-rec": [
+     {
+      "headline": "The University of Nottingham becomes the first university to integrate an athlete-monitoring provider's full performance platform.",
+      "tags": [
+       "SPORTS SCIENCE",
+       "EXTENDED WINDOW"
+      ],
+      "context": "The University of Nottingham and an athlete-monitoring provider, named in Competitive Flags, announced a long-term partnership covering athlete monitoring, video analysis, performance data platforms and technical consultancy. Indoor athlete tracking is being installed at the David Ross Sports Village, and the university's Performance Academy will give students in sport, engineering, data science and AI hands-on use of the systems. Value and term were not disclosed.",
+      "implication": "Signal. A UK sport-science university is installing indoor athlete tracking and a full performance data platform at its main sports facility. The source does not mention strength equipment, so data export into that platform is the question to raise.",
+      "conversation": "Now that the David Ross Sports Village is being fitted with athlete tracking, do you want your strength equipment data in the same platform as your tracking data?",
+      "source": "University of Nottingham",
+      "sourceUrl": "https://www.nottingham.ac.uk/news/catapult-sports",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "Loughborough University will lead a World Aquatics study of heat risk in elite open water swimming from early 2027.",
+      "tags": [
+       "SPORTS SCIENCE",
+       "EXTENDED WINDOW"
+      ],
+      "context": "World Aquatics commissioned Loughborough, working with Aspetar Orthopaedic and Sports Medicine Hospital in Qatar, to measure core and skin temperature, heart rate and body composition in swimmers during competition. Dr. Lee Taylor leads the project, and findings will inform welfare rules after water at the 2025 World Championships in Singapore approached the sport's 31 C limit. Funding was not disclosed.",
+      "implication": "Signal. An international federation commissioned Loughborough for applied athlete research starting in early 2027, one month after England Netball named the same university its performance partner. The source does not mention gym or S&C facility plans.",
+      "conversation": "You now have World Aquatics and England Netball work running through the campus. Is the performance gym booked to capacity, and is expansion in next year's estates plan?",
+      "source": "Loughborough University",
+      "sourceUrl": "https://www.lboro.ac.uk/news-events/news/2026/november/lboro-researchers-to-lead-world-aquatics-study/",
+      "country": "GB",
+      "state": null
+     }
+    ],
+    "performance": [
+     {
+      "headline": "Gloucester Rugby takes minority investment from Duncan Bucknell and earmarks funds for its High Performance Centre.",
+      "tags": [
+       "PRO SPORTS"
+      ],
+      "context": "Investor Duncan Bucknell took an undisclosed minority stake in the Prem Rugby club, announced Dec. 3. Chairman and majority owner Martin St Quinton said the money will go to the teams, Kingsholm stadium and the High Performance Centre, and called it a major step toward financial sustainability.",
+      "implication": "Opportunity. The chairman named the High Performance Centre as one of three uses for the new money. The investment amount and any equipment budget were not disclosed.",
+      "conversation": "The chairman has said the new investment goes into the High Performance Centre. What is first on the S&C list, and is there a date for the gym upgrade?",
+      "source": "RugbyPass",
+      "sourceUrl": "https://www.rugbypass.com/news/gloucester-cap-bright-start-to-season-with-significant-new-investement/",
+      "country": "GB",
+      "state": null
+     }
+    ]
+   },
+   "flags": [
+    {
+     "competitor": "EGYM",
+     "priority": "",
+     "note": "Global release; DACH and UK chain customers. EGYM expanded its Business Suite with cross-site analytics and announced Data Hub, a standalone product that sends member-level workout data from its equipment into large chains' own systems. The press release is dated Dec. 2. EGYM's own blog is dated Nov. 27 and says Data Hub arrives at year-end. (FITT Insider press release, 2026-12-02, https://insider.fitt.co/press-release/egym-makes-member-training-visible-across-every-location/; EGYM blog, 2026-11-27, https://us.egym.com/en-us/business-suite-data-hub-update) [Sources: Claude, Saliba]"
+    },
+    {
+     "competitor": "EGYM",
+     "priority": "",
+     "note": "DACH and UK. EGYM added Skillcourt's BrainAge cognitive metric to its Branded Member App on Nov. 30, extending the third-party measures shown beside its own training data. (Health Club Management press release, 2026-11-30, https://www.healthclubmanagement.co.uk/health-club-management-press-releases/new-performance-metric-egym-integrates-skillcourt-brainage-into-the-branded-member-app/364048) [Sources: Claude, Saliba]"
+    },
+    {
+     "competitor": "Thomas Wellness at Gold's Gym",
+     "priority": "",
+     "note": "Spain. Spanish fit-out firm Thomas Wellness will equip the strength and hybrid zones and the functional, recovery, body-analysis and locker areas of Gold's Gym clubs in Spain. It has fitted Terrassa and Sant Cugat del Vallès and is working on Zaragoza, and the master franchise targets 70 to 90 clubs by 2034. The report names no equipment brands, so this is a channel change and not a competitor win. Secondhand trade report: Palco23 citing Gym Factory. (Palco23, 2026-12-01, https://palco23.mundodeportivo.com/fitness/golds-gym-se-apoya-en-thomas-wellness-para-equipar-sus-gimnasios-en-espana) [Sources: Saliba]"
+    },
+    {
+     "competitor": "Catapult",
+     "priority": "",
+     "note": "UK. The University of Nottingham signed a long-term partnership with Catapult and became the first university to fully integrate its performance system, including athlete monitoring, video and data platforms. The Saliba note says ClearSky indoor tracking is installed at the David Ross Sports Village. (University of Nottingham, 2026-11-23, https://www.nottingham.ac.uk/news/catapult-sports) [Sources: Claude, Saliba]"
+    },
+    {
+     "competitor": "Precor and Peloton",
+     "priority": "",
+     "note": "Australia; outside EMEA. Precor's Australian distributor NovoFit will sell the Precor-engineered Peloton Commercial Tread and Commercial Bike. Peloton named Australia among the first markets, with shipping expected in early 2027 and pricing to come. The note gives no EMEA distributor or date. (Australasian Leisure Management, 2026-11-30, https://www.ausleisure.com.au/news/novofit-brings-precor-engineered-peloton-commercial-series-to-australian-gyms) [Sources: Saliba]"
+    }
+   ],
+   "metadata": {
+    "processed": "11 vertical insights and 5 competitive flags from EMEA_CURATED_Week-49_2026-12-06_QA.md (week of 2026-11-30 to 2026-12-06, Saliba + Trend QA 2026-12-07). Single-source brief (Claude only); OpenAI and Gemini EMEA files missing for a fourth straight week. 4 candidates rejected at validation (3 under Rule B for one-segment URLs: Virtuagym ownership, RFU loss, Peloton Commercial rollout; 1 under Rule F: Belfast student beds).",
+    "delivered": 11,
+    "dedup": "Built from EMEA_CURATED_Week-49_2026-12-06_QA.md. 0 excluded at curation against Week 48 (9 repeats excluded upstream); 1 marked UPDATED (Six Senses The Palm, tagged UPDATED). Verticals mapped: Health Clubs to health-clubs, Hospitality Fitness to hospitality, Multi-Unit Housing to multi-unit, Sport Science / Performance Education to campus-rec (Nottingham, Loughborough), Performance / Athletics to performance (Gloucester Rugby). No EMEA section maps to military. Items marked EXTENDED WINDOW in the source carry an EXTENDED WINDOW tag. Source flags: THIN VERTICAL Performance / Athletics; TAG PROVISIONAL Sport Science; paywall count 1 of 2 (BTR News registration wall). The Nottingham insight's Context withholds the provider name, which the source names as Catapult in Competitive Flags. Page-ready verdict in the source: READY WITH EDITS. Weakest claim: that NRG's equipment for the next sites is winnable, since 14 gyms are already equipped by an unknown supplier."
+   }
+  },
+  {
+   "id": "emea-w2026-48",
+   "issue": "Issue №48 / 2026",
+   "weekRange": "November 23 – November 29, 2026",
+   "weekShort": "Nov 23–Nov 29",
+   "oneBigIdea": {
+    "headline": "Nuffield Health is funding official Hyrox training zones in more than 35 UK clubs by January and about 70 by the end of 2027.",
+    "body": "Nuffield Health is paying for dedicated training spaces, specialist equipment and instructor training, and the Health Club Management report names no equipment supplier. A second UK rollout sits beside it: Urban Gym Group opened its first UK TrainMore club in Marlow on Nov. 19 with Life Fitness equipment on the floor, opens a second in Wembley in January 2027 and is seeking more UK sites. Germany runs the other way. LifeFit Group has closed three acquisitions in 2026 and will add connected training equipment from a tracked vendor at its newest club in Munich. Field action: by Dec. 18, 2026, reach Nuffield Health's procurement lead with a single sled, erg and rig rollout proposal and ask whether the package is bought club by club or nationally. By the same date, ask Urban Gym Group who signs off the equipment package for Wembley and the next UK site. No source in this brief gives an order date for either rollout, so both calls should confirm timing first."
+   },
+   "trending": [
+    {
+     "threadId": "ownership-changes-amenity-equipment-standards",
+     "topic": "Ownership changes are putting amenity and equipment standards in new hands",
+     "weeks": 2,
+     "verticals": [
+      "multi-unit",
+      "health-clubs"
+     ],
+     "sourceCount": 1,
+     "summary": "Barings is buying I-RES for about €731 million, two local pension pools are reported to be pursuing Fizzy Living's 974-home London portfolio for about £340 million, and Principal bought the first BTR phase of Oxford North. LifeFit Group closed its third German acquisition of 2026 and will add connected equipment at conversion. Week 47 showed the same pattern through Equinox's refinancing, Kempinski's Prague acquisition and Grainger's planned disposals. Counter-evidence: the Fizzy Living deal is unconfirmed, and neither the Fizzy Living nor the Oxford North source mentions amenity or fitness plans."
+    },
+    {
+     "threadId": "premium-gym-access-spa-recovery-bundles",
+     "topic": "Premium hotels and clubs are bundling gym access with spa and recovery",
+     "weeks": 2,
+     "verticals": [
+      "hospitality",
+      "health-clubs"
+     ],
+     "sourceCount": 1,
+     "summary": "The Westin Palace in Milan sells day access to its new spa and gym at €45 midweek and €60 at weekends. Six Senses The Palm, Dubai, puts 172 branded residences on a 5,500 sq m spa and fitness complex, which serves residents, not local members. In the UK, TrainMore includes reformer Pilates, sauna and red light therapy in a £114 standard membership. Week 47 showed Hotel Kämp in Helsinki selling gym and thermal memberships and Nord Gyms in London including sauna and ice bath. Counter-evidence: a Saliba log note on a UK franchise club remodel says Pilates and recovery zones take floor space that could go to strength."
+    },
+    {
+     "threadId": "womens-sport-women-only-formats",
+     "topic": "Women's sport and women-only formats drew commitments this week",
+     "weeks": 1,
+     "verticals": [
+      "health-clubs",
+      "campus-rec",
+      "performance"
+     ],
+     "sourceCount": 1,
+     "summary": "LifeFit Group is converting Munich's My Sportlady into its fourth women-only Fitness First Black club. The UK won the 48-team 2035 FIFA Women's World Cup, 15 UK sport bodies pledged measurable commitments on equal facility access within two years, and England Netball moved Roses performance support to Loughborough University. Counter-evidence: the pledge and the hosting award carry no facility budget in the sources, and the netball partnership's value was not disclosed."
+    },
+    {
+     "threadId": "hyrox-connected-formats-across-estates",
+     "topic": "Hyrox and connected training formats are spreading across club estates",
+     "weeks": 2,
+     "verticals": [
+      "health-clubs"
+     ],
+     "sourceCount": 1,
+     "summary": "Nuffield Health is rolling official Hyrox training to about 70 UK clubs, and LifeFit will fit connected equipment from a tracked vendor at its Munich conversion. Week 47 showed a connected-fitness provider formalising a Hyrox partnership after rolling programming into more than 220 German clubs. A Saliba note adds a UK council refresh that expands connected strength machines to a second Corby leisure site. Counter-evidence: the connected-fitness provider has announced no UK Hyrox rollout, and the LifeFit and Corby installs are single sites, not estate deals."
+    }
+   ],
+   "verticals": {
+    "health-clubs": [
+     {
+      "headline": "Nuffield Health is rolling out official Hyrox training to more than 35 UK clubs by January and about 70 by the end of 2027.",
+      "tags": [
+       "MID-PREMIUM",
+       "GROWTH"
+      ],
+      "context": "Nuffield Health is funding dedicated training spaces, specialist equipment and instructor training to run 12-week Hyrox cycles of Foundation, Engine and Power classes, each ending with an in-club race simulation. Sessions cover sled work, rowing, ski ergs, farmer's carries and wall balls, and are included in membership. Named launch sites include Barbican, Birmingham Rubery, Chichester, Kingston, Oxfordshire and Plymouth; no equipment supplier was named.",
+      "implication": "Opportunity. Nuffield is funding dedicated spaces and specialist equipment for about 70 clubs, and the report names no supplier. The source does not say whether the equipment is bought centrally or club by club.",
+      "conversation": "You're building Hyrox zones in 35 clubs by January and 70 by end of 2027. Is the sled, erg and rig package being bought club by club or as one national rollout?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/Nuffield-Health-to-roll-out-official-Hyrox-training-to-around-70-clubs/363953",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "Urban Gym Group opens its first UK TrainMore club in Marlow and lines up a Wembley site for January 2027.",
+      "tags": [
+       "MID-PREMIUM",
+       "GROWTH"
+      ],
+      "context": "Netherlands-based Urban Gym Group opened TrainMore Marlow on Nov. 19 in a converted office building, with Life Fitness equipment alongside a second strength brand, reformer Pilates, infrared sauna, red light therapy and recovery included in membership. Founding memberships are £89 a month against a £114 standard rate, and members earn £1 off their next payment for each visit of 30 minutes or more, which the group calls one of its strongest retention drivers. A second UK TrainMore opens in a former high-volume club site in Wembley in January 2027, and the group, which runs more than 60 clubs across the Netherlands, UK, Ireland and the UAE, is seeking more UK sites.",
+      "implication": "Opportunity. Life Fitness equipment is on the floor at the group's first UK club. Wembley opens in January 2027 and the group is seeking more UK sites. The source does not name the Wembley supplier.",
+      "conversation": "TrainMore is opening Wembley in January and is actively hunting UK sites. Who is signing off the equipment package for site three, and can we get the Marlow floor plan in front of them as the template?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/Urban-Gym-Group-opens-first-UK-TrainMore-health-club-in-Marlow/364038",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "LifeFit Group buys Munich's women-only club My Sportlady and will reopen it as a dedicated female Fitness First Black club.",
+      "tags": [
+       "MID-PREMIUM",
+       "CAPITAL"
+      ],
+      "context": "LifeFit Group, led by CEO Martin Seibold, acquired the 1,500 sq m My Sportlady club in Munich's Glockenbach district, founded in 1984, taking its Munich portfolio to nine locations. The club will run as a women-only Fitness First Black site, joining women-only clubs in Berlin, Frankfurt and Darmstadt, and will add connected training equipment from a tracked vendor and expanded reformer Pilates. It is the third deal in LifeFit's 2026 buy-and-build run, after 21 Just Fit clubs in the Cologne area (March) and Fitness Sigmaringen (July).",
+      "implication": "Threat. My Sportlady will add connected training equipment from a tracked vendor at conversion, so LF/HS needs a strength and cardio offer that works alongside that equipment to stay on the floor.",
+      "conversation": "LifeFit is converting acquired clubs to Fitness First formats every few months. When the next one closes, how long between completion and the equipment order, and who owns the strength spec?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/LifeFit-Group-acquires-womens-only-Munich-club-My-Sportlady/363919",
+      "country": "DE",
+      "state": null
+     },
+     {
+      "headline": "MPs urge the UK government to remove barriers to placing NHS services in gyms and leisure centres.",
+      "tags": [
+       "GROWTH"
+      ],
+      "context": "The cross-party Health and Social Care Committee, chaired by Layla Moran, warned the target of 250 Neighbourhood Health Centres by 2035 is at risk and called for simpler GP funding, reformed NHS building standards and a faster District Valuer process. The government has committed £200 million for the first 50 centres, with the first 27 schemes due by March 2027, and names leisure centres as potential sites; GLL's Kendal Leisure Centre already takes more than 5,000 NHS musculoskeletal referrals a year. Separately, the Richmond Group of Charities' Nov. 19 report asked councils to score leisure contracts on reaching the least active, not on footfall.",
+      "implication": "Signal. Leisure centres are named as potential sites for Neighbourhood Health Centres, and sites that take clinical referrals serve rehab patients and older, less active users. Counter-signal: Health Club Management reported on Nov. 24 that 21 of 36 integrated care boards withdrew local Mounjaro services, which could slow NHS referrals to gyms (Saliba log).",
+      "conversation": "The first 27 neighbourhood health schemes are due by March 2027. If your sites bid for referral work, is your gym floor ready for rehab patients, or is that a refit you need to budget now?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/Health-and-Social-Care-Committee-gives-its-view-on-the-governments-pivot-to-prevention-plans/363992",
+      "country": "GB",
+      "state": null
+     }
+    ],
+    "hospitality": [
+     {
+      "headline": "Tèra Spa opens at The Westin Palace, Milan, adding a 450 sq m spa and gym open to city day guests.",
+      "tags": [
+       "URBAN",
+       "WELLNESS"
+      ],
+      "context": "The 231-key Westin Palace on Piazza della Repubblica, owned by CFH Milan Holdco, opened Tèra Spa on a project started in 2023, with BBSpa Group designing the concept and running the operation. The 450 sq m spa includes four treatment rooms, a thermal circuit and a gym equipped by a major Italian manufacturer, and sells day access to locals at €45 midweek and €60 at weekends. Investment was not disclosed.",
+      "implication": "Threat. In its home market, the Italian incumbent equipped the gym in a hotel spa run by a third-party operator, so LF/HS needs to reach the spa operator as well as the hotel brand to compete for packages like this one.",
+      "conversation": "The Westin Palace's new spa in Milan is run by a specialist operator selling day passes to locals. When a third-party operator takes over your spa, who decides the gym equipment, you or them?",
+      "source": "CLAD",
+      "sourceUrl": "https://www.cladglobal.com/CLADnews/architecture-design/Tera-Spa-opens-at-The-Westin-Palace-in-Milan/363999",
+      "country": "IT",
+      "state": null
+     },
+     {
+      "headline": "Six Senses enters the UAE on Nov. 23 with a 61-suite Palm Jumeirah resort and 172 branded residences.",
+      "tags": [
+       "WELLNESS",
+       "BRAND",
+       "EXTENDED WINDOW"
+      ],
+      "context": "Select Group and Six Senses, an IHG brand, set a Nov. 23 opening for Six Senses The Palm, Dubai, which pairs 61 suites with 172 private residences on Palm Jumeirah's West Crescent. Wellness anchors the project through a 5,500 sq m Six Senses Spa and Longevity Clinic with a hammam, vitality pool circuit, biohacking recovery lounge, movement studio and fitness spaces; the equipment supplier was not named. Select Group has Six Senses Residences Dubai Marina scheduled for 2028.",
+      "implication": "Opportunity. Branded residences put a resident population on the hotel fitness floor alongside guests. Select Group's Six Senses Residences Dubai Marina is scheduled for 2028 with the same developer, and the source names no equipment supplier for either project.",
+      "conversation": "Your residents will use the Palm fitness space daily, not just hotel guests. As you plan Dubai Marina for 2028, is the gym specified for residential traffic or for a resort?",
+      "source": "TradeArabia",
+      "sourceUrl": "https://tradearabia.com/News/489222/Six-Senses-makes-UAE-debut-with-November-23-opening-of-Palm-Jumeirah-Resort",
+      "country": "AE",
+      "state": null
+     }
+    ],
+    "multi-unit": [
+     {
+      "headline": "Barings agrees to buy Irish Residential Properties REIT for about €731 million, taking 3,611 Dublin rental homes.",
+      "tags": [
+       "BTR",
+       "PORTFOLIO"
+      ],
+      "context": "The I-RES board accepted Barings' offer of €1.386 a share, a premium of almost 31% to the Sept. 25 close, valuing the equity at about €731 million against a €1.24 billion portfolio valuation at end-2025. The 3,611-unit portfolio is 99.4% occupied, and completion is expected in Q1 2027. Barings already owns UK build-to-rent assets, including Manchester's 232-home Trilogy scheme, where it won approval this month to nearly triple amenity space and add a new gym.",
+      "implication": "Opportunity. A new owner that is adding a gym at its Manchester scheme takes control of 3,611 Irish homes in Q1 2027, so the time to pitch a portfolio-wide fitness standard is before completion.",
+      "conversation": "Barings is adding a gym and tripling amenity space at Trilogy in Manchester. Once I-RES closes in Q1, will the Dublin resident gyms be brought up to the same standard?",
+      "source": "Urban Living News",
+      "sourceUrl": "https://urbanliving.news/news/barings-to-acquire-i-res-after-e731-million-offer-accepted-by-board/",
+      "country": "IE",
+      "state": null
+     },
+     {
+      "headline": "Two local pension pools are reported to be pursuing Fizzy Living's 974-home London rental portfolio for about £340 million.",
+      "tags": [
+       "BTR",
+       "PORTFOLIO"
+      ],
+      "context": "Northern LGPS and Local Pensions Partnership Investments are reported to be pursuing Fizzy Living, owned by a Greystar and Abu Dhabi Investment Authority joint venture since 2021, after JLL was hired to run a sale earlier this year. The eight schemes sit in Canning Town, Stepney Green, Poplar, Walthamstow, Silvertown, Lewisham, Hayes and Epsom. A deal would take the buyers' UK Housing Partnership, managed by Waypoint, to nearly 6,500 rental homes, following its £1.1 billion PRS REIT purchase in late 2025. The deal is not confirmed.",
+      "implication": "Signal. Pension capital is reported to be pursuing mature London PRS stock. The deal is not confirmed, and the source does not mention amenity plans.",
+      "conversation": "If Fizzy Living changes hands, eight established London schemes get a new owner at once. Do you know who will set the amenity standard for the combined 6,500-home portfolio?",
+      "source": "Urban Living News",
+      "sourceUrl": "https://urbanliving.news/finance-and-investment/pension-fund-partners-eyeing-340-million-fizzy-living-acquisition/",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "Principal Asset Management buys Hill's 67-home Canalside Quarter at Oxford North for £27.3 million.",
+      "tags": [
+       "BTR"
+      ],
+      "context": "Principal Asset Management agreed to buy the 67 one- to three-bedroom build-to-rent homes from The Hill Group, the first residential phase of the £700 million Oxford North masterplan, which also includes lab space, workplaces and retail. Amenities and completion date were not disclosed.",
+      "implication": "Signal. An institutional buyer took the first residential phase of a £700 million masterplan. Amenities were not disclosed, so the fitness provision is a question to ask, not a known spec.",
+      "conversation": "Canalside Quarter is the first residential phase at Oxford North. Is the resident fitness space specified yet, and will it carry through to later phases?",
+      "source": "Urban Living News",
+      "sourceUrl": "https://urbanliving.news/finance-and-investment/hill-and-principal-agree-27-3-million-btr-deal/",
+      "country": "GB",
+      "state": null
+     }
+    ],
+    "campus-rec": [
+     {
+      "headline": "England Netball names Loughborough University its performance partner for the Vitality Roses and pathway squads.",
+      "tags": [
+       "SPORTS SCIENCE",
+       "S&C",
+       "EXTENDED WINDOW"
+      ],
+      "context": "Loughborough University will provide sports science, performance support and applied research to the Vitality Roses and the Roses Pathway, from emerging talent to the senior international squad, ahead of the 2027 Netball World Cup in Sydney. Players gain access to the university's experts and facilities; duration and value were not disclosed. Manchester's Co-op Live hosts the Netball World Cup 2031.",
+      "implication": "Signal. England Netball's squads will use Loughborough's experts and facilities, which makes the university the facility owner for that programme's strength and conditioning space.",
+      "conversation": "With England Netball's squads now training through Loughborough, is your performance gym sized for a national programme on top of student and research use?",
+      "source": "Loughborough University",
+      "sourceUrl": "https://www.lboro.ac.uk/news-events/news/2026/november/lboro-uni-england-netball-extend-partnership/",
+      "country": "GB",
+      "state": null
+     }
+    ],
+    "performance": [
+     {
+      "headline": "The UK wins hosting rights for the 2035 FIFA Women's World Cup, with 22 proposed stadiums across 16 cities.",
+      "tags": [
+       "WOMEN'S SPORTS",
+       "LEAGUE-LEVEL"
+      ],
+      "context": "FIFA awarded the 2035 tournament to the four UK associations on Nov. 23, with 104 matches, 48 teams and an expected 4.5 million ticket sales, making it the largest single-sport event ever staged in the UK. The bid proposed 22 stadiums in 16 host cities; FIFA will confirm final venues and team training sites later. Legacy work over the next eight and a half years targets access, workforce and investment in women's football at every level.",
+      "implication": "Opportunity. FIFA will confirm team training sites later, which gives clubs and universities that want to host a reason to review their S&C facilities before selection.",
+      "conversation": "FIFA will pick 2035 team base camps from venues like yours. Is upgrading your performance gym part of the bid, or something you'd fund after selection?",
+      "source": "UK Sport",
+      "sourceUrl": "https://www.uksport.gov.uk/news/2026/11/23/uk-awarded-hosting-rights-for-fifa-womens-world-cup-2035",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "Fifteen UK sport bodies, including the FA, RFU and WSL, back a pledge to make the UK the leading nation for women's sport.",
+      "tags": [
+       "WOMEN'S SPORTS",
+       "LEAGUE-LEVEL",
+       "EXTENDED WINDOW"
+      ],
+      "context": "The Equal Sport Project, launched Nov. 10 and backed by the FA, RFU, England Netball, UK Sport, Sport England, Team GB, the WSL and Brighton and Hove Albion, asks each organisation to make a measurable commitment within two years on one of five priorities, including equal access to facilities. England Rugby will open-source its Red Roses growth playbook, and Premiership Women's Rugby and the FA will prioritise female leadership programmes. The government cited £400 million for grassroots facilities and doubled priority pitch access for women and girls.",
+      "implication": "Signal. Leagues and governing bodies have committed publicly to equal facility access, which gives women's teams sharing club training grounds a formal basis to request dedicated gym time and space.",
+      "conversation": "Your league has signed up to equal facility access within two years. Does your women's squad have its own gym time and equipment, or is that the commitment you plan to make?",
+      "source": "UK Sport",
+      "sourceUrl": "https://www.uksport.gov.uk/news/2026/11/10/landmark-commitment-to-make-uk-leading-nation-for-sport-for-women-and-girls",
+      "country": "GB",
+      "state": null
+     }
+    ]
+   },
+   "flags": [
+    {
+     "competitor": "Technogym",
+     "priority": "",
+     "note": "Italy, Milan. Technogym equipped the gym in the new 450 sq m Tèra Spa at The Westin Palace, Milan, run by third-party spa operator BBSpa Group. This is the second Technogym hotel spa install flagged in two weeks, after Hotel Kämp in Helsinki (Week 47). (CLAD, 2026-11-24, https://www.cladglobal.com/CLADnews/architecture-design/Tera-Spa-opens-at-The-Westin-Palace-in-Milan/363999) [Sources: Claude]"
+    },
+    {
+     "competitor": "EGYM",
+     "priority": "",
+     "note": "Germany, Munich. EGYM connected training equipment is planned for LifeFit Group's newly acquired 1,500 sq m My Sportlady club, which reopens as a women-only Fitness First Black site. LifeFit's Fitness First Germany already runs an EGYM-based app across more than 220 clubs (Week 47). (Health Club Management, 2026-11-24, https://www.healthclubmanagement.co.uk/health-club-management-news/LifeFit-Group-acquires-womens-only-Munich-club-My-Sportlady/363919) [Sources: Claude]"
+    },
+    {
+     "competitor": "EGYM",
+     "priority": "",
+     "note": "UK, Nuffield Hyrox rollout. The report on Nuffield Health's 70-club Hyrox build names no equipment supplier. EGYM formalised a strategic Hyrox partnership on Nov. 12 (Week 47) but has announced no UK rollout. EGYM is the tracked vendor with the closest Hyrox tie. (Health Club Management, 2026-11-24, https://www.healthclubmanagement.co.uk/health-club-management-news/Nuffield-Health-to-roll-out-official-Hyrox-training-to-around-70-clubs/363953) [Sources: Claude]"
+    },
+    {
+     "competitor": "Matrix and EGYM",
+     "priority": "",
+     "note": "UK, Corby. North Northamptonshire Council said on Nov. 26 that the gyms at Corby East Midlands International Pool and Lodge Park Sports Centre will get new Matrix equipment and expanded EGYM smart strength machines, with Corby Pool getting its first EGYM install. Gym closures run from Nov. 29 to Jan. 9, 2027. The work is part of a wider £530,000 leisure programme. A two-site council refresh, but a clean Matrix plus EGYM public-leisure win. (North Northamptonshire Council, 2026-11-26, https://www.northnorthants.gov.uk/news/major-improvements-coming-gyms-corby-leisure-facilities-temporary-gym-closures-during-upgrades) [Sources: Saliba]"
+    },
+    {
+     "competitor": "Technogym",
+     "priority": "",
+     "note": "Italy, Milan. Palazzo Parigi Hotel & Grand Spa renovated its 200 sq m gym with Technogym's full Sand Stone range, the line's first full hotel install in Italy, including Artis Cardio, Artis Biostrength and Technogym Checkup, according to Pambianco Design on Nov. 25. No Technogym release was found. Technogym is selling finish and interior fit as a buying reason in luxury hotels. (Pambianco Design, 2026-11-25, https://design.pambianconews.com/technogym-lancia-sand-stone-a-palazzo-parigi/) [Sources: Saliba]"
+    }
+   ],
+   "metadata": {
+    "processed": "12 vertical insights and 5 competitive flags from EMEA_CURATED_Week-48_2026-11-29_QA.md (week of 2026-11-23 to 2026-11-29, Saliba + Trend QA 2026-12-02). Single-source brief (Claude only); OpenAI and Gemini EMEA files missing for a third straight week.",
+    "delivered": 12,
+    "dedup": "Built from EMEA_CURATED_Week-48_2026-11-29_QA.md. 0 excluded at curation against Week 47 (2 repeats excluded upstream); 0 marked UPDATED. Verticals mapped: Health Clubs to health-clubs, Hospitality Fitness to hospitality, Multi-Unit Housing to multi-unit, Sport Science / Performance Education to campus-rec (Loughborough and England Netball), Performance / Athletics to performance (FIFA 2035, Equal Sport Project). No EMEA section maps to military. Items marked EXTENDED WINDOW in the source carry an EXTENDED WINDOW tag. Source flags: THIN VERTICAL Sport Science / Performance Education; TAG PROVISIONAL Sport Science; PRS insight (Fizzy Living) mapped to BTR and PORTFOLIO. Six Senses relies on pre-opening regional press (2026-11-04) and Fizzy Living is a reported, unconfirmed deal. Page-ready verdict in the source: READY WITH EDITS. Weakest claim: that Nuffield Health has named no equipment supplier."
+   }
+  },
+  {
+   "id": "emea-w2026-47",
+   "issue": "Issue №47 / 2026",
+   "weekRange": "November 16 – November 22, 2026",
+   "weekShort": "Nov 16–Nov 22",
+   "oneBigIdea": {
+    "headline": "Three EMEA projects with fixed 2027 openings will lock fitness specs in the next 90 days, and rivals are already selling service, not hardware, into that window.",
+    "body": "A newly owned luxury hotel in Prague relaunches in early 2027, Croatia's national football training centre opens in June 2027, and the UK's largest listed build-to-rent landlord delivers a 401-home Southall scheme in mid-2027. Each buyer is either an owner that controls its own capex or a funded public body with a confirmed budget, so the equipment decision sits with a small number of named people and lands during fit-out in the first half of 2027. At the same time, a tracked vendor launched a UK service programme claiming 99% uptime and a 95% first-time fix rate, and a connected-fitness provider is embedding branded programming across more than 220 German clubs. Field action: by Jan. 31, 2027, name the spec owner at Kempinski Augustine Prague, the Croatian Football Federation centre and Grainger's The Merrick, and open with a lifetime cost and service-response proposal before hardware pricing. If LF/HS acts now, it competes on its own terms at spec stage; if it waits for tender, it bids against a service promise the buyer has already accepted."
+   },
+   "trending": [
+    {
+     "threadId": "capital-ownership-events-next-spec-decisions",
+     "topic": "Capital and ownership events are setting the next fitness spec decisions",
+     "weeks": 2,
+     "verticals": [
+      "health-clubs",
+      "hospitality",
+      "multi-unit"
+     ],
+     "sourceCount": 1,
+     "summary": "Equinox secured more than $1 billion for portfolio investment and a 50-club pipeline under a new CEO, Kempinski is relaunching the first hotel it has wholly owned in 50 years, and Grainger has £825 million of non-core homes marked for sale while delivering 580 new ones. Week 46 showed the same pattern through four club and BTR acquisitions in Portugal, France, Germany and London. Each event hands spec authority to an owner or new leadership team before any tender opens."
+    },
+    {
+     "threadId": "service-software-battleground",
+     "topic": "Service and software are now the competitive battleground",
+     "weeks": 2,
+     "verticals": [
+      "health-clubs",
+      "multi-unit"
+     ],
+     "sourceCount": 1,
+     "summary": "A tracked vendor launched a UK technical service programme with five plans, 24-hour priority parts and claimed 99% uptime, and a connected-fitness provider formalised its HYROX partnership after rolling programming into more than 220 German clubs (first flagged in Week 46). Grainger is targeting an EBITDA margin above 60%, which turns amenity service cost into a board-level metric. The hardware conversation now starts with uptime and service response."
+    },
+    {
+     "threadId": "luxury-hotels-boutiques-strength-recovery-membership",
+     "topic": "Luxury hotels and premium boutiques are selling strength plus recovery as a membership",
+     "weeks": 2,
+     "verticals": [
+      "hospitality",
+      "health-clubs"
+     ],
+     "sourceCount": 1,
+     "summary": "Helsinki's Hotel Kämp now sells gym and thermal memberships through a 1,200 sq m spa members' club, following London's St Clement in Week 46. In London, Nord Gyms charges £175 a month for a platform-and-rack strength floor with sauna and ice bath included. Prague's Kempinski Augustine is pairing a 24-hour fitness centre with a spa and hammam in its 2027 relaunch. Club-grade equipment is moving into spaces once specified as guest amenities."
+    },
+    {
+     "threadId": "funded-performance-build-cycles",
+     "topic": "Funded performance build cycles carry fixed dates",
+     "weeks": 2,
+     "verticals": [
+      "campus-rec",
+      "performance"
+     ],
+     "sourceCount": 1,
+     "summary": "UK Sport has confirmed more than £330 million for the LA 2028 cycle and a record £33 million for winter sport, and the Croatian Football Federation set a June 2027 opening for its national training centre. Week 46 showed elite football and university sport investing in strength space in Spain, Germany and the UK. Funded buyers with dated openings can be worked to a calendar."
+    }
+   ],
+   "verticals": {
+    "health-clubs": [
+     {
+      "headline": "UK youth employment review proposes hiring grants of £2,000 to £3,000 per hire for small employers, including independent clubs.",
+      "tags": [
+       "MID-PREMIUM",
+       "GROWTH"
+      ],
+      "context": "The Milburn review, published Nov. 17, aims to cut the share of 16- to 24-year-olds not in education, employment or training from about 13% to 5% by 2036. It proposes raising the apprenticeship incentive from £2,000 to £2,500, extending a £3,000 Youth Jobs Grant, and adding a £2,000 recruitment premium for firms with fewer than 50 staff. ukactive says 30% of the fitness workforce is aged 16 to 24. The proposed National Insurance relief for 21- to 24-year-olds initially covers only retail and hospitality, and none of the measures are policy until a White Paper in early 2027.",
+      "implication": "Signal. If the small-employer premium survives the White Paper, independent clubs and franchisees in England gain margin they can redirect to floor refresh, which favours suppliers offering flexible finance to single-site and small multi-site buyers.",
+      "conversation": "The proposed youth hiring grants would be worth £2,000 to £5,000 per new front-of-house hire at a small club if they pass in 2027. If that frees budget, is the strength floor next in line?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/Milburn-calls-for-more-apprenticeships-and-lower-hiring-costs-to-tackle-youth-employment-crisis/363985",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "Nord Gyms plans a London cluster built on strength training and contrast therapy at £175 a month.",
+      "tags": [
+       "LUXURY",
+       "GROWTH",
+       "EXTENDED WINDOW"
+      ],
+      "context": "Nord Gyms will open its first club, Nord N8 in Crouch End, by January, with a plan for a cluster of London sites within five years and national expansion within 10. The format combines racks with integrated lifting platforms, cable stations and free weights from a Swedish strength manufacturer with a sauna, ice bath and experience shower included in every membership. Standard membership is £175 a month and personal training is £75 a session.",
+      "implication": "Threat. London's boutique strength tier is specifying premium free-weight and platform packages from a Scandinavian rival from day one, so LF/HS needs a platform-and-rack offer at that price point before the next cluster sites go to tender.",
+      "conversation": "New London boutiques are charging £175 a month for a strength floor plus recovery. Does your next site plan have the lifting platforms and rack density to compete at that price?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/Nord-Gyms-to-launch-training-and-contrast-therapy-concept-in-London/363945",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "Equinox names Brendan Whitworth CEO and secures more than $1 billion to fund about 50 new clubs.",
+      "tags": [
+       "LUXURY",
+       "CAPITAL",
+       "EXTENDED WINDOW"
+      ],
+      "context": "Equinox appointed former Anheuser-Busch chief executive Brendan Whitworth as CEO, with Harvey Spevak moving to chair. A refinancing backed by Silver Lake, Related Companies principals, Ares and Sixth Street provides more than $1 billion for portfolio investment, member experience and growth. The group runs 118 clubs across the US, Canada and the UK and has a pipeline of about 50 new clubs; locations, including any new UK sites, were not disclosed.",
+      "implication": "Opportunity. New leadership with capital earmarked for member experience and 50 new sites puts club standards on the table in year one, which opens a window to pitch the London estate before the next refurbishment spec is set.",
+      "conversation": "Equinox has new leadership and more than $1 billion to spend on its clubs. Is your London team expecting a standards review ahead of the next refurbishment cycle?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/Equinox-appoints-Brendan-Whitworth-as-CEO-as-refinancing-supports-50-club-pipeline/363918",
+      "country": "GLOBAL",
+      "state": null
+     }
+    ],
+    "hospitality": [
+     {
+      "headline": "Kempinski will relaunch Prague's 101-room Augustine Hotel in early 2027 after its first wholly owned acquisition in 50 years.",
+      "tags": [
+       "BRAND",
+       "WELLNESS",
+       "EXTENDED WINDOW"
+      ],
+      "context": "Kempinski bought the Augustine Hotel beneath Prague Castle in April 2026 and will relaunch it as Kempinski Augustine Hotel, Prague, in early 2027, with LDS Design Studio leading a redesign of all 101 rooms. Wellness is part of the transformation, with a spa, hammam, sauna, steam room and a 24-hour fitness centre with cardio and strength equipment. Kempinski has not said whether the spa or fitness space will be expanded or re-equipped.",
+      "implication": "Opportunity. A hotel group that owns rather than manages the asset controls the capex decision directly, and an early-2027 relaunch puts the fitness centre spec on the table in the next few months.",
+      "conversation": "With the Augustine relaunch set for early 2027, has the fitness centre equipment list been locked, or is it still open alongside the room redesign?",
+      "source": "CLAD",
+      "sourceUrl": "https://www.cladglobal.com/news.cfm?codeid=363871",
+      "country": "CZ",
+      "state": null
+     },
+     {
+      "headline": "Helsinki's Hotel Kämp opens a 1,200-square-metre spa and gym to local members after its largest refurbishment.",
+      "tags": [
+       "URBAN",
+       "WELLNESS",
+       "EXTENDED WINDOW"
+      ],
+      "context": "Hotel Kämp added a 1,200 sq m spa, a gym, a yoga studio and 22 rooms in a new wing as part of its largest modern refurbishment, due to finish this autumn. The spa opened to guests in July and the Kämp Spa Members' Club launched Aug. 1, selling a limited number of memberships that include gym and thermal access; Nordic Hotels & Resorts calls it the largest luxury spa in central Helsinki. The gym is equipped by a major Italian manufacturer.",
+      "implication": "Threat. Following London's St Clement, a second EMEA luxury hotel is selling its gym to local members, and the incumbent Italian supplier is winning these club-grade hotel specs in the Nordics.",
+      "conversation": "Luxury hotels in Helsinki and London are now selling gym memberships to locals. If your fitness space is becoming a revenue line, is the equipment built for member traffic or guest traffic?",
+      "source": "CLAD",
+      "sourceUrl": "https://www.cladglobal.com/news.cfm?codeid=363798",
+      "country": "FI",
+      "state": null
+     }
+    ],
+    "multi-unit": [
+     {
+      "headline": "Grainger grows earnings 12% on an 11,025-home rental portfolio and earmarks £825 million of non-core sales.",
+      "tags": [
+       "BTR",
+       "PORTFOLIO"
+      ],
+      "context": "Grainger, the UK's largest listed residential landlord, reported FY26 EPRA earnings of £60.2 million, up 12.1%, with net rental income up 5.3% to £130.2 million and occupancy at 97.1%. Its 11,025 homes are valued at £3.6 billion; the committed pipeline includes The Merrick, Southall (401 homes, mid-2027) and Alloy Apartments, Guildford (179 homes, mid-2028). Management targets £72 million in earnings by FY29 and an EBITDA margin above 60%, and has £825 million of non-core assets marked for sale. Figures come from a same-day summary of the results presentation; verify against the Grainger RNS before external use.",
+      "implication": "Opportunity. A landlord targeting margins above 60% while letting two new London-area schemes has a direct reason to buy amenity on lifetime service cost and uptime, and a 61% resident retention rate gives it a reason to keep existing resident gyms current.",
+      "conversation": "Grainger is targeting margins above 60% while delivering 580 new homes in Southall and Guildford. Does your amenity plan show lifetime service cost, not just purchase price?",
+      "source": "Investing.com (summary of Grainger FY26 results presentation)",
+      "sourceUrl": "https://www.investing.com/news/company-news/grainger-fy26-slides-12-earnings-growth-amid-btr-market-opportunity-93CH-5038232",
+      "country": "GB",
+      "state": null
+     }
+    ],
+    "performance": [
+     {
+      "headline": "UK Sport confirms more than £330 million for the LA 2028 cycle and a record £33 million for winter sports.",
+      "tags": [
+       "SPORTS SCIENCE"
+      ],
+      "context": "UK Sport is investing more than £330 million of National Lottery and government funding in Olympic and Paralympic sports for the LA 2028 cycle, and a record of more than £33 million in winter sports ahead of the French Alps 2030 Games. The funding covers coaching, facilities, sports science and medical support for funded athletes. The figures were restated at a Westminster event on Nov. 17 marking 32 years of National Lottery funding; they are not new allocations.",
+      "implication": "Signal. Funded national governing bodies hold a confirmed cycle budget through 2028, so S&C refresh and facility requests at accredited training centres can be scheduled now rather than waiting on funding decisions.",
+      "conversation": "Your LA 2028 funding is confirmed. Is the strength and conditioning space at your training centre on the plan for this cycle, or deferred to the next?",
+      "source": "UK Sport",
+      "sourceUrl": "https://www.uksport.gov.uk/news/2026/11/19/uk-sport-celebrates-32-years-of-the-national-lotterys-investment",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "Croatia's football federation sets a June 2027 opening for its national training centre.",
+      "tags": [
+       "LEAGUE-LEVEL",
+       "EXTENDED WINDOW"
+      ],
+      "context": "The Croatian Football Federation told its Nov. 10 assembly in Zagreb that its national training centre is under construction and will open in June 2027 if it stays on schedule, with support from the Croatian government, UEFA and FIFA. The assembly approved a 2027 budget with projected revenue of €61.18 million and a surplus of €8.14 million. Cost, site and gym specifications were not disclosed.",
+      "implication": "Opportunity. A federation facility opening in June 2027 places its performance-gym order during fit-out in the first half of 2027, which is the window to get on the supplier shortlist.",
+      "conversation": "Your national centre is due to open in June 2027. Who is specifying the performance gym, and has the equipment package gone to tender?",
+      "source": "Inside World Football",
+      "sourceUrl": "https://www.insideworldfootball.com/2026/11/10/hns-rips-doubters-announces-june-2027-opening-for-national-training-centre",
+      "country": "HR",
+      "state": null
+     }
+    ]
+   },
+   "flags": [
+    {
+     "competitor": "EGYM",
+     "priority": "",
+     "note": "Germany. [UPDATED] EGYM and HYROX formalised a strategic partnership on Nov. 12. HYROX Training+ has been live in Fitness First Germany's EGYM-based app across more than 220 clubs since Oct. 1, with later phases promised and no UK rollout announced. First flagged in Week 46 as a launch technology partnership. (Health Club Management press release, 2026-11-12, https://www.healthclubmanagement.co.uk/health-club-management-press-releases/egym-and-hyrox-enter-strategic-partnership/363960) [Sources: Claude]"
+    },
+    {
+     "competitor": "Technogym",
+     "priority": "",
+     "note": "UK and group-wide. Technogym launched Technogym Technical Service in the UK, an AI-led support programme with five service plans, 24-hour priority parts, and claimed 99% uptime and a 95% first-time fix rate across more than 1,500 engineers. This targets service as a primary selling point against LF/HS in UK tenders. (Health Club Management press release, 2026-10-28, https://www.healthclubmanagement.co.uk/health-club-management-press-releases/technogym-technical-service-a-premium-ai-powered-service-to-optimise-the-operator-experience/363857) [Sources: Claude]"
+    },
+    {
+     "competitor": "Technogym",
+     "priority": "",
+     "note": "Finland. Technogym equips the gym in Hotel Kämp's new 1,200 sq m spa and members' club in Helsinki, extending its Nordic luxury hotel footprint. (CLAD, 2026-10-30, https://www.cladglobal.com/news.cfm?codeid=363798) [Sources: Claude]"
+    },
+    {
+     "competitor": "Eleiko",
+     "priority": "",
+     "note": "UK, London. Eleiko supplies the full strength floor, including racks with integrated platforms, cables and free weights, at Nord Gyms' first London site, a boutique format planning a multi-site London cluster. (Health Club Management, 2026-11-11, https://www.healthclubmanagement.co.uk/health-club-management-news/Nord-Gyms-to-launch-training-and-contrast-therapy-concept-in-London/363945) [Sources: Claude]"
+    }
+   ],
+   "metadata": {
+    "processed": "8 vertical insights found in the file (its metadata states 9) and 4 competitive flags from EMEA_CURATED_Week-47_2026-11-22.md (week of 2026-11-16 to 2026-11-22; no QA version existed). Single-source brief (Claude only); OpenAI and Gemini EMEA files missing for a second straight week. 1 candidate rejected at validation (UK BTR starts fall 63%, outside the 30-day window).",
+    "delivered": 8,
+    "dedup": "Built from EMEA_CURATED_Week-47_2026-11-22.md (not a QA file). 0 excluded at curation against Week 46 (7 repeats excluded upstream); 1 marked UPDATED (EGYM and HYROX partnership flag). Verticals mapped: Health Clubs to health-clubs, Hospitality Fitness to hospitality, Multi-Unit Housing to multi-unit, Sport Science / Performance Education to performance (UK Sport LA 2028 funding, a national funding body with no university link, so it did not fit campus-rec), Performance / Athletics to performance (Croatia). No EMEA section maps to military. Items marked EXTENDED WINDOW in the source carry an EXTENDED WINDOW tag. Source flags: THIN VERTICAL for Multi-Unit Housing, Sport Science and Performance / Athletics; TAG PROVISIONAL Sport Science. Grainger figures come from an Investing.com summary and should be checked against the RNS before field use. This file predates the Saliba QA pass, so its Trending and One Big Idea wording was not corrected the way Weeks 48 to 50 were."
+   }
+  },
+  {
+   "id": "emea-w2026-46",
+   "issue": "Issue №46 / 2026",
+   "weekRange": "November 9 – November 15, 2026",
+   "weekShort": "Nov 9–Nov 15",
+   "oneBigIdea": {
+    "headline": "Four EMEA ownership moves in two weeks put more than 1,400 EMEA clubs and homes up for re-specification before mid-2027.",
+    "body": "New owners took or agreed to take control of budget and premium clubs in Portugal, France and Germany, and a pension-fund buyer is in talks for a London build-to-rent portfolio. Each deal brings a new owner that sets group equipment standards: Planet Fitness is converting Be-Fit's 25 Portuguese clubs to its brand, Providence Equity is lining up Fitness Park beside VivaGym and Synergym, and Virgin Active closes on Holmes Place Germany's 13 clubs in mid-December. The window is the gap between signing and the new owner's first group-wide spec decision, which for Holmes Place Germany starts at completion next month and for Fitness Park starts at regulatory approval. Field action: before Dec. 15, map the purchasing lead at each acquired estate and at the acquirer's head office, and table a portfolio-level refresh and service proposal rather than site-by-site quotes. If LF/HS waits for RFPs, the incumbent at the acquirer sets the spec, and a lower-cost entrant bids the price-led balance."
+   },
+   "trending": [
+    {
+     "threadId": "consolidation-group-spec-buyers",
+     "topic": "Consolidation turns single-site buyers into group-spec buyers",
+     "weeks": 1,
+     "verticals": [
+      "health-clubs",
+      "multi-unit"
+     ],
+     "sourceCount": 1,
+     "summary": "Planet Fitness closed its EUR 102.5 million Be-Fit purchase, Providence Equity agreed to buy Fitness Park's 467-plus clubs, and Virgin Active agreed to buy Holmes Place Germany for EUR 135 million. In London, Northern LGPS and LPPI are in talks for the 974-home Fizzy Living BTR portfolio. Every one of these deals hands an existing estate to an owner with its own procurement standard."
+    },
+    {
+     "threadId": "fitness-space-health-infrastructure",
+     "topic": "Fitness space is being sold as health infrastructure",
+     "weeks": 1,
+     "verticals": [
+      "health-clubs",
+      "hospitality"
+     ],
+     "sourceCount": 1,
+     "summary": "The UK government told integrated care boards to work with physical activity providers on falls and MSK prevention, and 144 MSK Physical Activity Hubs will run through March 2028. In London, The Health Club at St Clement opened as a 25,000 sq ft membership club with Cleveland Clinic named as a collaborator. Both point buyers toward accessible strength and rehab-capable equipment zones."
+    },
+    {
+     "threadId": "elite-performance-facilities-rebuilt",
+     "topic": "Elite performance facilities are being rebuilt and repositioned",
+     "weeks": 1,
+     "verticals": [
+      "performance",
+      "campus-rec"
+     ],
+     "sourceCount": 1,
+     "summary": "FC Barcelona paused a residence project to fund a larger first-team gym, a Chinese strength manufacturer signed a partnership with 1. FC Union Berlin, and Loughborough University joined a national pledge that includes equal access to sports facilities for women. Performance floors in EMEA are both expanding and being contested on price."
+    }
+   ],
+   "verticals": {
+    "health-clubs": [
+     {
+      "headline": "Planet Fitness completes EUR 102.5 million purchase of Portugal's Be-Fit, adding 25 clubs.",
+      "tags": [
+       "HVLP",
+       "CAPITAL",
+       "EXTENDED WINDOW"
+      ],
+      "context": "Planet Fitness closed the Be-Fit acquisition on Oct. 30 for about EUR 100 million in cash plus up to EUR 2.5 million in earn-outs, gaining 25 clubs and about 80,000 members across mainland Portugal and Madeira. Portugal is its sixth international market and sits beside its existing Spanish clubs. Be-Fit management stays in place for now; the clubs will convert to the Planet Fitness brand over time, and the company has left open the option to refranchise the Portuguese business.",
+      "implication": "Threat and opportunity. A 25-club brand conversion brings a standardised equipment spec, and a global HVLP brand entering Portugal puts incumbent suppliers under pressure to match its group vendor terms or lose the conversion package.",
+      "conversation": "With Be-Fit moving to the Planet Fitness brand, every Portuguese HVLP operator is about to be benchmarked against that format. Is your strength and cardio mix ready for that comparison before 2027 budgets lock?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/Planet-Fitness-buys-Portugals-Be-Fit-for-1025m/363939",
+      "country": "PT",
+      "state": null
+     },
+     {
+      "headline": "Providence Equity agrees to buy France's Fitness Park, a 467-club budget chain.",
+      "tags": [
+       "HVLP",
+       "CAPITAL",
+       "EXTENDED WINDOW"
+      ],
+      "context": "Providence Equity Partners agreed to acquire Fitness Park Group, with more than 467 corporate and franchised clubs and 1.7 million members, subject to regulatory approval. Terms were not disclosed; HCM previously reported a bid of about EUR 600 million. France is the core market, master franchises cover Spain, Portugal, Morocco and Italy, and Belgium openings are planned. Providence already owns VivaGym, which agreed in April 2026 to buy Synergym, taking that Iberian network past 450 clubs.",
+      "implication": "Signal. One private equity owner is set to control more than 900 budget clubs across France and Iberia. That scale creates the conditions for group-level frame agreements, and suppliers without coverage in both markets risk exclusion.",
+      "conversation": "Fitness Park franchisees in France and Spain are about to answer to the owner of VivaGym. Do you want your next refresh locked before group purchasing terms arrive?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/-Providence-agrees-Fitness-Park-acquisition-strengthening-European-fitness-interests/363874",
+      "country": "GLOBAL",
+      "state": null
+     },
+     {
+      "headline": "UK government backs local commissioning of gyms for healthy ageing but declines a national framework.",
+      "tags": [
+       "MID-PREMIUM",
+       "GROWTH"
+      ],
+      "context": "The government's Oct. 22 response to the Health and Social Care Committee's healthy ageing report recognises leisure facilities and qualified exercise professionals in prevention and rehabilitation, and directs integrated care boards to work with physical activity providers. Evidence to MPs showed only 5% of integrated care boards and 15% of local authorities had commissioned falls-management exercise. The MSK Physical Activity Hubs programme will reach more than 34,000 people through 144 hubs between August 2026 and March 2028. The government did not commit to the national commissioning framework MPs requested.",
+      "implication": "Opportunity. In England, referral revenue will be won locally through integrated care boards, so operators with assisted, low-load and selectorised strength zones are best placed to bid for falls and MSK pathways.",
+      "conversation": "Integrated care boards in England are being told to commission local providers for falls and MSK programmes. Does your club have the accessible strength zone that qualifies it for that referral income?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/Government-recognises-fitness-sectors-role-in-healthy-ageing/363938",
+      "country": "GB",
+      "state": null
+     }
+    ],
+    "hospitality": [
+     {
+      "headline": "St Clement opens a 25,000-square-foot medical and fitness club inside its new London hotel.",
+      "tags": [
+       "URBAN",
+       "WELLNESS"
+      ],
+      "context": "The Health Club at St Clement, inside the new London hotel from Soho House founder Nick Jones at the 180 The Thames development near Temple, has opened its gym and is taking membership enquiries. Its 25m pool and spa are listed as opening soon. The 25,000 sq ft (about 2,323 sq m) club combines medical, fitness and wellness services, with Cleveland Clinic, BeforeTheLights and Lore named as collaborators. Pricing has not been announced.",
+      "implication": "Signal. London luxury hotels are building gyms as stand-alone membership clubs with clinical partners, which raises the spec from guest amenity to commercial club grade and moves the buying decision toward club operators.",
+      "conversation": "London luxury hotels are now selling outside memberships to their gyms. If your fitness space is becoming a revenue line, is the equipment spec built to club grade or guest-amenity grade?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/The-Health-Club-at-St-Clement-brings-medicine-fitness-and-wellness-together-in-Londons-180-The-Thames/363914",
+      "country": "GB",
+      "state": null
+     }
+    ],
+    "multi-unit": [
+     {
+      "headline": "UK pension funds are in talks to buy the 974-home Fizzy Living build-to-rent portfolio for about GBP 340 million.",
+      "tags": [
+       "BTR",
+       "PORTFOLIO"
+      ],
+      "context": "Northern LGPS and Local Pensions Partnership Investments are in talks to buy Fizzy Living, an eight-asset portfolio of 974 build-to-rent homes in and around London owned by an ADIA and Greystar joint venture. JLL was appointed earlier in 2026 to run the sale. On completion, the homes join the buyers' UK Housing Partnership alongside PRS REIT's single-family stock, forming a platform of about 6,500 rental homes.",
+      "implication": "Opportunity. A pension-fund owner consolidating seasoned London BTR assets has a reason to standardise amenity specs across the portfolio, which opens a portfolio-wide refresh conversation on gyms that are now several years old.",
+      "conversation": "Older London BTR gyms are changing hands as portfolios consolidate. Do you have a portfolio-wide amenity refresh plan ready before the new owner sets its own standard?",
+      "source": "Bisnow",
+      "sourceUrl": "https://www.bisnow.com/news/london/build-to-rent/uk-pension-funds-set-for-340m-btr-buy",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "European student housing investors plan to grow their bed counts 93%, led by Southern Europe and the UK.",
+      "tags": [
+       "STUDENT HOUSING",
+       "PORTFOLIO"
+      ],
+      "context": "The 2026 European PBSA Investment Barometer from Savills and The Class Foundation surveyed 19 investors and operators holding more than 107,000 beds worth about EUR 18.1 billion. They expect to pass 205,000 beds within two to five years, which needs another EUR 15.8 billion of capital. Southern Europe took a record 27% of European PBSA investment in the first nine months of 2026. Spain (15%), Italy (13%) and the UK (13%) are the preferred markets.",
+      "implication": "Opportunity. Nearly 100,000 planned beds weighted to Spain, Italy and the UK means new-build amenity packages, and suppliers with dealer coverage in Iberia and Italy are best placed to win the gym specs.",
+      "conversation": "Student housing investors plan to nearly double their European beds, with Spain and Italy leading. Which of your schemes are still at design stage, where the gym spec is still open?",
+      "source": "Savills",
+      "sourceUrl": "https://www.savills.co.uk/insight-and-opinion/savills-news/396596/international-investors-target-pbsa-in-southern-europe-and-the-uk",
+      "country": "GLOBAL",
+      "state": null
+     }
+    ],
+    "campus-rec": [
+     {
+      "headline": "Loughborough University becomes a founding backer of the national Equal Sport Project for women's sport.",
+      "tags": [
+       "SPORTS SCIENCE"
+      ],
+      "context": "Loughborough University committed to the Equal Sport Project, a national initiative also backed by UK Sport, Sport England, Team GB, the FA, the RFU, England Netball and the LTA. One of its five ambitions is equal access to sports facilities. Loughborough's pledge covers women's professional sport through its Loughborough Lightning franchise, career pathways, and research through its Flagship Research Institute for Women in Sport. No investment figure was disclosed.",
+      "implication": "Signal. The UK's leading sport-science university is publicly committed to equal facility access for women, a commitment that carries into S&C space allocation and future facility briefs at Loughborough and peer institutions.",
+      "conversation": "With Loughborough and the national governing bodies signed up to equal facility access for women, does your performance gym's layout and scheduling support women's programmes as fully as men's?",
+      "source": "Loughborough University",
+      "sourceUrl": "https://www.lboro.ac.uk/media-centre/press-releases/2026/november/university-commits-to-equal-sport-pledge/",
+      "country": "GB",
+      "state": null
+     }
+    ],
+    "performance": [
+     {
+      "headline": "FC Barcelona is completing a new first-team gym at its training complex at the head coach's request.",
+      "tags": [
+       "PRO SPORTS",
+       "S&C"
+      ],
+      "context": "French-language source, translated. Original headline: \"Le Barça s'apprête à inaugurer la salle de sport réclamée par Flick.\" English: \"Barça prepares to open the gym requested by Flick.\" FC Barcelona is close to opening a new first-team gym beside the training pitch at the Ciutat Esportiva Joan Gamper, with equipment installation and final adjustments remaining and an opening expected in the coming weeks. Head coach Hansi Flick requested the facility because the existing gym, in another building, had become too cramped. The club paused a planned first-team residence to fund it. The report cites Spain's SPORT as its original source.",
+      "implication": "Signal. A La Liga club put gym capacity ahead of a residence building, and the equipment order is being placed at fit-out stage, so the supplier decision is happening now.",
+      "conversation": "Barcelona put its first-team gym ahead of a residence because the old space was too small. When did your performance staff last check whether your gym footprint matches current squad workloads?",
+      "source": "Les Nouvelles du Foot (original: SPORT, https://www.sport.es/es/noticias/barca/barca-punto-estrenar-gimnasio-pidio-136257808)",
+      "sourceUrl": "https://lesnouvellesdufoot.fr/le-barca-sapprete-a-inaugurer-la-salle-de-sport-reclamee-par-flick/",
+      "country": "ES",
+      "state": null
+     },
+     {
+      "headline": "A Chinese strength manufacturer signs a partnership with Bundesliga club 1. FC Union Berlin.",
+      "tags": [
+       "PRO SPORTS",
+       "EXTENDED WINDOW"
+      ],
+      "context": "A Chinese commercial equipment maker announced a partnership with 1. FC Union Berlin, according to a release from its UK distributor. The distributor calls the deal a \"prominent platform beyond the gym sector\" and says it \"isn't a product test,\" and the release promotes the manufacturer's plate-loaded and lower-body ranges. Scope, duration and value were not disclosed. The club has not issued its own statement.",
+      "implication": "Threat. Lower-cost Asian manufacturers are buying credibility in German top-flight football to sell into DACH and UK commercial gyms, which tests incumbent strength brands on their home ground.",
+      "conversation": "Lower-cost brands are now paying for Bundesliga badges to win commercial floor credibility. If price is driving your next strength decision, can we walk you through lifetime cost and service data alongside the sponsorship story?",
+      "source": "Health Club Management (distributor press release)",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-press-releases/dhz-partnership-with-1-fc-union-berlin-puts-growing-strength-brand-in-the-spotlight-PSLT/363923",
+      "country": "DE",
+      "state": null
+     }
+    ]
+   },
+   "flags": [
+    {
+     "competitor": "Virgin Active",
+     "priority": "",
+     "note": "Germany; key account, capital event over EUR 100 million. Virgin Active agreed to buy Holmes Place Germany's 13 premium clubs (84,100 members; Berlin, Hamburg, Düsseldorf, Cologne, Essen, Lübeck) for EUR 135 million, or 6.3x forecast 2026 EBITDA, with completion expected in mid-December 2026. This is Virgin Active's entry into Germany and puts the Holmes Place estate under Virgin Active's group equipment standards review. This is the single key-account story permitted this week. (Health Club Management, 2026-11-09, https://www.healthclubmanagement.co.uk/health-club-management-news/Virgin-Active-buys-Holmes-Place-Germany-in-135-million-deal/363943) [Sources: Claude]"
+    },
+    {
+     "competitor": "Technogym",
+     "priority": "",
+     "note": "Italy, group-wide. Nine-month 2026 revenue rose 6.1% to EUR 752 million (6.9% at constant currency), with B2B outgrowing B2C and Europe and MEIA growing fastest. CEO Nerio Alessandri called 2026 a \"transition year\" toward Vision 2031 and a record year for capex on AI, production capacity and the Healthness Lab. Italian source; translated headline: \"Technogym nine-month revenue rises to EUR 752 million.\" (Teleborsa, 2026-10-28, https://www.teleborsa.it/News/2026/10/28/technogym-ricavi-9-mesi-in-aumento-a-752-milioni-di-euro-141.html) [Sources: Claude]"
+    },
+    {
+     "competitor": "EGYM",
+     "priority": "",
+     "note": "DACH. EGYM is one of two launch technology partners for HYROX Training+, which delivers official HYROX programming inside operators' member apps. LifeFit Group, owner of Fitness First Germany, has rolled it out across its clubs, deepening EGYM's software position on German mid-premium floors. (Health Club Management, 2026-11-04, https://www.healthclubmanagement.co.uk/health-club-management-news/Hyrox-Training-widens-access-to-official-programming/363729) [Sources: Claude]"
+    },
+    {
+     "competitor": "DHZ Fitness",
+     "priority": "",
+     "note": "Germany and UK; non-tracked Chinese entrant. The Union Berlin partnership is promoted by its UK distributor, PSLT. Expect DHZ to cite the Bundesliga reference in DACH and UK price-led tenders. (Health Club Management, 2026-11-03) [Sources: Claude]"
+    }
+   ],
+   "metadata": {
+    "processed": "9 vertical insights and 4 competitive flags from EMEA_CURATED_Week-46_2026-11-15.md (week of 2026-11-09 to 2026-11-15; no QA version existed). Single-source brief (Claude only); OpenAI and Gemini EMEA files missing. 1 candidate rejected at validation (Six Senses The Palm, Tier 3 source without confirmation).",
+    "delivered": 9,
+    "dedup": "Built from EMEA_CURATED_Week-46_2026-11-15.md (not a QA file). No prior CURATED brief existed, so dedup was limited to within-week analysis; the source reports no Week 37 to 45 folders, so consecutive-week trend multipliers were set to 1x and every trending weeks value is 1. Verticals mapped: Health Clubs to health-clubs, Hospitality Fitness to hospitality, Multi-Unit Housing to multi-unit (including the European PBSA student housing item), Sport Science / Performance Education to campus-rec (Loughborough), Performance / Athletics to performance. No EMEA section maps to military. Items marked EXTENDED WINDOW in the source carry an EXTENDED WINDOW tag. Source flags: THIN VERTICAL Hospitality Fitness and Sport Science; TAG PROVISIONAL Sport Science. The Barcelona item relies on a French secondary outlet citing SPORT and the Union Berlin item is a distributor press release the club has not confirmed. This file predates the Saliba QA pass."
+   }
+  }
+ ]
+}
