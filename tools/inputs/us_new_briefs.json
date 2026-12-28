@@ -1,6 +1,640 @@
 {
  "us": [
   {
+   "id": "w2026-52",
+   "issue": "Issue №52 / 2026",
+   "weekRange": "December 21 – December 27, 2026",
+   "weekShort": "Dec 21–Dec 27",
+   "oneBigIdea": {
+    "headline": "Two Dec. 20 Senate votes raise January budget questions for college weight rooms and base gyms.",
+    "body": "The Senate passed the Protect College Sports Act 71-27 and sent it to the president. ESPN reports it raises the direct athlete pay each school can offer from $21.5 million to roughly $50 million a year once signed. Yahoo Sports reports $49 million. The same day the Senate blocked the 2027 defense authorization bill in a 56-42 vote. The Senate committee's June version of that bill listed a $104 million Warrior Fitness Training Facility at Creech Air Force Base, Nevada, and fitness design work at Eglin Air Force Base and Fort McCoy. Whether those lines survived in later versions is unconfirmed. Field action: by Jan. 31, collegiate reps ask each Division I account whether its weight room project is still funded and bring a two-phase quote. Federal reps sort their 2027 list into projects that need new authorization and replacement or service work that does not. No source says a school has cut a facility project to fund athlete pay, so the first call confirms the budget before any quote."
+   },
+   "trending": [
+    {
+     "threadId": "projects-with-fitness-space-and-fixed-2027-to-2029-dates-kee",
+     "topic": "Projects with fitness space and fixed 2027 to 2029 dates keep stacking up",
+     "weeks": 3,
+     "verticals": [
+      "health-clubs",
+      "multi-unit",
+      "campus-rec",
+      "performance"
+     ],
+     "sourceCount": 1,
+     "summary": "Mountainside Fitness targets April 2027 for its next Tucson-area club, and Regent University opens a varsity weight room and fitness center in fall 2027. The Mark Coral Gables opens in summer 2029, and the Phillies complex is phased through 2029. Counter-evidence: no source states when any of these projects sets its equipment spec."
+    },
+    {
+     "threadId": "recovery-space-is-listed-with-fitness-space",
+     "topic": "Recovery space is listed with fitness space",
+     "weeks": 3,
+     "verticals": [
+      "health-clubs",
+      "multi-unit"
+     ],
+     "sourceCount": 1,
+     "summary": "The Edge's new concept combines strength training with recovery suites and infrared yoga. The Mark Coral Gables lists one fitness, wellness and recovery center with a sauna and cold plunge. Counter-evidence: the two Yield PRO apartment projects list a fitness center and a yoga space with no recovery room, and the pattern covers two verticals this week against four in Week 51."
+    },
+    {
+     "threadId": "buyers-are-giving-more-floor-to-strength",
+     "topic": "Buyers are giving more floor to strength",
+     "weeks": 2,
+     "verticals": [
+      "health-clubs",
+      "performance"
+     ],
+     "sourceCount": 1,
+     "summary": "A franchise group has gone from three Olympic lifting platforms to 15 in a facility and from 27 ellipticals to six. The Edge built a concept around demand for racks and free weights, and the Phillies plan a larger weight room. In Week 51 a 1,400-studio franchisor ended its cardio-only class and a Division II college announced a weight room about four times its current size. Counter-evidence: treadmill use rose 12.5% in 2025, the fastest growth of any activity the industry association tracks. A Saliba note logs a sponsored Les Mills feature that tells franchise operators to give more floor to group training."
+    },
+    {
+     "threadId": "two-federal-bills-raise-budget-questions-for-colleges-and-ba",
+     "topic": "Two federal bills raise budget questions for colleges and bases",
+     "weeks": 1,
+     "verticals": [
+      "military",
+      "performance"
+     ],
+     "sourceCount": 1,
+     "summary": "The college sports bill raises the direct pay each school can offer and requires Division I schools to cover all athlete medical costs. The defense authorization bill stalled with fitness projects in its committee version. Counter-evidence: neither source describes equipment spending, and neither outcome is final."
+    }
+   ],
+   "verticals": {
+    "health-clubs": [
+     {
+      "headline": "The Edge Fitness Clubs puts $18 million into equipment and amenities and opens a strength-led concept in January",
+      "tags": [
+       "MID-PREMIUM",
+       "CAPITAL"
+      ],
+      "context": "The Edge is spending $18 million on new equipment and amenities, and its new Edge Amplify concept opens in January. The concept combines strength training, infrared yoga, recovery suites and women's-only zones. Vice president of digital and tech John English said squat racks and free weights draw far higher utilization, and that technology investments run in two to four pilots before a club-wide rollout.",
+      "implication": "Opportunity; a multi-club operator has a stated equipment and amenity budget and names racks and free weights as its busiest assets. The source does not split the $18 million or name a supplier.",
+      "conversation": "The Edge built a new concept around the demand for racks and free weights; which room in your club gets the least traffic, and what would it earn as strength space?",
+      "source": "Club Solutions Magazine",
+      "sourceUrl": "https://clubsolutionsmagazine.com/2026/12/the-edges-member-first-tech-strategy-with-john-english/",
+      "country": "US",
+      "state": null
+     },
+     {
+      "headline": "Private equity buyers test clubs on same-store sales and margins as one franchise group cuts ellipticals from 27 to six",
+      "tags": [
+       "HVLP",
+       "CAPITAL"
+      ],
+      "context": "Investors are examining same-store sales, studio-level margins and retention, according to Club Solutions Magazine. Brian Hibbard, CEO of franchise operator Fitness Ventures, said buyers are more particular as interest rates and costs rise. The article reports that Hibbard's group moved from installing 27 ellipticals in a facility to six, and from three Olympic lifting platforms to 15.",
+      "implication": "Opportunity; an HVLP franchise group has put numbers on its shift from cardio to platforms, which gives reps a peer benchmark for floor mix.",
+      "conversation": "One franchise group went from 27 ellipticals to six and from three lifting platforms to 15; what does your usage data say about the same trade on your floor?",
+      "source": "Club Solutions Magazine",
+      "sourceUrl": "https://clubsolutionsmagazine.com/2026/12/private-equity-wants-fitness-operators-who-can-prove-it/",
+      "country": "US",
+      "state": null
+     },
+     {
+      "headline": "Treadmill use rises 12.5% as US health club membership reaches 81 million",
+      "tags": [
+       "GROWTH"
+      ],
+      "context": "The Sports & Fitness Industry Association's 2026 Tracking the Fitness Movement Report counts a record 216.3 million Americans in at least one fitness activity in 2025. Treadmill use had the fastest growth of any activity tracked, with stair-climbing machines close behind. Every strength activity the group tracks also gained participants for a second straight year, led by kettlebells. A Saliba note on the same report puts US health club membership at 81 million.",
+      "implication": "Signal; cardio and strength participation both grew, so a floor plan that trades away treadmills to add strength runs against the participation data.",
+      "conversation": "Treadmill use grew 12.5% last year while every strength activity also gained; are you cutting cardio across the board, or only the pieces members stopped using?",
+      "source": "Sports & Fitness Industry Association (release)",
+      "sourceUrl": "https://www.sfia.org/sports-fitness-industry-association/us-fitness-participation-hits-new-high-led-by-growth-in-traditional-cardio-equipment",
+      "country": "US",
+      "state": null
+     },
+     {
+      "headline": "Mountainside Fitness plans six new clubs in 2027 at an estimated $14 million to $15 million each",
+      "tags": [
+       "MID-PREMIUM",
+       "GROWTH",
+       "EXTENDED WINDOW"
+      ],
+      "context": "The Arizona chain plans six clubs totaling about 252,000 square feet in 2027. A new-build club of about 40,000 square feet in Tucson's Rita Ranch area has a building permit and is targeted for April. A second new build in nearby Marana is targeted for fall, and the company sees room for a fourth Tucson-area location over the next few years.",
+      "implication": "Opportunity; a regional operator has six openings planned in one year, and the Rita Ranch target is about four months away. The source does not say whether equipment is ordered.",
+      "conversation": "You have six clubs planned for 2027, starting with Rita Ranch in April; is the equipment package set for all six, or are the fall clubs still open?",
+      "source": "TucsonBound",
+      "sourceUrl": "https://tucsonbound.com/news/mountainside-fitness-rita-ranch-april-2027/",
+      "country": "US",
+      "state": "AZ"
+     }
+    ],
+    "hospitality": [
+     {
+      "headline": "Montage International acquires wellness hotel brand Sensei and sees room for five to 10 properties",
+      "tags": [
+       "BRAND",
+       "WELLNESS"
+      ],
+      "context": "Montage said Dec. 23 it has acquired the brand that Oracle co-founder Larry Ellison and physician David Agus started. The price was not disclosed. Sensei has one continuing resort, the 22-room Porcupine Creek near Palm Springs, California, and Ellison owns that real estate. CEO Alan Fuerstman gave a range of five to 10 Sensei properties over five to 10 years.",
+      "implication": "Signal; Montage adds a wellness brand to its Montage and Pendry hotel brands. The company names no new Sensei site and no fitness specification.",
+      "conversation": "Montage just bought a wellness brand whose one continuing resort has 22 rooms; if your next property is that small, how much of the building goes to training and recovery?",
+      "source": "CRE Daily via Yahoo Finance; Montage International release",
+      "sourceUrl": "https://finance.yahoo.com/real-estate/articles/montage-buy-sensei-ellison-wellness-155819944.html",
+      "country": "US",
+      "state": null
+     },
+     {
+      "headline": "White Lodging will close the 353-room Sheraton Raleigh on March 28 for a yearlong conversion to a Westin",
+      "tags": [
+       "PIP",
+       "URBAN",
+       "EXTENDED WINDOW"
+      ],
+      "context": "The North Carolina hotel reopens in spring 2028 as the Westin Raleigh Downtown. The work covers guest rooms, corridors, the lobby, the restaurant, the executive lounge and other public areas, and adds a 4,500-square-foot ballroom. White Lodging acquired the hotel earlier this year. The announcement does not mention a fitness center.",
+      "implication": "Opportunity; a brand conversion is scheduled and no fitness scope is stated, so the first question for the owner is whether the gym is included.",
+      "conversation": "The hotel closes March 28 and comes back as a Westin; is the fitness center in the renovation scope, and who owns that specification?",
+      "source": "Hospitality Net (company announcement)",
+      "sourceUrl": "https://www.hospitalitynet.org/announcement/41015535/sheraton-raleigh-to-undergo-transformative-renovation-reopening-as-westin-raleigh-downtown-in-spring-2028",
+      "country": "US",
+      "state": "NC"
+     }
+    ],
+    "multi-unit": [
+     {
+      "headline": "Landmark Properties starts a 1,115-bed student project beside the University of Miami in January with a fitness and recovery center",
+      "tags": [
+       "STUDENT HOUSING",
+       "PORTFOLIO"
+      ],
+      "context": "The Mark Coral Gables puts 393 furnished units in one eight-story building on a 3.17-acre former shopping center site. Amenities include a fitness, wellness and recovery center with a sauna and cold plunge. Landmark's in-house construction arm is the builder, and opening is expected in summer 2029.",
+      "implication": "Opportunity; the developer's in-house construction arm is the builder, and opening is in summer 2029. The source does not say whether equipment is bought project by project.",
+      "conversation": "You break ground in January and open in summer 2029; when does the fitness and recovery package get specified, and is it the same package across your portfolio?",
+      "source": "Miami Today",
+      "sourceUrl": "https://www.miamitodaynews.com/2026/12/23/housing-for-1115-university-of-miami-students-to-replace-shopping-center/",
+      "country": "US",
+      "state": "FL"
+     },
+     {
+      "headline": "A $57 million loan funds 210 Class A apartments in Carson City, Nevada, with a fitness center and separate yoga room",
+      "tags": [
+       "LEASE-UP"
+      ],
+      "context": "Kingsbarn Realty Capital closed the construction loan with HALL Structured Finance for Altair Apartments, five three-story buildings less than a mile from downtown. Amenities include a fitness center, yoga room, clubhouse and pool. The announcement gives no construction start or completion date.",
+      "implication": "Opportunity; construction financing is in place for a project with two fitness spaces. The announcement gives no equipment detail.",
+      "conversation": "Your loan is closed on Altair; is the fitness center layout final, and is the yoga room being planned with it or separately?",
+      "source": "Yield PRO",
+      "sourceUrl": "https://yieldpro.com/2026/12/altair-apartments-2/",
+      "country": "US",
+      "state": "NV"
+     },
+     {
+      "headline": "Pre-leasing opens at Blue Hill, a 230-unit New Jersey community with a fitness center and yoga studio",
+      "tags": [
+       "LEASE-UP"
+      ],
+      "context": "Sterling Properties, Danbro Properties and Marcus Partners opened pre-leasing in Watchung, New Jersey, with Bozzuto handling leasing and property management. First move-ins are expected in the coming months.",
+      "implication": "Signal; the building is close to occupancy, and the property manager is named. The source does not say who supplied the fitness center.",
+      "conversation": "Your first residents move in within months; who handles equipment service at Blue Hill, and what will you measure in the first 90 days to know the gym is working?",
+      "source": "Yield PRO",
+      "sourceUrl": "https://yieldpro.com/2026/12/watchung-multifamily/",
+      "country": "US",
+      "state": "NJ"
+     }
+    ],
+    "campus-rec": [
+     {
+      "headline": "Regent University marks construction progress on a 31-acre Athletic & Fitness Center opening in fall 2027",
+      "tags": [
+       "GROWTH",
+       "EXTENDED WINDOW"
+      ],
+      "context": "The Virginia Beach, Virginia, university held a beam signing Dec. 9. Plans include a varsity weight room and fitness center, a 2,000-seat arena, a sports medicine clinic, and track, baseball, softball and soccer venues. Cost was not disclosed.",
+      "implication": "Opportunity; one project holds a varsity weight room, a fitness center and a clinic, with opening less than a year away. The release gives no equipment detail.",
+      "conversation": "Your center opens next fall with a varsity weight room and a fitness center; will athletes and general students share equipment, or do you need two layouts?",
+      "source": "Regent University",
+      "sourceUrl": "https://www.regent.edu/news/beam-signing-ceremony/",
+      "country": "US",
+      "state": "VA"
+     },
+     {
+      "headline": "University of Illinois clears equipment areas at its main recreation center to replace flooring before Jan. 19",
+      "tags": [
+       "SPEC",
+       "EXTENDED WINDOW"
+      ],
+      "context": "Campus Recreation closed the Activities and Recreation Center for winter break. It is removing carpet from the main-level equipment area and leveling the lower-level floor, with main-level equipment stored in a gym during the work. The closed areas reopen Jan. 19, 2027, and carpet replacement at a second facility, CRCE, follows in the spring semester.",
+      "implication": "Signal; main-level equipment is off the floor until the reset, and a second building gets new flooring this spring. The source does not mention new equipment.",
+      "conversation": "With the main floor cleared, is every piece going back where it was, and are you planning a layout change at CRCE this spring?",
+      "source": "The Daily Illini",
+      "sourceUrl": "https://dailyillini.com/news-stories/around-campus/2026/12/18/arc-floor-replacement-break/",
+      "country": "US",
+      "state": "IL"
+     },
+     {
+      "headline": "Denver's Auraria Event Center starts converting a former pool into recreation and event space",
+      "tags": [
+       "DESIGN",
+       "EXTENDED WINDOW"
+      ],
+      "context": "Site preparation was scheduled to begin Dec. 21 at the campus center used by Metropolitan State University of Denver. The flexible venue will support recreation, athletic training and events, with a Healthy Pursuits studio, golf simulation space and a gaming lounge. The gym stays open during construction, and the article gives no cost.",
+      "implication": "Signal; a campus is turning a former pool into recreation and athletic training space. The source lists no strength or cardio space.",
+      "conversation": "Campuses are turning former pools into recreation and training space; do you have a pool or court that costs more to run than it returns?",
+      "source": "MSU Denver Early Bird",
+      "sourceUrl": "https://early-bird.msudenver.edu/auraria-event-center-renovation-to-begin-dec-21/",
+      "country": "US",
+      "state": "CO"
+     }
+    ],
+    "military": [
+     {
+      "headline": "Senate blocks the 2027 defense authorization bill, holding up new military construction",
+      "tags": [
+       "S&C"
+      ],
+      "context": "The bill failed to advance Dec. 20 in a 56-42 vote, four short of the 60 needed. Sen. John Hoeven, R-N.D., said projects in his state cannot begin without its new-start authorization. The Senate committee's June version added three fitness projects the Pentagon had not requested: a $104 million Warrior Fitness Training Facility at Creech Air Force Base, Nevada; $4.2 million to design a physical fitness complex at Eglin Air Force Base, Florida; and $1.7 million to design a fitness center at Fort McCoy, Wisconsin.",
+      "implication": "Threat; base fitness projects that need new authorization wait on Congress, so first-half federal forecasts belong on replacement and service work. Whether the three fitness lines survived in later versions of the bill is unconfirmed.",
+      "conversation": "With the authorization bill stalled, which of your fitness projects can still move on this year's operating money?",
+      "source": "Office of Sen. John Hoeven",
+      "sourceUrl": "https://www.hoeven.senate.gov/newsroom/press-releases/hoeven-statement-on-vote-to-advance-national-defense-authorization-act",
+      "country": "US",
+      "state": null
+     },
+     {
+      "headline": "Army opens bidding on about 400 athletic trainers at 28 locations, with proposals due Jan. 29",
+      "tags": [
+       "SPORTS SCIENCE",
+       "RFP",
+       "UPDATED"
+      ],
+      "context": "Solicitation W81K0027RA004 posted Dec. 22 and follows the Dec. 16 presolicitation logged in Week 51. It covers 95 lead trainers, 304 trainers, three regional leads and two program managers in the continental US, Alaska and Hawaii. The notice calls the work a follow-on to a contract held by Cognito Systems. Questions are due Jan. 5, and the buy is a small-business set-aside.",
+      "implication": "Signal; this is a staffing contract, not an equipment buy. The incumbent and the deadline are now public.",
+      "conversation": "The Army trainer contract is out for bid through Jan. 29; if the contractor changes at your installation, who keeps the equipment list for the training room?",
+      "source": "SAM.gov (Army Medical Readiness Contracting Office-West)",
+      "sourceUrl": "https://sam.gov/opp/37829257b13c4382b6c4fcee4d9dac6e/view",
+      "country": "US",
+      "state": null
+     },
+     {
+      "headline": "Minnesota National Guard puts the cost of its Arden Hills field house at $17.6 million and opens it to daily use",
+      "tags": [
+       "S&C",
+       "UPDATED"
+      ],
+      "context": "A Guard story posted Dec. 23 adds the cost of the 49,000-square-foot building logged in Week 51 and says members can use it free on their own time after registering an ID card. It has 12 turf lanes, a 200-meter track, weightlifting areas, a multipurpose studio and locker rooms.",
+      "implication": "Signal; a building used for fitness testing also serves as an everyday gym for Guard members. The building is already open, so an equipment conversation starts with additions or service.",
+      "conversation": "Your field house is now a daily gym as well as a test site; is the lifting area equipped for that traffic?",
+      "source": "DVIDS (Minnesota National Guard)",
+      "sourceUrl": "https://www.dvidshub.net/news/582123/minnesota-national-guard-host-ribbon-cutting-state-art-fitness-center",
+      "country": "US",
+      "state": "MN"
+     }
+    ],
+    "performance": [
+     {
+      "headline": "Congress passes the Protect College Sports Act, lifting direct athlete pay to roughly $50 million a school",
+      "tags": [
+       "COLLEGIATE",
+       "D1/D2/D3"
+      ],
+      "context": "The Senate voted 71-27 on Dec. 20, and the bill awaits the president's signature. ESPN reports it adds a $22.5 million fund for returning athletes and $5 million for non-revenue sports to the current $21.5 million cap, both effective at signing. The new total is reported as roughly $50 million (ESPN) and $49 million (Yahoo Sports); verify before field use. Division I schools must cover all athlete medical care costs, and law firm Jackson Lewis says health and safety standards take effect 270 days after enactment.",
+      "implication": "Threat; schools that use the added pay room take on a larger annual cost beside any weight room project. No source reports a school cutting a facility budget.",
+      "conversation": "If your athlete pay budget grows this year, what happens to the weight room project, and would a two-phase plan keep it moving?",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
+      "country": "US",
+      "state": null
+     },
+     {
+      "headline": "Clearwater gives final approval to a $207 million Phillies spring complex with a larger weight room",
+      "tags": [
+       "PRO SPORTS",
+       "SPORTS SCIENCE"
+      ],
+      "context": "The City Council voted unanimously Dec. 21, the final city vote on BayCare Ballpark and the Carpenter Complex in Florida. Pinellas County pays $85 million, the Phillies $77 million, the city $30 million and the state about $15 million. Plans include a three-story player development building with up to 40,000 square feet, a larger weight room, sports science space and rehabilitation equipment, with construction phased through 2029.",
+      "implication": "Opportunity; the city has approved the project, and the weight room and sports science scope is public. Neither article gives a construction start date or equipment detail.",
+      "conversation": "The Clearwater complex has final city approval; which phase holds the weight room, and when does your performance staff lock the layout?",
+      "source": "Florida Man News Network",
+      "sourceUrl": "https://www.floridamannewsnetwork.com/news/clearwater-phillies-baycare-ballpark-207-million-who-pays",
+      "country": "US",
+      "state": "FL"
+     },
+     {
+      "headline": "Colts move 2027 training camp to their Indianapolis headquarters and seek a third practice field",
+      "tags": [
+       "PRO SPORTS"
+      ],
+      "context": "The team is leaving Grand Park in Westfield, Indiana. The Indy Parks Board voted Dec. 15 to transfer 3.5 acres near the Indiana Farm Bureau Football Center to the Capital Improvement Board for a new practice field. Terms with the Colts are still being negotiated, and the article does not mention a weight room.",
+      "implication": "Signal; the club's headquarters takes on training camp in summer 2027. The only facility work described is a field.",
+      "conversation": "Training camp comes to your own building next summer; can the weight room handle a camp-size roster, or do you need temporary capacity?",
+      "source": "WFYI and Mirror Indy via WBAA",
+      "sourceUrl": "https://www.wbaa.org/arts-culture/2026-12-23/colts-to-shift-training-camp-south-of-eagle-creek-park",
+      "country": "US",
+      "state": "IN"
+     }
+    ]
+   }
+  },
+  {
+   "id": "w2026-51",
+   "issue": "Issue №51 / 2026",
+   "weekRange": "December 14 – December 20, 2026",
+   "weekShort": "Dec 14–Dec 20",
+   "oneBigIdea": {
+    "headline": "The Army, the Air Force and the FBI posted three training-staff and fitness-operations solicitations with responses due Jan. 5, Jan. 8 and Jan. 13, 2027.",
+    "body": "The Army posted a presolicitation Dec. 16 for about 404 athletic trainer positions at 28 locations, with a response date of Jan. 5. Davis-Monthan Air Force Base is soliciting an on-base human performance team that includes a certified strength and conditioning specialist, with responses due Jan. 13. The FBI is seeking a contractor to run its Redstone Arsenal fitness center, with certified personal trainers and equipment maintenance and repair, under a base year and four option years, with proposals due Jan. 8. All three are staffing or operations contracts. None buys equipment, and the FBI notice as summarized does not name the equipment on the floor. Two club items sit beside them. A boutique franchisor with about 1,400 studios ends its cardio-only class in January because strength and hybrid formats draw 82% of attendance, and New York indexed its $3,600 health club contract cap to inflation on Dec. 19, the first change since 1991. Neither source says how operators will spend on equipment. Field action: before Jan. 8, federal reps should use SAM.gov notice 15F06727R0000022 to identify small-business bidders on the FBI Redstone Arsenal contract and offer equipment service support for the maintenance scope. Before Jan. 13, they should do the same on Davis-Monthan notice FA487727QA008 and bring a rack and platform layout for a coach-led space. By Jan. 31, New York premium club reps should ask each operator whether it plans to reprice under the indexed cap and bring a strength floor proposal. No source gives an equipment order date, so each call confirms timing first."
+   },
+   "trending": [
+    {
+     "threadId": "projects-with-fitness-space-and-fixed-2027-to-2029-delivery-",
+     "topic": "Projects with fitness space and fixed 2027 to 2029 delivery dates keep stacking up",
+     "weeks": 3,
+     "verticals": [
+      "hospitality",
+      "multi-unit",
+      "campus-rec",
+      "performance"
+     ],
+     "sourceCount": 1,
+     "summary": "The W Pompano Beach tower completes in 2029, and Legacy Partners' Seattle project starts leasing in September 2028. MSU-Northern expects bids in late winter or spring 2027 for a fall 2028 opening, and the Predators' performance center opens in September 2027. That is four distinct new events in four verticals. Cascada Bend, opening in 2028, is a repeat of a Week 49 insight and is not counted. Counter-evidence: no source in this brief states when any of these projects sets its equipment spec, and the MSU-Northern report lists a gym and an indoor track without equipment detail."
+    },
+    {
+     "threadId": "recovery-features-are-listed-with-fitness-space-for-a-third-",
+     "topic": "Recovery features are listed with fitness space for a third straight week",
+     "weeks": 3,
+     "verticals": [
+      "hospitality",
+      "multi-unit",
+      "campus-rec",
+      "performance"
+     ],
+     "sourceCount": 1,
+     "summary": "A Buckeye, Ariz., build-to-rent clubhouse lists a 4,000-square-foot fitness center with a sauna and cold plunge, and a 170-unit Seattle project lists a sauna and a fitness room. The W Pompano Beach tower lists a 6,800-square-foot spa and a hotel fitness center, Cal State Dominguez Hills opened a rec center with a hydrotherapy spa, and the Predators' building includes a hydrotherapy room and a weight room. A Saliba note adds a Building Design + Construction column that says apartment amenities are shifting to strength training, saunas and cold plunges. Counter-evidence: the sources list these features as amenities and do not say they sit beside the fitness room. The MSU-Northern, Catawba, Wofford and military items list no recovery space, and Cascada Bend is a Week 49 repeat."
+    },
+    {
+     "threadId": "projects-carry-more-than-one-fitness-space-building-or-opera",
+     "topic": "Projects carry more than one fitness space, building or operator",
+     "weeks": 3,
+     "verticals": [
+      "hospitality",
+      "campus-rec",
+      "military"
+     ],
+     "sourceCount": 1,
+     "summary": "The W Pompano Beach tower lists a hotel fitness center and separate owners' fitness and wellness facilities on one project. Cal State Dominguez Hills delivered its rec center with a 288-bed residence hall under one construction manager. The FBI's Redstone Arsenal contract puts equipment maintenance and repair inside the scope of the contractor that runs the fitness center. Counter-evidence: no source says who decides on equipment at any of the three, and the three structures differ: two spaces, one construction program and one outsourced operator."
+    },
+    {
+     "threadId": "buyers-are-contracting-outside-staff-to-run-training-and-fit",
+     "topic": "Buyers are contracting outside staff to run training and fitness programming",
+     "weeks": 2,
+     "verticals": [
+      "military",
+      "multi-unit"
+     ],
+     "sourceCount": 1,
+     "summary": "The Army posted a presolicitation for about 404 athletic trainer positions at 28 locations, Davis-Monthan AFB is soliciting an on-base team with a strength and conditioning specialist, and the FBI is contracting certified personal trainers at Redstone Arsenal. Week 50 logged Army Reserve H2F teams at nine sites. In senior living, one operator brought in a physical therapy partner to run fitness programming while cutting labor hours. Counter-evidence: all three federal notices are staffing or operations contracts, and none includes an equipment purchase. No source says equipment orders follow the staff. The Minnesota National Guard field house is a building item with no staffing detail."
+    }
+   ],
+   "verticals": {
+    "health-clubs": [
+     {
+      "headline": "New York signs a law tying its $3,600 health club contract cap to inflation for the first time since 1991",
+      "tags": [
+       "PREMIUM",
+       "CAPITAL"
+      ],
+      "context": "Gov. Kathy Hochul signed A8638-B on Dec. 19 as Chapter 520 of 2026. It amends Section 623 of the General Business Law so the $3,600 annual cap on health club contracts adjusts each year by the Consumer Price Index, effective immediately. The bill passed the Assembly 139-0 and the Senate 59-1 in June and reached the governor Dec. 8. The cap had not moved since 1991, which held contracts to about $300 a month.",
+      "implication": "Opportunity; New York operators that price at the cap gain room to raise contract prices as the cap rises with inflation. The source does not say how operators will spend added dues.",
+      "conversation": "With the New York cap now indexed to inflation, which of your clubs are you repricing first, and what does the floor need to look like to support a higher membership tier?",
+      "source": "New York State Senate, bill record A8638-B",
+      "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/A8638/amendment/B",
+      "country": "US",
+      "state": "NY"
+     },
+     {
+      "headline": "F45 drops its cardio-only class across about 1,400 studios as strength and hybrid formats reach 82% of attendance",
+      "tags": [
+       "PREMIUM",
+       "GROWTH"
+      ],
+      "context": "Starting in January 2027, F45 moves from three class types to two, Resistance and Hybrid, ending its cardio-only format. Strength and hybrid classes account for 82% of attendance, and 7% of cardio-class regulars had already shifted to them. Over the past year the franchisor added functional racks from a strength-rack brand outside the tracked list to more than 600 studios, and it continues a partnership with a hybrid fitness racing series.",
+      "implication": "Signal; a global boutique franchisor is making strength and hybrid formats system-wide and added functional racks to more than 600 studios in the past year. A rack brand outside the tracked list holds that placement.",
+      "conversation": "A 1,400-studio franchisor just retired its cardio-only class because 82% of attendance is strength or hybrid; what share of your group fitness and floor space is built for that mix today?",
+      "source": "the5krunner",
+      "sourceUrl": "https://the5krunner.com/2026/12/18/quick-read-f45-hybrid-classes/",
+      "country": "US",
+      "state": null
+     },
+     {
+      "headline": "Gymshark opens its first public club, a strength-led Miami gym with Life Fitness and Hammer Strength on the floor, in January",
+      "tags": [
+       "PREMIUM",
+       "LUXURY"
+      ],
+      "context": "The apparel brand's Gymshark Lifting Club Miami, in the Wynwood district, runs nearly 20,000 square feet. Athletech News reports that Gymshark worked with Life Fitness / Hammer Strength on five custom power racks, five sunken Olympic lifting platforms, an Olympic bench area and 20 glute-specific pieces. A 12-month founding membership costs $1,400. BusinessCloud gives a Jan. 8 opening and Athletech News gives Jan. 10.",
+      "implication": "Opportunity; a global apparel brand put Life Fitness and Hammer Strength in its first public gym. Reps can cite it with operators who want a branded strength floor. Confirm the opening date before inviting anyone.",
+      "conversation": "Gymshark built its first public gym around custom Hammer Strength racks and sunken platforms. What would a strength floor with your brand on it look like?",
+      "source": "Athletech News",
+      "sourceUrl": "https://athletechnews.com/gymshark-lifting-club-gym-miami-specialized-strength-equipment-posing-rooms/",
+      "country": "US",
+      "state": "FL"
+     }
+    ],
+    "hospitality": [
+     {
+      "headline": "Related Group and BH Group break ground on the $1 billion W Pompano Beach Hotel & Residences with a fitness center, yoga studio and separate owners' wellness space",
+      "tags": [
+       "BRAND",
+       "WELLNESS",
+       "EXTENDED WINDOW"
+      ],
+      "context": "The 24-story oceanfront tower in Pompano Beach, Fla., will hold 77 private residences and 296 condo-hotel suites managed under Marriott's W Hotels brand, with completion set for 2029. The wellness program includes a 6,800-square-foot AWAY Spa, a hotel fitness center, a yoga studio, separate fitness and wellness facilities for owners, and pickleball and padel courts. Construction began this month.",
+      "implication": "Opportunity; a branded residence lists a hotel fitness center and separate owners' fitness and wellness facilities on one project completing in 2029. The source does not say how either space is specified.",
+      "conversation": "Your tower has a guest fitness center and a separate owners' wellness space; are those two packages being specified together under the W standard, or is the residential side its own decision?",
+      "source": "Hospitality Net",
+      "sourceUrl": "https://www.hospitalitynet.org/announcement/41015579/w-hotel-residences-breaks-ground-in-pompano-beach",
+      "country": "US",
+      "state": "FL"
+     },
+     {
+      "headline": "Paris Hilton's Human In Kind hotel group plans 12 properties by 2030, including longevity and wellness-and-performance concepts",
+      "tags": [
+       "BRAND",
+       "WELLNESS",
+       "EXTENDED WINDOW"
+      ],
+      "context": "The new group, co-founded by Paris Hilton, Habitas co-founder Oliver Ripley and CEO Chris Newman, formerly of Emaar Hospitality, plans five hotel concepts, two of them built around longevity and wellness and performance. It has an initial US focus, names no sites yet and opens its first hotel in 2028. The group is independent of Hilton Worldwide.",
+      "implication": "Signal; a new hotel platform names performance as a brand concept before it has named a single site.",
+      "conversation": "New hotel groups are launching with performance and longevity as stated brand concepts; when your brand last updated its fitness standard, was performance training in the spec or only cardio and dumbbells?",
+      "source": "Skift (subscriber content, paywalled)",
+      "sourceUrl": "https://skift.com/2026/12/03/paris-hiltons-hotel-group-plans-12-properties-and-an-hq-staff-under-10-exclusive/",
+      "country": "US",
+      "state": null
+     }
+    ],
+    "multi-unit": [
+     {
+      "headline": "A 222-home build-to-rent community opens in Buckeye, Ariz., with a 4,000-square-foot fitness center",
+      "tags": [
+       "BTR",
+       "LEASE-UP"
+      ],
+      "context": "Mark Taylor Residential and Harvard Investments opened FirstStreet at Skyline, 222 detached rental homes in the west Phoenix suburb of Buckeye. The clubhouse includes a 4,000-square-foot fitness center along with a sauna, cold plunge, pool and heated spa. Project cost was not disclosed.",
+      "implication": "Signal; a build-to-rent operator opened with a 4,000-square-foot fitness center and listed a sauna and cold plunge in the same clubhouse.",
+      "conversation": "A build-to-rent community in Buckeye opened a 4,000-square-foot fitness center with a sauna and cold plunge; is your next clubhouse sized to compete with that during lease-up?",
+      "source": "KTAR News",
+      "sourceUrl": "https://ktar.com/arizona-real-estate/luxury-rental-community-with-detached-homes-opens-in-buckeye",
+      "country": "US",
+      "state": "AZ"
+     },
+     {
+      "headline": "Independent living operators add fitness equipment and wellness partnerships while cutting labor hours",
+      "tags": [
+       "SENIOR LIVING",
+       "PROGRAMMING"
+      ],
+      "context": "Senior Housing News profiled independent living operators balancing staffing costs against resident expectations. 12 Oaks Senior Living added new fitness equipment and pools at several communities. Priority Life Care partnered with a physical therapy provider for fitness and wellness programming while raising wages about 5% and cutting labor hours per occupied unit by 12%. Operators said residents now expect wellness, hospitality and optional clinical support together.",
+      "implication": "Opportunity; one operator added fitness equipment at several communities, and another brought in a physical therapy partner for programming while cutting labor hours. The source does not say who chooses the equipment.",
+      "conversation": "Operators are adding fitness equipment and bringing in therapy partners while cutting labor hours; who runs programming on your fitness floor today, staff or an outside partner?",
+      "source": "Senior Housing News (SHN+ subscriber content, paywalled)",
+      "sourceUrl": "https://seniorhousingnews.com/2026/12/16/senior-living-providers-balance-independent-living-staffing-costs-with-rising-resident-expectations/",
+      "country": "US",
+      "state": null
+     },
+     {
+      "headline": "Legacy Partners starts a 170-unit Seattle project with a fitness room and sauna, leasing from September 2028",
+      "tags": [
+       "LEASE-UP"
+      ],
+      "context": "Legacy Partners and Silverpeak bought the site for $10.7 million and started a 170-unit project that lists a fitness room and sauna among its amenities; leasing begins in September 2028. The same roundup logged Related Midwest breaking ground Dec. 16 on the 309-unit Lathrop Phase IC in Chicago.",
+      "implication": "Signal; a 170-unit urban project lists a sauna and a fitness room among its amenities, with leasing from September 2028.",
+      "conversation": "Your project opens leasing in September 2028 with a fitness room and sauna; when does the amenity package get locked, and is the sauna being planned alongside the fitness room?",
+      "source": "Multifamily Dive",
+      "sourceUrl": "https://www.multifamilydive.com/news/3-multifamily-projects-start-in-seattle-chicago-tennessee/876985/",
+      "country": "US",
+      "state": "WA"
+     }
+    ],
+    "campus-rec": [
+     {
+      "headline": "Montana State University-Northern unveils plans for a $25 million health and recreation building with bids due in 2027",
+      "tags": [
+       "LONG CYCLE",
+       "DESIGN"
+      ],
+      "context": "MSU-Northern in Havre, Mont., released preliminary plans for a two-story, 32,500-square-foot health and recreation facility, Phase 2 of its Aurora Complex, funded by a $25 million appropriation from the Montana Legislature in 2023. The building includes a gym and an indoor track. Bids are expected in late winter or spring 2027, with opening targeted for fall 2028.",
+      "implication": "Opportunity; state funding is committed and bids are expected in late winter or spring 2027. The source lists a gym and an indoor track and gives no equipment detail.",
+      "conversation": "Your recreation building goes to bid next spring; is the fitness and weight room equipment inside the construction bid or a separate FF&E purchase after award?",
+      "source": "NBC Montana",
+      "sourceUrl": "https://nbcmontana.com/news/local/msu-northern-unveils-plans-for-25-million-health-and-recreation-facility",
+      "country": "US",
+      "state": "MT"
+     },
+     {
+      "headline": "Cal State Dominguez Hills completes a 69,400-square-foot Health, Wellness and Recreation Center alongside a 288-bed residence hall",
+      "tags": [
+       "GROWTH",
+       "DESIGN"
+      ],
+      "context": "The three-story center, targeting LEED Gold, includes a fitness center, elevated jogging track, courts, a pool and a hydrotherapy spa, delivered with a 288-bed residence hall. LPA was the architect and C.W. Driver the builder under construction manager at-risk delivery. The center opened with an October ribbon-cutting; cost was not disclosed.",
+      "implication": "Signal; a California State University campus delivered its rec center and a residence hall as one construction program. The source does not mention a fitness space in the residence hall.",
+      "conversation": "New campus rec centers are opening alongside residence halls; when your housing program expands, is a fitness space planned in the housing, and does recreation get a say in that spec?",
+      "source": "School Construction News",
+      "sourceUrl": "https://schoolconstructionnews.com/2026/12/16/csu-dominguez-hills-opens-student-housing-dining-and-wellness-facilities/",
+      "country": "US",
+      "state": "CA"
+     }
+    ],
+    "military": [
+     {
+      "headline": "Army posts a presolicitation for about 404 athletic trainer positions at 28 locations",
+      "tags": [
+       "SPORTS SCIENCE",
+       "RFP"
+      ],
+      "context": "Army Medical Readiness Contracting Office-West posted presolicitation W81K00-27-R-A004 on Dec. 16 for certified athletic trainer personal services across the continental US, Alaska and Hawaii. The scope covers 95 lead athletic trainers, 304 athletic trainers, three regional leads and program management. The buy is a small-business set-aside; the full solicitation is expected in late December, with a response date of Jan. 5, 2027.",
+      "implication": "Signal; this is a staffing contract, not an equipment buy. It places about 400 athletic trainers at 28 locations.",
+      "conversation": "The Army is placing about 400 athletic trainers at 28 locations; at your installation, who will own the equipment list for the training and rehab space those trainers use?",
+      "source": "SAM.gov (Army Medical Readiness Contracting Office-West)",
+      "sourceUrl": "https://sam.gov/opp/cec43b070f644800b5c8337be8bd6bb9/view",
+      "country": "US",
+      "state": null
+     },
+     {
+      "headline": "Minnesota National Guard opens a 49,000-square-foot fitness test field house at Arden Hills",
+      "tags": [
+       "S&C"
+      ],
+      "context": "The Minnesota National Guard held a Dec. 16 ribbon-cutting, with Gov. Tim Walz, for a 49,000-square-foot field house at the Arden Hills Army Training Site. The building includes 12 artificial-turf testing lanes, a 200-meter running track and weightlifting areas for Guard soldiers and airmen. The builder's project page identifies it as an Army Combat Fitness Test field house designed by Leo A Daly.",
+      "implication": "Signal; a state Guard has completed a permanent indoor fitness test building with dedicated lifting space, the same building type the Army solicited at Fort McCoy in Week 50.",
+      "conversation": "Your new field house pairs ACFT lanes with weightlifting areas; how is the lifting space equipped today, and is there a phase two for strength equipment?",
+      "source": "DVIDS (Minnesota National Guard)",
+      "sourceUrl": "https://www.dvidshub.net/image/10165037/minnesota-national-guard-hosts-ribbon-cutting-new-field-house-exercise-facility",
+      "country": "US",
+      "state": "MN"
+     },
+     {
+      "headline": "Davis-Monthan Air Force Base solicits an on-base human performance team with a strength and conditioning specialist",
+      "tags": [
+       "S&C",
+       "RFP"
+      ],
+      "context": "The 355th Contracting Squadron posted solicitation FA487727QA008 on Dec. 16 for a Human Performance Optimization team at Davis-Monthan AFB in Tucson, Ariz. The team includes an athletic trainer, a certified strength and conditioning specialist, a performance dietitian and a massage therapist. The buy is set aside for service-disabled veteran-owned small businesses, with responses due Jan. 13, 2027.",
+      "implication": "Signal; the Air Force is contracting an embedded performance team with a strength and conditioning specialist, similar in makeup to the Army Reserve H2F teams logged in Week 50. This is a staffing contract, not an equipment buy.",
+      "conversation": "Davis-Monthan is bringing in a strength coach and athletic trainer under one contract; when that team arrives, does your fitness center have the platforms and racks a coach will program around?",
+      "source": "SAM.gov (355th Contracting Squadron)",
+      "sourceUrl": "https://sam.gov/opp/71e60baa70d040fb8164ad2bc32ae301/view",
+      "country": "US",
+      "state": "AZ"
+     },
+     {
+      "headline": "FBI seeks a contractor to run and maintain the equipment in its Redstone Arsenal fitness center",
+      "tags": [
+       "RFP"
+      ],
+      "context": "The FBI posted RFP 15F06727R0000022 on Dec. 15 to operate and maintain its fitness center at Redstone Arsenal, Ala. The scope includes program management, certified personal trainers, and equipment maintenance and repair, under a firm-fixed-price contract with a base year and four option years. It is a total small-business set-aside; proposals are due Jan. 8, 2027.",
+      "implication": "Opportunity; a federal fitness center contract of up to five years bundles equipment maintenance and repair with operations. The notice as summarized does not include an equipment purchase or name the equipment on the floor.",
+      "conversation": "The FBI's Redstone fitness contract bundles equipment maintenance with operations for five years; which bidders are you teaming with, and can we support the service side of their proposal?",
+      "source": "SAM.gov (Federal Bureau of Investigation)",
+      "sourceUrl": "https://sam.gov/opp/c5150539c0354bcbbb7f6ccaf9072d3a/view",
+      "country": "US",
+      "state": "AL"
+     }
+    ],
+    "performance": [
+     {
+      "headline": "Nashville Predators build a $35 million performance center at Centennial Ice Rink, opening September 2027",
+      "tags": [
+       "PRO SPORTS",
+       "S&C"
+      ],
+      "context": "The NHL club broke ground in August on the Centennial Performance Center, a $35 million building at Nashville's Centennial Ice Rink. Renderings released this month show a weight room and training facilities, a hydrotherapy room, locker rooms, a player dining room and kitchen, and hockey-operations space. Opening is expected in September 2027.",
+      "implication": "Opportunity; the building opens in September 2027 with a weight room in the renderings. The source as summarized gives no equipment detail, so the first call confirms whether the package is bought.",
+      "conversation": "Your performance center opens in September 2027; is the weight room spec final, and who on the performance staff signs off on the rack and platform layout?",
+      "source": "The Tennessean via Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nhl/articles/nashville-predators-adding-35-million-142035507.html",
+      "country": "US",
+      "state": "TN"
+     },
+     {
+      "headline": "Catawba College plans a $10 million sports performance center to replace a 2,500-square-foot shared weight room",
+      "tags": [
+       "D1/D2/D3",
+       "COLLEGIATE"
+      ],
+      "context": "Catawba College, an NCAA Division II school in Salisbury, N.C., announced plans for a $10 million Sports Performance Center that would roughly quadruple its 2,500-square-foot shared weight room and serve more than 500 athletes in 24 varsity sports. Plans include a nutrition bar, an outdoor exercise patio, meeting space and rooftop solar. Fundraising continues; no timeline or architect has been named.",
+      "implication": "Opportunity; a Division II program is raising money for a weight room about four times its current size, with no timeline or architect named.",
+      "conversation": "You are raising money for a weight room four times your current size; would donor-ready renderings of the strength floor help the campaign close faster?",
+      "source": "Catawba College (university release)",
+      "sourceUrl": "https://www.catawba.edu/news/all-news/2026/sports-performance-center/",
+      "country": "US",
+      "state": "NC"
+     },
+     {
+      "headline": "A regional strength vendor completes a branded D1 weight room install at Wofford College",
+      "tags": [
+       "D1/D2/D3",
+       "S&C"
+      ],
+      "context": "A regional strength equipment manufacturer announced a new strength and conditioning install at Wofford College, an NCAA Division I school in Spartanburg, S.C. The package includes 14 double half racks, 28 stand-up benches, eight cable lat and low-row combos, eight glute-ham developers, four neck machines, two cable columns and two reverse hypers, all with Terriers branding. The vendor also exhibited at the NADC athletic director convention in December.",
+      "implication": "Threat; a smaller strength manufacturer completed a 14-rack, custom-branded install at a Division I school and exhibited to athletic directors in December.",
+      "conversation": "Mid-major programs are outfitting full rooms with 14-rack custom-branded packages; when your racks come up for replacement, what matters most, price per rack, branding, or service response?",
+      "source": "Dynamic Fitness & Strength (company newsletter)",
+      "sourceUrl": "https://www.mydynamicfitness.com/post/december-news-2026",
+      "country": "US",
+      "state": "SC"
+     }
+    ]
+   }
+  },
+  {
    "id": "w2026-50",
    "issue": "Issue №50 / 2026",
    "weekRange": "December 7 – December 13, 2026",

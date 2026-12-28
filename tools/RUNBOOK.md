@@ -26,10 +26,14 @@ Measured from Drive file timestamps, Nov. 15 to Dec. 19, 2026.
 
 1. Branch from `origin/main`: `claude/mib2-update-YYYY-MM-DD`.
 2. Extract new notes with `tools/EXTRACTION_RULES.md` into `tools/inputs/notes_dMMDD.jsonl`. Drop any note marked internal. Skip roll-ups.
-3. For weekly runs, convert the issue to the shape used in `tools/inputs/us_new_briefs.json` and `emea_briefs.json`, and prepend it.
-4. Summaries (`tools/summaries.json`): facts only from items already reported, AP style, no em dashes, nothing marked [Internal only]. A curated issue replaces the week summary for its week automatically. Month summaries cover the curated issues in that month plus daily intel to date.
-5. `python3 tools/build_v2.py` then `python3 tools/check_v2.py`. If the check fails, stop and report. Never publish a failed build.
-6. Commit, push and open a PR with item counts by date and segment. If `check_v2.py` passed, merge it right away (owner approval for automatic publishing, Dec. 19, 2026). If it failed, leave the PR as a draft and report the failure.
+3. For weekly runs, download the US and EMEA `_QA` files (use the Drive download tool, which saves the file) and run `python3 tools/convert_issue.py us FILE overrides.json`, then `emea`. It leaves out the internal-only flags, and running it twice replaces the week. Put the country and state of each US insight in the overrides file, plus any fact you corrected.
+   - Open each source page. Fix a headline that says more than its source.
+   - Search each issue for Life Fitness and Hammer Strength customers. Week 51 described Gymshark Miami as a rival, and the club has our racks.
+   - A daily note that repeats a weekly insight needs the same source link as that insight, so the two merge.
+4. Internal bot names never go public. The build replaces them and the check fails on any that remain.
+5. Summaries (`tools/summaries.json`): facts only from items already reported, AP style, no em dashes, nothing marked [Internal only]. A curated issue replaces the week summary for its week automatically. Month summaries cover the curated issues in that month plus daily intel to date.
+6. `python3 tools/build_v2.py` then `python3 tools/check_v2.py`. If the check fails, stop and report. Never publish a failed build.
+7. Commit, push and open a PR with item counts by date and segment. If `check_v2.py` passed, merge it right away (owner approval for automatic publishing, Dec. 19, 2026). If it failed, leave the PR as a draft and report the failure.
 
 ## Regions
 
