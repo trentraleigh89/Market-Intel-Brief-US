@@ -25,10 +25,11 @@ Measured from Drive file timestamps, Nov. 15 to Dec. 19, 2026.
 ## Steps for every run
 
 1. Branch from `origin/main`: `claude/mib2-update-YYYY-MM-DD`.
-2. Extract new notes with `tools/EXTRACTION_RULES.md` into `tools/inputs/notes_dMMDD.jsonl`. Drop any note marked internal. Skip roll-ups.
+2. Extract new notes with `tools/EXTRACTION_RULES.md` into `tools/inputs/notes_dMMDD.jsonl`. Drop any note marked internal, except Dimension 6, Nike Strength, Precor and Peloton news: it is public, so include it and name the brand, commercial and consumer (owner rule, Dec. 28, 2026). Skip roll-ups.
 3. For weekly runs, download the US and EMEA `_QA` files (use the Drive download tool, which saves the file) and run `python3 tools/convert_issue.py us FILE overrides.json`, then `emea`. It leaves out the internal-only flags, and running it twice replaces the week. Put the country and state of each US insight in the overrides file, plus any fact you corrected.
    - Open each source page. Fix a headline that says more than its source.
    - Search each issue for Life Fitness and Hammer Strength customers. Week 51 described Gymshark Miami as a rival, and the club has our racks.
+   - The weekly briefs have skipped Dimension 6 and Nike Strength notes or hidden the name ("a sportswear-branded equipment line"). Put the name back from the source page and add any skipped story.
    - A daily note that repeats a weekly insight needs the same source link as that insight, so the two merge.
 4. Internal bot names never go public. The build replaces them and the check fails on any that remain.
 5. Summaries (`tools/summaries.json`): facts only from items already reported, AP style, no em dashes, nothing marked [Internal only]. A curated issue replaces the week summary for its week automatically. Month summaries cover the curated issues in that month plus daily intel to date.

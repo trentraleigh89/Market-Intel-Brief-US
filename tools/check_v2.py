@@ -28,6 +28,8 @@ if 'nternal only' in json.dumps(d.get('summaries', [])):
     fail.append('internal-only text in a summary')
 if re.search(r'\bsaliba\b', blob, re.I):
     fail.append('internal bot name in the public file')
+if re.search(r'sportswear-branded|division six', blob, re.I):
+    fail.append('Nike Strength or Dimension 6 described without its name')
 # previous build: never lose items silently
 prev_path = sys.argv[1] if len(sys.argv) > 1 else None
 if not prev_path:

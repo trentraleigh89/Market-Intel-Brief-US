@@ -135,8 +135,9 @@ def first_sentence(t):
     return (m.group(1) if m else t or '').strip()
 
 
-# Notes a roll-up (CMO brief) marked internal-only even though the note itself did not.
-FORCE_INTERNAL = {'10c4JMfnVwfHzS9HSTmfjUC3SZsM9meg5'}  # TrainMore, names Nike Strength (CMO brief Dec. 4)
+# Owner rule, Dec. 28, 2026: news on these brands is public. An internal tag on a note never holds it back
+# when the note has a public source link.
+PUBLIC_BRANDS = re.compile(r'dimension (?:6|six)|(?:nike|jordan) strength|precor|peloton', re.I)
 
 # ---------- load daily notes ----------
 items, held_internal, skipped = [], 0, 0
@@ -150,7 +151,8 @@ for path in sorted(glob.glob(os.path.join(EXT, 'notes_*.jsonl'))):
         except Exception:
             skipped += 1
             continue
-        if n.get('id') in FORCE_INTERNAL or n.get('internal') is True or str(n.get('internal')).lower() in ('yes', 'true'):
+        tagged = str(n.get('internal')).lower() in ('yes', 'true')
+        if tagged and not (PUBLIC_BRANDS.search(line) and good_url(n.get('sourceUrl'))):
             held_internal += 1
             continue
         cc = (n.get('country') or '').upper() or None
