@@ -1,6 +1,474 @@
 {
  "emea": [
   {
+   "id": "emea-w2026-52",
+   "issue": "Issue №52 / 2026",
+   "weekRange": "December 21 – December 27, 2026",
+   "weekShort": "Dec 21–Dec 27",
+   "oneBigIdea": {
+    "headline": "Two projects with gyms in their plans, in Newcastle and Malaga, call for sales contact in January.",
+    "body": "Newcastle Red Bulls is consulting on a Kingston Park high performance centre with gym space. The second public event is Jan. 5, 2027, feedback closes Jan. 19, and the club expects to file for planning in early 2027. In Spain, Packaged Living bought two rental schemes for about €30 million, and both include a gym. The 52-home Malaga building completes in 2027, and the two schemes seed a 650-home Iberian pipeline. Neither project's sources name an equipment supplier, a gym budget or an order date, so the first call confirms whether those decisions are still open. Field action: attend the Jan. 5 event at Kingston Park, ask the club who owns the gym brief and offer a Hammer Strength floor layout before feedback closes Jan. 19. By Jan. 31, ask Packaged Living Iberia who specifies the Malaga gym and whether one standard will cover the pipeline. Acting in January puts LF/HS in the Newcastle conversation while the club is asking for comment. Waiting 90 days means raising it after the consultation has closed and with less of the Malaga build left to run."
+   },
+   "trending": [
+    {
+     "threadId": "new-capital-is-reaching-rental-housing-and-hotels-and-few-so",
+     "topic": "New capital is reaching rental housing and hotels, and few sources mention a gym",
+     "weeks": 3,
+     "verticals": [
+      "multi-unit",
+      "hospitality"
+     ],
+     "sourceCount": 1,
+     "summary": "Barings-managed funds won shareholder approval for the €731 million I-RES takeover, Greystar and APG added 1,862 Dutch homes worth about €630 million, and Packaged Living spent about €30 million on two Spanish schemes. Meliá reopened Hotel Don Pepe in Marbella after a renovation of more than €50 million. Counter-evidence: the I-RES and Greystar sources do not mention gyms, and no source gives an equipment budget."
+    },
+    {
+     "threadId": "sports-bodies-are-planning-facility-work-but-only-one-source",
+     "topic": "Sports bodies are planning facility work, but only one source mentions a gym",
+     "weeks": 2,
+     "verticals": [
+      "performance",
+      "campus-rec"
+     ],
+     "sourceCount": 1,
+     "summary": "Newcastle Red Bulls is consulting on a high performance centre, INSEP's plan to 2030 calls for faster modernisation, and Cricket Ireland has £7.6 million approved for the first phase at Stormont. Week 51 recorded strength or gym space in plans at Northumbria University and Venezia FC. Counter-evidence: only the Newcastle consultation mentions gym space, and INSEP gives no project list or budget."
+    },
+    {
+     "threadId": "hotels-are-listing-gyms-alongside-spa-and-wellness",
+     "topic": "Hotels are listing gyms alongside spa and wellness",
+     "weeks": 3,
+     "verticals": [
+      "hospitality"
+     ],
+     "sourceCount": 1,
+     "summary": "Meliá's Hotel Don Pepe pairs renovated fitness and sports facilities with an outside wellness brand. Na Praia, near Comporta, lists a Bio Strength Gym and a Core Studio alongside its spa. Counter-evidence: Harbour Hotels' Torquay plan lists pools and treatment rooms and does not mention a gym."
+    },
+    {
+     "threadId": "uk-clubs-are-selling-reformer-pilates-and-strength-together",
+     "topic": "UK clubs are selling reformer Pilates and strength together",
+     "weeks": 2,
+     "verticals": [
+      "health-clubs"
+     ],
+     "sourceCount": 1,
+     "summary": "Everlast's Birmingham club has a 16-bed reformer studio and a Hyrox centre. Ramsays opened two studios that combine reformer Pilates with coached strength training. In Week 51, failed boutique brand Ten cited competition from gyms adding their own reformer studios. A Saliba note logs public operator Denbighshire Leisure planning a reformer studio at Club Rhyl in early 2027; the note links only to a newsletter home page. Counter-evidence: this is one country, one vertical and three operators."
+    }
+   ],
+   "verticals": {
+    "health-clubs": [
+     {
+      "headline": "UK government's 10 Year Plan will let GPs in England refer patients to local services by 2036, with leisure centres named as possible health sites",
+      "tags": [
+       "MID-PREMIUM",
+       "GROWTH"
+      ],
+      "context": "The \"Hope for Britain\" plan, published Dec. 17, pledges a neighbourhood health centre in every community in England, starting in the most deprived areas. A separate health capital plan identifies leisure centres as potential sites, and NHS England has asked integrated care boards and councils to develop local plans for 2027/28. The plan announces no dedicated funding for gyms or pools and leaves eligibility, payment and accountability for exercise referrals open.",
+      "implication": "Signal. Public-leisure and mid-premium operators have a policy basis for referral work but no money attached. Ask about local 2027/28 plans before proposing equipment.",
+      "conversation": "Your integrated care board has been asked for a 2027/28 neighbourhood health plan. Is your site in it, and would your gym floor need to change to take GP referrals?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/UK-governments-10-Year-Plan-opens-door-to-more-GP-referrals-into-fitness/364178",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "Everlast Gyms opens a 25,000 sq ft Birmingham club with a Hyrox centre and reformer studio as it extends its upgraded format",
+      "tags": [
+       "MID-PREMIUM",
+       "GROWTH"
+      ],
+      "context": "The Frasers Group-owned operator runs more than 60 gyms, and Birmingham is its last opening of 2026. The club has an official Hyrox Performance Center, a 16-bed reformer Pilates studio and a boxing zone, with memberships from £40 in three tiers. It has an official strength partner, a sportswear-branded equipment line. The managing director has said the strategy is to invest in facilities and programming before raising the price.",
+      "implication": "Threat. A UK and Ireland operator with more than 60 gyms already names an official strength partner in the format it is rolling out.",
+      "conversation": "Everlast puts reformer credits and unlimited Hyrox in its top membership tier. Which of your spaces could carry a higher tier, and what would you need on the floor to justify it?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/Everlast-Gyms-brings-Hyrox-and-reformer-Pilates-to-Birmingham-city-centre/364188",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "Boutique operator Ramsays doubles to four UK sites through a padel-venue partnership and plans eight by the end of 2027",
+      "tags": [
+       "PREMIUM",
+       "GROWTH"
+      ],
+      "context": "Ramsays launched studios in Bristol and Epsom on the weekend of Dec. 19 and 20 with The Padel Hub, adding to Nuneaton and Coventry. It fits out and runs its own space under a licence agreement and shares reception and changing rooms with the venue. A standalone Kingston site, Harrow and Manchester are planned for 2027. Classes combine reformer Pilates with coached strength work, and Bristol has a separate strength studio with benches and dumbbells.",
+      "implication": "Opportunity. Ramsays fits out its own space and has three named sites still to open, so it is the buyer to ask about benches and dumbbells.",
+      "conversation": "You have Kingston, Harrow and Manchester to open in 2027. Are you buying benches and dumbbells studio by studio, or would one package for all three be easier?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/Ramsays-heads-to-Bristol-as-padel-partnerships-drive-expansion/364216",
+      "country": "GB",
+      "state": null
+     }
+    ],
+    "hospitality": [
+     {
+      "headline": "Meliá reopens Marbella's Hotel Don Pepe after a renovation of more than €50 million that included its fitness and sports facilities",
+      "tags": [
+       "BRAND",
+       "WELLNESS"
+      ],
+      "context": "Meliá Hotels International set Dec. 21 for the reopening of the Gran Meliá property, which drops from 194 rooms to 178 suites. Wellness brand TACHA Beauty & Wellness offers treatments and massages alongside the renovated fitness and sports facilities. The hotel is part of an eight-property Andalusia route; the 36-room Casa Alameda 1700 in Cádiz opens in the coming weeks.",
+      "implication": "Signal. The Marbella fitness space is finished, so the sales question is what Meliá specifies next. The article gives no gym size or equipment detail.",
+      "conversation": "Don Pepe's gym was redone as part of the €50 million renovation. Is that the fitness specification you will use at the next Gran Meliá, or does each hotel set its own?",
+      "source": "Hotel Designs",
+      "sourceUrl": "https://hoteldesigns.net/industry-news/a-marbella-icon-reborn-hotel-don-pepe-gran-melia-reopens/",
+      "country": "ES",
+      "state": null
+     },
+     {
+      "headline": "Na Praia will open a 113-key coastal hotel near Comporta on May 1, 2027, with a strength gym and a movement studio",
+      "tags": [
+       "WELLNESS"
+      ],
+      "context": "The independent hotel is the latest project of José António Uva, of São Lourenço do Barrocal, on a 340-hectare peninsula. It has 45 adults-only suites, 63 houses and five villas. The circular spa has eight treatment rooms and a hydrotherapy area, and the fitness offer is a Core Studio and a Bio Strength Gym.",
+      "implication": "Signal. Opening is about four months away and the article gives no equipment detail. Ask first whether the list is closed, then about service and additions.",
+      "conversation": "You open on May 1 with a strength gym and a Core Studio. Is anything on the equipment list still open, and who will look after servicing on the peninsula?",
+      "source": "Spa Business",
+      "sourceUrl": "https://www.spabusiness.com/wellness-news/Na-Praia-to-open-113-key-coastal-retreat-with-circular-spa-and-contemplation-pool-in-Portugal-in-May-2027/364153",
+      "country": "PT",
+      "state": null
+     },
+     {
+      "headline": "Harbour Hotels will operate a 144-bedroom five-star hotel in Torquay, due to open in Q2 2030",
+      "tags": [
+       "BRAND"
+      ],
+      "context": "Torbay Council is leading the redevelopment of the former Debenhams store with Willmott Dixon and Milligan. Planning permission was granted in September, and construction is scheduled to start in late 2027. Planned wellness facilities include a swimming pool, hydrotherapy pool, sauna, steam room and treatment rooms; the article does not mention a gym. Harbour Hotels runs 15 hotels in England and Wales.",
+      "implication": "Signal. The operator is named about a year before construction starts, so there is time to ask whether a gym is in the brief.",
+      "conversation": "The Torquay plans list pools and treatment rooms but not a gym. Is a fitness room in the brief, and who decides that, Harbour Hotels or the council's development team?",
+      "source": "Boutique Hotel News",
+      "sourceUrl": "https://boutiquehotelnews.com/news/hotel/harbour-hotels-torquay/",
+      "country": "GB",
+      "state": null
+     }
+    ],
+    "multi-unit": [
+     {
+      "headline": "I-RES shareholders approve Barings' €731 million takeover, with completion expected in Q1 2027",
+      "tags": [
+       "BTR",
+       "PORTFOLIO",
+       "UPDATED"
+      ],
+      "context": "Shares voted were 99.98% in favour of the offer of €1.386 a share, dividend included, from a company owned by funds managed or advised by Barings. Irish regulatory approvals were confirmed Dec. 10, and a High Court hearing is expected in January. The portfolio is about 3,600 apartments, mostly in the Dublin area. This updates the Week 48 item with the shareholder vote, the regulatory clearance and the court step.",
+      "implication": "Opportunity. Court approval is the main step left before one new owner takes about 3,600 homes. The article does not mention amenities or refurbishment plans.",
+      "conversation": "Once the Barings deal closes, who will set amenity standards across the I-RES buildings, and which of them have a resident gym today?",
+      "source": "Urban Living News",
+      "sourceUrl": "https://urbanliving.news/news/ires-shareholders-approve-barings-takeover/",
+      "country": "IE",
+      "state": null
+     },
+     {
+      "headline": "Packaged Living enters Spain with a €30 million purchase of two rental schemes that both include a gym",
+      "tags": [
+       "BTR",
+       "PORTFOLIO"
+      ],
+      "context": "The rental arm of Fiera Real Estate launched Packaged Living Iberia and bought 126 homes on forward commitments. Melior in central Malaga has 52 apartments and completes in 2027; Montecillo in Las Rozas, Madrid, has 74 and completes in mid-2028. The two seed a 650-home Iberian pipeline. Packaged Living will handle development, asset and property management, with Diego De La Mora as managing director in Iberia.",
+      "implication": "Opportunity. One company develops and manages both buildings, both have a gym, and the Malaga building completes in 2027.",
+      "conversation": "Melior finishes in 2027 with a resident gym and Montecillo follows in 2028. Are you setting one gym standard now for the full 650-home pipeline?",
+      "source": "Urban Living News",
+      "sourceUrl": "https://urbanliving.news/finance-and-investment/packaged-living-spain-debut/",
+      "country": "ES",
+      "state": null
+     },
+     {
+      "headline": "Greystar and Dutch pension investor APG add 1,862 rental homes to their Netherlands venture in a €630 million deal",
+      "tags": [
+       "BTR",
+       "PORTFOLIO"
+      ],
+      "context": "APG, acting for pension fund ABP, and Greystar added four schemes in Rotterdam, Rijswijk and Amsterdam, taking the venture to 3,981 homes. Two are already let. The 592-home Amsterdam Bullewijk building is expected to be fully operational in summer 2027, and a 249-home Rijswijk scheme completes at the end of 2027. Greystar will manage all four; about two-thirds of the homes will be social or mid-market rentals.",
+      "implication": "Signal. One manager covers all four buildings, which makes Greystar's Dutch team the first call. The article does not mention gyms.",
+      "conversation": "You are managing four more Dutch buildings, with two finishing in 2027. Do they include a resident gym, and is the equipment bought centrally or by building?",
+      "source": "Urban Living News",
+      "sourceUrl": "https://urbanliving.news/finance-and-investment/reystar-apg-dutch-housing-venture/",
+      "country": "NL",
+      "state": null
+     }
+    ],
+    "campus-rec": [
+     {
+      "headline": "Loughborough University and World Wheelchair Rugby sign a formal partnership, starting with a study of shoulder fatigue in elite players",
+      "tags": [
+       "SPORTS SCIENCE",
+       "EXTENDED WINDOW"
+      ],
+      "context": "The two signed a memorandum of understanding covering shared learning, knowledge exchange and practitioner and athlete development. The first study scans both shoulders before and after treadmill exercise to track tendon changes, with the aim of informing training loads and preventing injury. The article gives no funding or timeline.",
+      "implication": "Signal. The study aims to inform training interventions for wheelchair athletes, which makes accessible upper-body strength equipment a relevant topic with this department.",
+      "conversation": "Your shoulder study is meant to inform how wheelchair athletes train. Which strength stations in your gym work well for them today, and where are the gaps?",
+      "source": "Loughborough University",
+      "sourceUrl": "https://www.lboro.ac.uk/news-events/news/2026/december/lboro-uni-and-wwr-partnership/",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "France's national sport institute INSEP sets a plan to 2030 that calls for faster modernisation of its facilities",
+      "tags": [
+       "SPORTS SCIENCE",
+       "EXTENDED WINDOW"
+      ],
+      "context": "Original headline (Décideurs du Sport, French): \"L'INSEP dévoile son projet d'établissement 2030 avec l'ambition de devenir un « campus d'excellence »\" (English: \"INSEP unveils its 2030 institutional plan with the ambition of becoming a 'campus of excellence'\"). The 2026-2030 plan covers a 28-hectare campus used by 814 high-level athletes and looks ahead to the Los Angeles 2028 and French Alps 2030 Games. It will run through annual roadmaps. The article gives no budget, project list or completion dates.",
+      "implication": "Signal. The plan runs through annual roadmaps, so LF/HS France should ask what facility work is in the next one.",
+      "conversation": "Your 2030 plan talks about modernising facilities faster. Are the strength rooms in the 2027 roadmap, and how will that equipment be tendered?",
+      "source": "Décideurs du Sport",
+      "sourceUrl": "https://patrickbayeux.com/actualites/linsep-projet-detablissement-2030-campus-dexcellence/",
+      "country": "FR",
+      "state": null
+     }
+    ],
+    "performance": [
+     {
+      "headline": "Newcastle Red Bulls opens consultation on a Kingston Park high performance centre with gym space",
+      "tags": [
+       "PRO SPORTS",
+       "S&C",
+       "EXTENDED WINDOW"
+      ],
+      "context": "The Prem Rugby club proposes a high performance centre, an indoor training pitch open to community use and a roof for the North Stand. The club's consultation site says the centre includes gym space and lists 190 sq m for activation, rehab and physio; it gives no gym size. A second public event runs Jan. 5, 2027, from 3 p.m. to 6 p.m. at the West Stand 100 Club. Feedback closes Jan. 19, and a planning application is expected in early 2027. Neither source gives a cost or construction date.",
+      "implication": "Opportunity. The club is taking comments before it files for planning, so there is a dated window to ask who owns the gym brief and offer a Hammer Strength layout. The consultation site does not say it takes supplier proposals.",
+      "conversation": "Your planning application goes in early next year. Has the gym in the high performance centre been laid out yet, and would your S&C team like a rack and platform plan to test against the floor space?",
+      "source": "RugbyPass",
+      "sourceUrl": "https://www.rugbypass.com/news/newcastle-red-bulls-unveil-plans-to-upgrade-kingston-park/",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "Cricket Ireland reports £7.6 million approved for the first phase of its Stormont redevelopment, due for completion in 2028",
+      "tags": [
+       "LEAGUE-LEVEL",
+       "EXTENDED WINDOW"
+      ],
+      "context": "The Belfast project will include indoor training provision, a new pavilion and spectator facilities, with backing from the Northern Ireland Executive, Sport Northern Ireland and the Irish government's Shared Island initiative. Cricket Ireland's year-end message also covers the National Cricket Centre at Abbotstown, Dublin, where infrastructure, cost and operating questions remain open. The largest increase in the 2027 budget goes to player pathways.",
+      "implication": "Signal. Two national cricket venues are in development at once. The message does not mention a gym at either, so scope is the first question.",
+      "conversation": "Stormont is due in 2028 and Abbotstown is still being finalised. Is there a strength room in either building, and will both use the same specification?",
+      "source": "Cricket Ireland",
+      "sourceUrl": "https://cricketireland.ie/news/chair-ceo-message",
+      "country": "GB",
+      "state": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "emea-w2026-51",
+   "issue": "Issue №51 / 2026",
+   "weekRange": "December 14 – December 20, 2026",
+   "weekShort": "Dec 14–Dec 20",
+   "oneBigIdea": {
+    "headline": "Northumbria University and Venezia FC each put strength or gym space into plans that open or start in 2027.",
+    "body": "Northumbria University is investing £4.9 million in sport and exercise science facilities in Newcastle, including expanded strength and conditioning provision, for the 2027/28 academic year. Newcastle United, Newcastle Red Bulls, Durham Cricket Foundation and the Football Association are named partners. In Italy, Venezia FC's phase two at its Ca' Venezia training centre starts in May with a new building that holds a first-team gym and a second gym. The club's owners have asked for a further €20 million to finish the centre, and that money is not confirmed. No source in this brief gives an equipment budget, an order date or a tender date for either project. A Saliba note shows how one UK public buyer split its gym supply this month: North Yorkshire Council awarded cardio, strength, functional and studio cycle lots to four different suppliers under a four-year framework. Two UK build-to-rent towers with resident gyms also moved this week. Galliford Try won the £95 million Brent Cross Town contract for completion in August 2029, and Bank House in Milton Keynes starts main works in Q1 2027. Neither source gives a gym fit-out date, so they are second-call leads. Field action: by Jan. 31, 2027, ask Northumbria's sport and exercise science team whether the strength and conditioning kit goes through a framework or an open tender and when, and bring a Hammer Strength layout proposal. By the same date, ask Venezia's performance staff who writes the gym spec for phase two and who supplies the current centre. Each call confirms timing and the incumbent first."
+   },
+   "trending": [
+    {
+     "threadId": "new-capital-is-reaching-named-sites-three-of-them-with-a-gym",
+     "topic": "New capital is reaching named sites, three of them with a gym in the plan",
+     "weeks": 3,
+     "verticals": [
+      "multi-unit",
+      "hospitality",
+      "health-clubs"
+     ],
+     "sourceCount": 1,
+     "summary": "Galliford Try won a £95 million contract at Brent Cross Town, Tishman Speyer made its first UK residential investment in the 355-home Bank House tower, and Hiddenwell bought Pendley Manor as its fifth UK property. Bodyset bought six Ten studios out of administration, and Equinox sold out 225 Abu Dhabi residences for AED1 billion. That is five distinct events in three verticals. Counter-evidence: no source names an equipment budget or supplier. The Pendley Manor source describes a leisure building without specifying a gym, the Ten sites are reformer Pilates studios, and Brent Cross Town is the same project logged in Week 50."
+    },
+    {
+     "threadId": "uk-public-money-for-health-and-sport-now-carries-conditions",
+     "topic": "UK public money for health and sport now carries conditions",
+     "weeks": 1,
+     "verticals": [
+      "health-clubs",
+      "performance"
+     ],
+     "sourceCount": 1,
+     "summary": "ukactive will run a £1,588,824 Department of Health and Social Care scheme that covers up to 25% of MSK Physical Activity Hub costs through March 31, 2028. Separately, the \"Decade of Change\" plan inside a £400 million grassroots facilities programme requires sports bodies to show that women share decision-making power to qualify for public funding, and promises women and girls equal peak-time access at funded facilities by 2035. That is two events in two verticals. Counter-evidence: the MSK subsidy is small, and operators are proposed by ukactive rather than by open application. Neither source mentions gym equipment. Week 50's Workplace Health System item described an employer-funded design phase with no funding conditions."
+    },
+    {
+     "threadId": "hotel-gyms-are-listed-with-spa-and-wellness-offers",
+     "topic": "Hotel gyms are listed with spa and wellness offers",
+     "weeks": 3,
+     "verticals": [
+      "hospitality"
+     ],
+     "sourceCount": 1,
+     "summary": "Aman Rome will open in 2028 with a spa that includes a fitness centre, and Equinox's first UAE hotel pairs an Equinox health club with a spa. A Saliba note adds that Equinox's Saudi resort at Amaala budgets fitness and wellness at 11.2% of spa revenue for 2027, per an Arab News interview with the brand's president. That is three distinct events in one vertical. Counter-evidence: Hiddenwell's Pendley Manor plan describes a leisure building and specifies no gym. The Village Hotels item covers functional benches in club gyms with no spa link. Only the Aman source places the fitness centre inside the spa."
+    },
+    {
+     "threadId": "two-2027-performance-projects-list-strength-or-gym-space",
+     "topic": "Two 2027 performance projects list strength or gym space",
+     "weeks": 1,
+     "verticals": [
+      "campus-rec",
+      "performance"
+     ],
+     "sourceCount": 1,
+     "summary": "Northumbria University's £4.9 million investment adds expanded strength and conditioning provision for 2027/28, and Venezia FC's phase two from May adds a first-team gym and a second gym. Week 50's Napoli training-centre item listed no gym, so this pattern starts this week. That is two events in two verticals. Counter-evidence: two projects do not make a pattern across the region. Neither source gives a tender date, the further €20 million at Venezia is requested and not confirmed, and a third candidate (Lincoln City) was rejected on source tier."
+    }
+   ],
+   "verticals": {
+    "health-clubs": [
+     {
+      "headline": "UK government commits £1.59 million to MSK Physical Activity Hubs as MPs open a return-to-work inquiry",
+      "tags": [
+       "MID-PREMIUM",
+       "GROWTH",
+       "UPDATED"
+      ],
+      "context": "The House of Commons Health and Social Care Committee, chaired by Layla Moran, opened an inquiry into how the NHS can keep people with long-term conditions in work; written evidence is due Feb. 5, 2027. Separately, ukactive will administer a £1,588,824 Department of Health and Social Care subsidy scheme for MSK Physical Activity Hubs that covers up to 25% of eligible project costs through March 31, 2028; ukactive proposes the operators, and there is no open application. The wider programme targets more than 34,000 people across 144 hubs, and seven fitness organisations, including Nuffield Health and Places Leisure, sit among the original Keep Britain Working Vanguard employers. This updates the Week 50 Workplace Health System item with a funded subsidy, a named administrator and an evidence deadline.",
+      "implication": "Opportunity. The subsidy covers at most 25% of each hub project, so operators fund most of the cost themselves. The source as summarized does not say what the hub projects buy.",
+      "conversation": "ukactive is choosing which operators get MSK hub funding through March 2028. If you are on that list, what does your hub project need on the gym floor?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/Fitness-sector-has-opportunity-to-influence-NHS-return-to-work-strategy-as-parliamentary-inquiry-launches/364134",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "Physiotherapy group Bodyset buys six London studios of reformer Pilates brand Ten out of administration",
+      "tags": [
+       "PREMIUM",
+       "CAPITAL"
+      ],
+      "context": "Bodyset, backed by Hugh Osmond's Osmond Capital, bought six Ten Health & Fitness studios, including King's Cross, Chiswick and Notting Hill Gate, saving at least 60 jobs; three studios close. The deal takes Bodyset past 40 sites toward a target of more than 100 clinics. Ten entered administration in November 2026, citing rising costs and competition from gyms adding their own reformer studios; investor Foresight VCT cut the holding's value by £3.3 million.",
+      "implication": "Signal. Ten's administration cites competition from gyms adding their own reformer studios, and a clinical physiotherapy buyer now owns six London studios built for exercise.",
+      "conversation": "Ten cited competition from gyms adding their own reformer studios. Is your next refurb putting strength and studio space under one membership?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/Bodyset-buys-reformer-Pilates-pioneer-Ten-out-of-administration/364121",
+      "country": "GB",
+      "state": null
+     }
+    ],
+    "hospitality": [
+     {
+      "headline": "Equinox sells all 225 Abu Dhabi residences for AED1 billion and brings its first UAE hotel, with an Equinox club, to the AlMarkaz ADGM district",
+      "tags": [
+       "BRAND",
+       "URBAN"
+      ],
+      "context": "Developer Modon's 31-storey tower holds 225 Equinox Residences with four floors of resident amenities, including fitness facilities, group exercise and Pilates studios and a recovery lounge. The UAE's first Equinox Hotel adds 257 rooms and serviced apartments with an Equinox health club and spa. The residences sold out in hours for US$272 million, the companies said, and Equinox Hotels also has a resort at Amaala in Saudi Arabia. A Saliba note on the same announcement says no opening date was given.",
+      "implication": "Signal. A fitness brand's branded residences sold out in hours, per the companies. The source covers one tower and does not say why buyers bought.",
+      "conversation": "Equinox says its 225 Abu Dhabi residences sold in hours. What does the fitness floor in your branded-residence project include, and who is specifying it?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/Equinox-brand-powers-US272m-wellness-real-estate-sell-out-in-hours/364169",
+      "country": "AE",
+      "state": null
+     },
+     {
+      "headline": "Village Hotels installs Fitbench functional training benches across 20 of its UK club gyms",
+      "tags": [
+       "BRAND STANDARD"
+      ],
+      "context": "Village Hotels fitted Fitbench multi-functional benches with integrated storage in designated functional training areas at 20 clubs, supplied through UK distributor Cranlea. Group leisure operations manager Andy Logan cited durability and flexibility. The source is a supplier press release.",
+      "implication": "Threat. A UK hotel-gym chain with membership clubs standardised its functional training areas at 20 clubs with a specialist bench supplier through a distributor. The source is a supplier press release and does not say who supplies the rest of the gym floor.",
+      "conversation": "Village just standardised functional benches across 20 clubs. When the next strength refresh comes, do you want the racks and plate-loaded kit specified around that footprint?",
+      "source": "Health Club Management (press release)",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-press-releases/village-hotels-turns-to-fitbench-to-take-functional-fitness-to-the-next-level/364165",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "Hiddenwell buys 84-room Pendley Manor in Hertfordshire, its fifth UK property, to reposition it as a destination spa resort",
+      "tags": [
+       "BRAND",
+       "WELLNESS"
+      ],
+      "context": "Hiddenwell bought Pendley Manor from Craydawn Pendley Manor, owner since 1987; the price was not disclosed. It is the group's third acquisition since Alchemy invested last year. Planning was granted earlier in 2026 for a Studio Moren renovation adding an events and leisure building, and the CEO said Hiddenwell will invest significantly. Ardencote Manor reopens in spring 2027 after a £25 million refurbishment.",
+      "implication": "Signal. A private equity-backed UK spa-hotel group has a consented leisure building at a newly bought site. The source does not specify a gym, so whether one is planned is the first question to ask.",
+      "conversation": "Pendley's new leisure building already has consent. Is there a gym in it, is it being designed to the same brief as Ardencote, and when does that package go out?",
+      "source": "Boutique Hotel News",
+      "sourceUrl": "https://boutiquehotelnews.com/news/finance-and-investment/hiddenwell-acquires-pendley-manor/",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "Aman will open in Rome in 2028 with a spa and fitness centre in a converted Pinciano palazzo",
+      "tags": [
+       "BRAND",
+       "URBAN"
+      ],
+      "context": "Aman and Squircle Capital are redeveloping a former Umbertine palazzo once owned by the church in Rome's Pinciano neighbourhood. Plans include a spa with a fitness centre and a garden built around an outdoor pool and sauna. Room count and investment were not disclosed.",
+      "implication": "Opportunity. An ultra-luxury hotel in Rome has a fitness centre in its plans and a 2028 opening. The source as summarized gives no equipment detail.",
+      "conversation": "Aman Rome opens in 2028. Is the fitness centre brief being set by Aman's brand team or by Squircle as owner, and when does the equipment package go out?",
+      "source": "Boutique Hotel News",
+      "sourceUrl": "https://boutiquehotelnews.com/news/hotel/aman-rome-debut/",
+      "country": "IT",
+      "state": null
+     }
+    ],
+    "multi-unit": [
+     {
+      "headline": "Galliford Try wins a £95 million contract to build the 279-home Brent Cross Town BTR block, with a resident gym, for completion in August 2029",
+      "tags": [
+       "BTR",
+       "UPDATED"
+      ],
+      "context": "Related Argent and Penta Real Estate, which holds 75% of the joint venture, appointed Galliford Try to build the 12-storey Plot 201 scheme at Brent Cross Town; total development cost is about £180 million. Amenities include a resident gym, coworking and a roof terrace. It is the fourth BTR scheme at the £8 billion, 6,700-home regeneration; Galliford Try built the earlier 535 rental homes there. This updates Week 50 with a named contractor, a contract value and an August 2029 completion date.",
+      "implication": "Opportunity. A main contractor is now appointed on a block with a resident gym. The source does not say whether the gym fit-out sits in that contract or with Related Argent, which the Week 50 brief records as manager of the amenity.",
+      "conversation": "Galliford Try is now on Plot 201. Is the resident gym in their fit-out package or held back for Related Argent's amenity team, and who should we brief?",
+      "source": "Urban Living News",
+      "sourceUrl": "https://urbanliving.news/build-to-rent/galliford-try-brent-cross-btr-contract/",
+      "country": "GB",
+      "state": null
+     },
+     {
+      "headline": "Tishman Speyer makes its first UK residential investment in PLATFORM_'s 355-home Bank House BTR tower in Milton Keynes",
+      "tags": [
+       "BTR",
+       "PORTFOLIO"
+      ],
+      "context": "US investor Tishman Speyer backed the 19-storey Bank House scheme on Midsummer Boulevard, which PLATFORM_ will develop and then operate; HG Construction holds a £77 million contract. The 8,300 sq ft of shared space includes a gym, cinema, coworking and a podcast studio. The building cleared Gateway 2 in November, and main works start in Q1 2027.",
+      "implication": "Opportunity. A new international BTR investor entered the UK with a gym in its first scheme, and PLATFORM_ will operate the building after it develops it. The source does not say who sets the gym spec.",
+      "conversation": "Bank House starts on site in Q1 2027 with a resident gym. Is PLATFORM_ using one fitness standard across its operated buildings, and when does that spec get locked?",
+      "source": "Urban Living News",
+      "sourceUrl": "https://urbanliving.news/news/tishman-speyer-platform-milton-keynes-btr/",
+      "country": "GB",
+      "state": null
+     }
+    ],
+    "campus-rec": [
+     {
+      "headline": "Northumbria University invests £4.9 million in sport and exercise science facilities, including expanded strength and conditioning, for 2027/28",
+      "tags": [
+       "SPORTS SCIENCE",
+       "S&C"
+      ],
+      "context": "The investment at the Newcastle City Campus adds an environmental chamber for heat, cold and altitude, integrated physiology and biomechanics laboratories, sport nutrition facilities and expanded strength and conditioning provision. Newcastle United, Newcastle Red Bulls and Durham Cricket Foundation are named collaborators, alongside a strategic partnership with the Football Association. Facilities open in the 2027/28 academic year.",
+      "implication": "Opportunity. A university with Premier League, rugby and FA partners is adding strength and conditioning space for a 2027/28 opening. The source as summarized gives no equipment detail or tender date.",
+      "conversation": "The new S&C space opens for 2027/28, and Newcastle United and the Red Bulls work with you. Do you want the strength floor to match what those pro partners train on, and is the kit going through a framework or an open tender?",
+      "source": "Northumbria University newsroom",
+      "sourceUrl": "https://newsroom.northumbria.ac.uk/pressreleases/ps4-dot-9m-investment-in-sport-and-exercise-science-facilities-at-northumbria-university-3488247",
+      "country": "GB",
+      "state": null
+     }
+    ],
+    "performance": [
+     {
+      "headline": "Venezia FC plans a new building with two gyms, including a first-team gym, at its Ca' Venezia training centre, with work from May",
+      "tags": [
+       "PRO SPORTS"
+      ],
+      "context": "Original headline (Venezia FC, Italian): \"Il round table del Venezia FC, tra strategie e sviluppo delle infrastrutture\" (English: \"Venezia FC's round table: strategy and infrastructure development\"). The club has invested €15 million over 10 years, and its owners have asked for a further €20 million to finish the centre. Phase two, starting in May, adds a building with a first-team gym, changing rooms, youth and women's offices and a second gym; phase three adds a 70-room guesthouse on 7,200 sq m the club has bought.",
+      "implication": "Opportunity. A Serie A club has two gym rooms in a build phase starting in May. The further €20 million is requested, not confirmed, and the source as summarized gives no equipment detail.",
+      "conversation": "Phase two at Ca' Venezia starts in May with two gyms. Is the performance staff writing one strength spec for the first team and the academy, or two?",
+      "source": "Venezia FC",
+      "sourceUrl": "https://www.veneziafc.it/news/il-round-table-del-venezia-fc-tra-strategie-e-sviluppo-delle-infrastrutture",
+      "country": "IT",
+      "state": null
+     },
+     {
+      "headline": "UK government ties public sport funding to gender equality under a \"Decade of Change\" plan within a £400 million grassroots facilities investment",
+      "tags": [
+       "WOMEN'S SPORTS"
+      ],
+      "context": "Sports bodies must show that women share decision-making power to qualify for public funding, and women and girls are promised equal access to peak-time slots at publicly funded grassroots facilities by 2035. The target is one million more girls in sport by 2035, when the UK hosts the FIFA Women's World Cup. The Women's Sport Taskforce, chaired by Sports Minister Stephanie Peacock, will deliver it.",
+      "implication": "Signal. Public funding for sports bodies now depends on showing that women share decision-making power, and the plan promises women and girls equal peak-time access at publicly funded grassroots facilities by 2035. The source as summarized does not mention gym or strength space.",
+      "conversation": "The government's plan promises women and girls equal peak-time access at funded grassroots facilities by 2035. Does your women's programme have its own strength space, or does it share peak-time slots with the men?",
+      "source": "Health Club Management",
+      "sourceUrl": "https://www.healthclubmanagement.co.uk/health-club-management-news/Government-announces-plans-to-even-up-the-gender-inequalities-in-sport/364024",
+      "country": "GB",
+      "state": null
+     }
+    ]
+   }
+  },
+  {
    "id": "emea-w2026-50",
    "issue": "Issue №50 / 2026",
    "weekRange": "December 7 – December 13, 2026",

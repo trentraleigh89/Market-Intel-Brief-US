@@ -86,6 +86,23 @@ def norm(s):
     return re.sub(r'[^a-z0-9 ]', '', (s or '').lower()).strip()
 
 
+# Internal bot names never reach the public file.
+BOT = [(r'\bA Saliba (?:log )?note\b', 'An LF/HS daily note'), (r'\ba Saliba (?:log )?note\b', 'an LF/HS daily note'),
+       (r'\bSaliba notes\b', 'LF/HS daily notes'), (r'\b([Aa]) Saliba sweep\b', r'\1 daily sweep'),
+       (r'\bthe Saliba bot\b', 'an internal feed'), (r'\bSaliba outbox\b', 'LF/HS daily notes'),
+       (r'\bSaliba log\b', 'LF/HS daily log'), (r'\bSaliba\b', 'LF/HS daily notes')]
+
+
+def scrub(o):
+    if isinstance(o, str):
+        for pat, new in BOT:
+            o = re.sub(pat, new, o)
+        return o
+    if isinstance(o, dict):
+        return {k: scrub(v) for k, v in o.items()}
+    return [scrub(v) for v in o] if isinstance(o, list) else o
+
+
 def clean(s):
     if s is None:
         return None
@@ -333,9 +350,10 @@ def ap(d):
     return '%s %d, %d' % (m, dt.day, dt.year)
 
 
+emea_weeks = [int(i['id'].split('-')[-1]) for i in issues if i['region'] == 'emea']
 meta = {
     'built': ap(datetime.date.today().isoformat()),
-    'sources': 'Daily LF/HS Intel notes and competitor digests from %s to %s, curated US issues (April to December 2026) and curated EMEA issues (Weeks 46 to 50).' % (ap(first_daily), ap(last_daily)) if daily else '',
+    'sources': 'Daily LF/HS Intel notes and competitor digests from %s to %s, curated US issues (April to December 2026) and curated EMEA issues (Weeks %d to %d).' % (ap(first_daily), ap(last_daily), min(emea_weeks), max(emea_weeks)) if daily else '',
     'method': '%d items after merging %d duplicates. %d internal-only %s held out of this beta. Locations come only from the source text; US stories with no stated state sit under National.' % (len(out), merged, held_internal, 'item is' if held_internal == 1 else 'items are'),
     'counts': {'items': len(out), 'daily': len(daily), 'curated': len(out) - len(daily), 'merged': merged, 'internalHeld': held_internal, 'badLines': skipped},
 }
@@ -344,6 +362,7 @@ for sm in SUM:
     assert sm['scope'] in ('week', 'month') and sm['region'] in ('us', 'emea') and sm['oneBigIdea']['headline'], sm['id']
     assert '\u2014' not in json.dumps(sm, ensure_ascii=False) and 'nternal only' not in json.dumps(sm), sm['id']
 data = {'meta': meta, 'items': out, 'issues': sorted(issues, key=lambda x: x['endDate'], reverse=True), 'lanes': lanes, 'summaries': SUM}
+data = scrub(data)
 os.makedirs(OUT, exist_ok=True)
 raw = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
 open(os.path.join(OUT, 'data.json'), 'w', encoding='utf-8').write(raw)

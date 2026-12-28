@@ -2,7 +2,7 @@
 """Check pass for doi/v2/data.json. Run after build_v2.py and before any commit.
 Usage: python3 tools/check_v2.py [previous_data.json]
 Exits 1 with a reason on any failure, so a scheduled run stops before publishing."""
-import json, os, sys, subprocess
+import json, os, re, sys, subprocess
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 d = json.load(open(os.path.join(ROOT, 'doi/v2/data.json'), encoding='utf-8'))
@@ -26,6 +26,8 @@ for i in items:
 blob = json.dumps(d, ensure_ascii=False)
 if 'nternal only' in json.dumps(d.get('summaries', [])):
     fail.append('internal-only text in a summary')
+if re.search(r'\bsaliba\b', blob, re.I):
+    fail.append('internal bot name in the public file')
 # previous build: never lose items silently
 prev_path = sys.argv[1] if len(sys.argv) > 1 else None
 if not prev_path:
